@@ -1,0 +1,87 @@
+---
+title: "הרצת Inkling-2-Mini בעברית: GGUF Quantization מביא AI מולטימודלי לחומרה צרכנית"
+excerpt: "גרסת GGUF-quantized של Inkling-2-Mini מ-Unsloth הופכת מודל מולטימודלי יכול לפרקטי להפעלה מקומית, עם אפשרויות quantization שנעות בין 7.76 GB ל-22.87 GB בהתאם לצרכי האיכות."
+---
+
+AI מולטימודלי—מערכות המעבדות טקסט וגם תמונות—דרש באופן מסורתי תשתית ענן או GPUs בעלי ביצועים גבוהים. Inkling-2-Mini, שפותח על ידי Thinking Machines Lab, הוא מודל בעל 26.2 מיליארד פרמטרים שתוכנן להיות קטן ויעיל יותר מאשר מערכות מולטימודליות טיפוסיות. Unsloth שחרר כעת גרסה GGUF-quantized שהופכת את המודל הזה לאפשרי להרצה על חומרה מקומית, ופותחת נתיבי הפעלה פרקטיים למפתחים העובדים עם משאבים מוגבלים.
+
+## למה זה חשוב
+
+ה-checkpoint המקורי של Inkling-2-Mini שוקל בערך 20 GB ודורש 32 GB של VRAM להסקה על פלטפורמות נתמכות (NVIDIA DGX Spark, Apple silicon עם 32GB+, או GPUs אחרים עם 32GB+ VRAM). זה מהווה מחסום משמעותי לרוב המפתחים. GGUF quantization—פורמט המקטין את גודל המודל על ידי ייצוג משקלות עם פחות ביטים—מכווץ את המודל לבין 7.76 GB ל-22.87 GB בהתאם לרמת ה-quantization שנבחרה. זה הופך את המודל לאפשרי על מחשבי נייד צרכניים, תחנות עבודה קטנות יותר, והתקני edge.
+
+ההשפעה המעשית היא פשוטה: מפתחים יכולים כעת לעשות prototyping של יישומים מולטימודליים בעברית, להימנע מעלויות API להסקה, לשמור על פרטיות נתונים על ידי עיבוד תמונות וטקסט בהתקן, ולהתקדם מהר יותר ללא תלויות בענן. לצוותים שבונים chatbots, coding assistants, retrieval-augmented generation systems, או agentic tools שצריכים יכולות vision, זה מסיר נקודת חיכוך הפעלה אמיתית.
+
+## איך זה עובד
+
+### סקירת ארכיטקטורה
+
+Inkling-2-Mini משתמש ב-decoder-only transformer עם שכבות Mixture-of-Experts (MoE) דלילות. למודל יש 24 שכבות של משקלות, אך 12 השכבות האמצעיות מבוצעות שלוש פעמים עם משקלות משותפים, ובעצם מספקות 48 יישומי שכבה לכל token. עיצוב looped זה מקטין את מספר הפרמטרים תוך שמירה על קיבולת ייצוג. בכל שכבה, tokens מנותבים ל-8 מתוך 128 experts, כלומר רק תת-קבוצה של פרמטרי המודל מופעלת לכל token—מכאן 5.4 מיליארד פרמטרים פעילים יעילים לכל token למרות 26.2 מיליארד פרמטרים כוללים.
+
+המודל הוא מולטימודלי בעצם: תמונות מקודדות דרך vision transformer והוקרנו לאותו מרחב נסתר כמו text tokens, מה שמאפשר ל-decoder לעבד inputs של תמונה וטקסט ביחד. הוא תומך בחלון context של עד 1 מיליון tokens ומקבל תמונות עם ממדים בין 40 ל-4096 pixels.
+
+### אסטרטגיית Quantization
+
+ה-GGUF release של Unsloth כולל מספר variants של quantization, כל אחד עושה trade-off בין גודל המודל לעומת איכות הפלט. טבלת ניתוח ה-quantization מציגה עשר אפשרויות:
+
+- **אפשרויות הקטנות ביותר** (UD-IQ1_S ב-7.76 GB, UD-IQ1_M ב-8.02 GB) משיגות 89–90% הסכמת token עם מודל ההתייחסות בדיוק מלא.
+- **אפשרויות טווח בינוני** (UD-Q3_K_XL ב-13.63 GB) מגיעות ל-96.3% הסכמת token.
+- **אפשרויות נאמנות גבוהה** (UD-Q4_K_M ב-16.61 GB, UD-Q4_K_XL ב-17.63 GB) עולות על 97.9% הסכמת token.
+- **התייחסות** (UD-Q8_K_XL ב-22.87 GB) משמשת כבסיס להשוואה.
+
+המטרי "Mean KLD vs UD-Q8_K_XL" מודד Kullback-Leibler divergence—כמה התפלגויות ההסתברות של המודל ה-quantized שונות מהגרסה בדיוק מלא. ערכים נמוכים יותר מציינים התנהגות קרובה יותר. "Same top token" מציג את אחוז המקרים שבהם המודל ה-quantized בוחר את אותו token בהסתברות הגבוהה ביותר כמו ההתייחסות, מדד מעשי של עקביות פלט.
+
+```mermaid
+flowchart TD
+    A["Image + Text Input"] --> B["Vision Transformer\n(Image Encoding)"]
+    A --> C["Text Tokenizer"]
+    B --> D["Shared Hidden Space"]
+    C --> D
+    D --> E["24-Layer Decoder\n(with 3x Looped Layers)"]
+    E --> F["Sparse MoE\n(8 of 128 Experts)"]
+    F --> E
+    E --> G["Text Output"]
+```
+
+### פורמטי הפעלה
+
+המודל זמין בשני פורמטים:
+
+- **Unsloth Dynamic 3.0 GGUFs**: מותאם ל-Unsloth Desktop, הנתיב המומלץ להסקה מקומית.
+- **Mainline Support GGUFs**: תואם ל-llama.cpp וחרוטי הסקה אחרים, למפתחים שמעדיפים כלים חלופיים.
+
+## איך לנסות את זה
+
+בדוק את [תיעוד Unsloth עבור Inkling-2-Mini](https://unsloth.ai/docs/models/inkling-2-mini) לקבלת הוראות הגדרה מפורטות. ה-README גם מתייחס ל-[How to Run guide](https://unsloth.ai/docs/models/inkling-2-mini) וקישורים ל-[quantization benchmarks](https://unsloth.ai/docs/basics/unsloth-dynamic-v3.0-gguf).
+
+עבור משתמשי Unsloth Desktop, התהליך כרוך בהורדת המודל מ-Hugging Face וטעינתו דרך יישום ה-desktop. עבור llama.cpp או מסגרות הסקה אחרות, השתמש בגרסאות Mainline Support הזמינות בענף הראשי של המאגר.
+
+ניתן גם לגשת למודל דרך פלטפורמת Tinker (שירות fine-tuning של Thinking Machines Lab) להסקה מבוססת API או זרימות עבודה של fine-tuning, עם קוד לדוגמה ב-[Tinker Cookbook](https://github.com/thinking-machines-lab/tinker-cookbook).
+
+## למי זה מיועד (וגבולות)
+
+**אידיאלי עבור:**
+
+- מפתחים שבונים יישומים מולטימודליים local-first
+- צוותים שצריכים לעבד תמונות וטקסט רגישים ללא uploads לענן
+- חוקרים שעושים prototyping של מערכות vision-language
+- בונים של coding assistants, chatbots, ו-RAG systems שדורשים הבנת תמונה
+- כל מי שיש לו 32GB+ RAM או VRAM על חומרה צרכנית
+
+**אילוצים שכדאי לדעת:**
+
+- המודל הוא English-primary עם תמיכה מולטילינגואלית כללית; ביצועים על משימות non-English לא מפורטים בחומר.
+- ביצועי תמונה אופטימליים דורשים ממדים בין 40 ל-4096 pixels; התנהגות מחוץ לטווח זה לא מצוינת.
+- ה-quantizations הקטנים ביותר (7.76–8.02 GB) מציגים ~10% disagreement של token עם מודל ההתייחסות; use cases רגישים לעקביות פלט מדויקת צריכים לבדוק לפני הפעלה.
+- מודל הבסיס שוחרר ב-20 בנובמבר 2026; בדוק את ה-README לכל עדכונים או בעיות ידועות לאחר מכן.
+- הסקה עדיין דורשת 32GB+ זיכרון מערכת גם עם quantization; זה לא פתרון mobile-first.
+
+המודל משוחרר תחת רישיון Apache 2.0 עם Acceptable Use Policy משויך; בדוק את שניהם לפני הפעלה בייצור.
+
+## קישורים
+
+- **מאגר המודל:** https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+- **How to Run guide:** https://unsloth.ai/docs/models/inkling-2-mini
+- **Quantization benchmarks:** https://unsloth.ai/docs/basics/unsloth-dynamic-v3.0-gguf
+- **Tinker Cookbook:** https://github.com/thinking-machines-lab/tinker-cookbook
+- **מודל מקורי (דיוק מלא):** https://huggingface.co/thinkingmachines/Inkling-2-Mini
+

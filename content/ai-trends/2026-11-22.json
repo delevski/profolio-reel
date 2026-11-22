@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-22",
+  "trendOfTheDay": {
+    "slug": "2026-11-22-running-inkling-2-mini-locally-gguf-quantization-brings-multimodal-ai-to-consume",
+    "title": "Running Inkling-2-Mini Locally: GGUF Quantization Brings Multimodal AI to Consumer Hardware",
+    "titleHe": "הרצת Inkling-2-Mini בעברית: GGUF Quantization מביא AI מולטימודלי לחומרה צרכנית",
+    "excerpt": "Unsloth's GGUF-quantized version of Inkling-2-Mini makes a capable multimodal model practical for local deployment, with quantization options ranging from 7.76 GB to 22.87 GB depending on quality needs.",
+    "excerptHe": "גרסת GGUF-quantized של Inkling-2-Mini מ-Unsloth הופכת מודל מולטימודלי יכול לפרקטי להפעלה מקומית, עם אפשרויות quantization שנעות בין 7.76 GB ל-22.87 GB בהתאם לצרכי האיכות.",
+    "sourceHref": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+    "image": "/blog/ai-trends/2026-11-22-running-inkling-2-mini-locally-gguf-quantization-brings-multimodal-ai-to-consume.webp",
+    "imageAlt": "Abstract illustration for: Running Inkling-2-Mini Locally: GGUF Quantization Brings Multimodal AI to Consumer Hardware"
+  },
+  "items": [
+    {
+      "id": "2026-11-22-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 16851,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-22-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 62409,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-22-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 68385,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-22-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12014,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-22-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 70048,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "A comprehensive diagram design system for AI code editors with 45 diagram types using self-contained HTML and SVG, eliminating dependency on external tools like Mermaid.",
+        "he": "ספריית דיאגרמות לעורכי קוד עם AI שמכילה 45 סוגי דיאגרמות בפורמט HTML ו-SVG עצמאי, ללא צורך בכלים חיצוניים."
+      }
+    },
+    {
+      "id": "2026-11-22-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 3876,
+      "tag": "image-text-to-text",
+      "downloads": 23543,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Inkling-2-Mini is a multimodal model combining image and text inputs for text generation, gaining traction with nearly 4,000 likes on Hugging Face.",
+        "he": "מודל Inkling-2-Mini משלב תמונות וטקסט כדי ליצור טקסט חדש, והוא הופך להיות פופולרי בקהילת AI."
+      }
+    },
+    {
+      "id": "2026-11-22-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 748,
+      "tag": "image-text-to-text",
+      "downloads": 805993,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "The GGUF-quantized version of Inkling-2-Mini enables efficient local deployment with nearly 800,000 downloads, making multimodal AI accessible on consumer hardware.",
+        "he": "גרסה מותאמת של Inkling-2-Mini המאפשרת הרצה מהירה על מחשבים רגילים, עם כמעט מיליון הורדות."
+      }
+    },
+    {
+      "id": "2026-11-22-huggingface-8",
+      "source": "huggingface",
+      "title": "inworld/voice-isolator",
+      "href": "https://huggingface.co/inworld/voice-isolator",
+      "stars": 569,
+      "tag": "audio-to-audio",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png",
+      "summary": {
+        "en": "Voice Isolator is an audio-to-audio model from Inworld that separates and isolates voice signals, useful for cleaning speech in noisy environments.",
+        "he": "מודל Voice Isolator מבודד קול מרקע רועש, שימושי לניקוי הקלטות וקונפרנסים."
+      }
+    },
+    {
+      "id": "2026-11-22-huggingface-9",
+      "source": "huggingface",
+      "title": "tencent/Hy4-flash",
+      "href": "https://huggingface.co/tencent/Hy4-flash",
+      "stars": 574,
+      "tag": "image-text-to-text",
+      "downloads": 6617,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4-flash.png",
+      "summary": {
+        "en": "Hy4-flash from Tencent is a fast image-text-to-text model optimized for speed, combining vision and language understanding in a lightweight package.",
+        "he": "Hy4-flash הוא מודל מהיר של Tencent שמבין תמונות וטקסט, מעוצב לביצועים מהירים."
+      }
+    },
+    {
+      "id": "2026-11-22-huggingface-10",
+      "source": "huggingface",
+      "title": "apple/FastFrames-L",
+      "href": "https://huggingface.co/apple/FastFrames-L",
+      "stars": 510,
+      "tag": "text-to-video",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FastFrames-L.png",
+      "summary": {
+        "en": "FastFrames-L from Apple is a text-to-video generation model designed for efficient video creation from natural language prompts.",
+        "he": "FastFrames-L של Apple יוצר וידאו מתיאור טקסט, מעוצב ליעילות וביצועים מהירים."
+      }
+    }
+  ]
+}
