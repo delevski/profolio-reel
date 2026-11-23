@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-11-22-github-1",
+    "id": "2026-11-23-github-1",
     "title": "elementalsouls/Claude-BugHunter",
     "source": "GitHub",
     "description": {
@@ -8,11 +8,11 @@
       "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 16851,
+    "stars": 19029,
     "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter"
   },
   {
-    "id": "2026-11-22-github-2",
+    "id": "2026-11-23-github-2",
     "title": "HKUDS/CLI-Anything",
     "source": "GitHub",
     "description": {
@@ -20,11 +20,11 @@
       "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 62409,
+    "stars": 63288,
     "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
-    "id": "2026-11-22-github-3",
+    "id": "2026-11-23-github-3",
     "title": "jingyaogong/minimind",
     "source": "GitHub",
     "description": {
@@ -32,11 +32,11 @@
       "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/jingyaogong/minimind",
-    "stars": 68385,
+    "stars": 69266,
     "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
-    "id": "2026-11-22-github-4",
+    "id": "2026-11-23-github-4",
     "title": "openvinotoolkit/openvino",
     "source": "GitHub",
     "description": {
@@ -44,79 +44,79 @@
       "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openvinotoolkit/openvino",
-    "stars": 12014,
+    "stars": 12217,
     "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino"
   },
   {
-    "id": "2026-11-22-github-5",
+    "id": "2026-11-23-github-5",
     "title": "cathrynlavery/diagram-design",
     "source": "GitHub",
     "description": {
-      "en": "A comprehensive diagram design system for AI code editors with 45 diagram types using self-contained HTML and SVG, eliminating dependency on external tools like Mermaid.",
-      "he": "ספריית דיאגרמות לעורכי קוד עם AI שמכילה 45 סוגי דיאגרמות בפורמט HTML ו-SVG עצמאי, ללא צורך בכלים חיצוניים."
+      "en": "A specialized diagram design system for AI code editors with 52 diagram types using pure HTML and SVG, eliminating bloated rendering libraries. Designed for Claude Code, GitHub Copilot, Cursor, and other AI-native development tools.",
+      "he": "ספריית דיאגרמות עם 52 סוגים שונים ל-Claude Code וכלים דומים, בנויה מ-HTML ו-SVG טהורים ללא תלויות כבדות."
     },
     "href": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 70048,
+    "stars": 70725,
     "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design"
   },
   {
-    "id": "2026-11-22-huggingface-6",
+    "id": "2026-11-23-huggingface-6",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "Inkling-2-Mini is a multimodal model combining image and text inputs for text generation, gaining traction with nearly 4,000 likes on Hugging Face.",
-      "he": "מודל Inkling-2-Mini משלב תמונות וטקסט כדי ליצור טקסט חדש, והוא הופך להיות פופולרי בקהילת AI."
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5301, downloads: 41888.",
+      "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 3876,
+    "stars": 5301,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   },
   {
-    "id": "2026-11-22-huggingface-7",
+    "id": "2026-11-23-huggingface-7",
     "title": "unsloth/Inkling-2-Mini-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "The GGUF-quantized version of Inkling-2-Mini enables efficient local deployment with nearly 800,000 downloads, making multimodal AI accessible on consumer hardware.",
-      "he": "גרסה מותאמת של Inkling-2-Mini המאפשרת הרצה מהירה על מחשבים רגילים, עם כמעט מיליון הורדות."
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1010, downloads: 1292888.",
+      "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "stars": 748,
+    "stars": 1010,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png"
   },
   {
-    "id": "2026-11-22-huggingface-8",
+    "id": "2026-11-23-huggingface-8",
     "title": "inworld/voice-isolator",
     "source": "Hugging Face",
     "description": {
-      "en": "Voice Isolator is an audio-to-audio model from Inworld that separates and isolates voice signals, useful for cleaning speech in noisy environments.",
-      "he": "מודל Voice Isolator מבודד קול מרקע רועש, שימושי לניקוי הקלטות וקונפרנסים."
+      "en": "A voice isolation model that separates speech from background noise in audio processing tasks. Useful for cleaning audio streams in real-time applications and voice-based AI systems.",
+      "he": "מודל שמנקה קול מרעשים בתקליטים, שימושי לאפליקציות שמע בזמן אמת ומערכות קול מבוססות AI."
     },
     "href": "https://huggingface.co/inworld/voice-isolator",
-    "stars": 569,
+    "stars": 696,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png"
   },
   {
-    "id": "2026-11-22-huggingface-9",
-    "title": "tencent/Hy4-flash",
+    "id": "2026-11-23-huggingface-9",
+    "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Hy4-flash from Tencent is a fast image-text-to-text model optimized for speed, combining vision and language understanding in a lightweight package.",
-      "he": "Hy4-flash הוא מודל מהיר של Tencent שמבין תמונות וטקסט, מעוצב לביצועים מהירים."
+      "en": "An uncensored quantized version of the Inkling-2-Mini multimodal model optimized for local deployment with high download adoption. Enables image-text understanding without content restrictions.",
+      "he": "גרסה מותאמת של מודל Inkling-2-Mini שמבינה תמונות וטקסט, מותאמת להרצה מקומית על מחשבים אישיים."
     },
-    "href": "https://huggingface.co/tencent/Hy4-flash",
-    "stars": 574,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4-flash.png"
+    "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "stars": 585,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png"
   },
   {
-    "id": "2026-11-22-huggingface-10",
-    "title": "apple/FastFrames-L",
+    "id": "2026-11-23-huggingface-10",
+    "title": "harness-hub/Qwen3.8-27B-pi-adapted",
     "source": "Hugging Face",
     "description": {
-      "en": "FastFrames-L from Apple is a text-to-video generation model designed for efficient video creation from natural language prompts.",
-      "he": "FastFrames-L של Apple יוצר וידאו מתיאור טקסט, מעוצב ליעילות וביצועים מהירים."
+      "en": "A Qwen 27B multimodal model adapted for Pi devices, combining image-text capabilities with lightweight deployment for edge computing. Bridges large model performance with resource-constrained environments.",
+      "he": "מודל Qwen בגודל 27B המותאם להרצה על מכשירי Pi קטנים, משלב יכולות ראיה וטקסט עם צריכת משאבים נמוכה."
     },
-    "href": "https://huggingface.co/apple/FastFrames-L",
-    "stars": 510,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FastFrames-L.png"
+    "href": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+    "stars": 1016,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/harness-hub/Qwen3.8-27B-pi-adapted.png"
   }
 ]

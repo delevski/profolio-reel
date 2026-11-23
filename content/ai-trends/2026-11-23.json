@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-23",
+  "trendOfTheDay": {
+    "slug": "2026-11-23-diagram-design-a-lightweight-html-svg-system-for-ai-code-editors",
+    "title": "Diagram Design: A Lightweight HTML/SVG System for AI Code Editors",
+    "titleHe": "עיצוב דיאגרמות: מערכת קלילה של HTML/SVG לעורכי קוד מבוססי AI",
+    "excerpt": "A new agent skill generates 52 diagram types as self-contained HTML files, designed to work natively with Claude Code, Cursor, GitHub Copilot, and other AI-native development tools—without bloated rendering libraries.",
+    "excerptHe": "כישרון סוכן חדש יוצר 52 סוגי דיאגרמות כקבצי HTML עצמאיים, שתוכננו לעבוד באופן טבעי עם Claude Code, Cursor, GitHub Copilot וכלים פיתוח אחרים מבוססי AI—ללא ספריות רינדור כבדות.",
+    "sourceHref": "https://github.com/cathrynlavery/diagram-design",
+    "image": "/blog/ai-trends/2026-11-23-diagram-design-a-lightweight-html-svg-system-for-ai-code-editors.webp",
+    "imageAlt": "Abstract illustration for: Diagram Design: A Lightweight HTML/SVG System for AI Code Editors"
+  },
+  "items": [
+    {
+      "id": "2026-11-23-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 19029,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 63288,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 69266,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12217,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 70725,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "A specialized diagram design system for AI code editors with 52 diagram types using pure HTML and SVG, eliminating bloated rendering libraries. Designed for Claude Code, GitHub Copilot, Cursor, and other AI-native development tools.",
+        "he": "ספריית דיאגרמות עם 52 סוגים שונים ל-Claude Code וכלים דומים, בנויה מ-HTML ו-SVG טהורים ללא תלויות כבדות."
+      }
+    },
+    {
+      "id": "2026-11-23-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 5301,
+      "tag": "image-text-to-text",
+      "downloads": 41888,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5301, downloads: 41888.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1010,
+      "tag": "image-text-to-text",
+      "downloads": 1292888,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 1010, downloads: 1292888.",
+        "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-23-huggingface-8",
+      "source": "huggingface",
+      "title": "inworld/voice-isolator",
+      "href": "https://huggingface.co/inworld/voice-isolator",
+      "stars": 696,
+      "tag": "audio-to-audio",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png",
+      "summary": {
+        "en": "A voice isolation model that separates speech from background noise in audio processing tasks. Useful for cleaning audio streams in real-time applications and voice-based AI systems.",
+        "he": "מודל שמנקה קול מרעשים בתקליטים, שימושי לאפליקציות שמע בזמן אמת ומערכות קול מבוססות AI."
+      }
+    },
+    {
+      "id": "2026-11-23-huggingface-9",
+      "source": "huggingface",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "stars": 585,
+      "tag": "image-text-to-text",
+      "downloads": 329497,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png",
+      "summary": {
+        "en": "An uncensored quantized version of the Inkling-2-Mini multimodal model optimized for local deployment with high download adoption. Enables image-text understanding without content restrictions.",
+        "he": "גרסה מותאמת של מודל Inkling-2-Mini שמבינה תמונות וטקסט, מותאמת להרצה מקומית על מחשבים אישיים."
+      }
+    },
+    {
+      "id": "2026-11-23-huggingface-10",
+      "source": "huggingface",
+      "title": "harness-hub/Qwen3.8-27B-pi-adapted",
+      "href": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+      "stars": 1016,
+      "tag": "image-text-to-text",
+      "downloads": 3132,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/harness-hub/Qwen3.8-27B-pi-adapted.png",
+      "summary": {
+        "en": "A Qwen 27B multimodal model adapted for Pi devices, combining image-text capabilities with lightweight deployment for edge computing. Bridges large model performance with resource-constrained environments.",
+        "he": "מודל Qwen בגודל 27B המותאם להרצה על מכשירי Pi קטנים, משלב יכולות ראיה וטקסט עם צריכת משאבים נמוכה."
+      }
+    }
+  ]
+}
