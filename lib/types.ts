@@ -33,6 +33,7 @@ export interface LocalizedString {
 }
 
 export interface Project {
+  localizedName?: LocalizedString;
   slug: string;
   name: string;
   description: LocalizedString;
@@ -51,6 +52,7 @@ export interface ProjectView extends Omit<Project, "description"> {
 }
 
 export interface App {
+  localizedName?: LocalizedString;
   slug: string;
   name: string;
   description: LocalizedString;
