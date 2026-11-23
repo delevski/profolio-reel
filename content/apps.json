@@ -1,5 +1,27 @@
 [
   {
+    "slug": "bridgewise-demo",
+    "name": "Bridgewise · Investment Demo",
+    "localizedName": {
+      "he": "Bridgewise · דמו השקעות",
+      "en": "Bridgewise · Investment Demo"
+    },
+    "tagline": {
+      "he": "Bridgewise · דמו השקעות",
+      "en": "Bridgewise · Investment Demo"
+    },
+    "description": {
+      "he": "דמו עצמאי לחוויית השקעות, עם תצוגות מחקר, גרפים ותיק השקעות מדומה. פרויקט קונספט אישי, ללא שיוך רשמי ל-Bridgewise.",
+      "en": "An independent investment-experience demo with research views, charts and a simulated portfolio. A personal concept project, not affiliated with Bridgewise."
+    },
+    "stack": [
+      "Web",
+      "UI Prototype"
+    ],
+    "href": "https://delevski.github.io/bridgewise-demo/",
+    "preview": "/projects/bridgewise-demo.webp"
+  },
+  {
     "slug": "ora-luxury-residence",
     "name": "ORA Luxury Residence",
     "tagline": {
@@ -10,7 +32,11 @@
       "en": "Immersive bilingual residence website with cinematic scroll storytelling, enquiry flow, and production deployment.",
       "he": "אתר מגורים דו-לשוני עם חוויית גלילה קולנועית, טופס פנייה ופריסה לפרודקשן."
     },
-    "stack": ["Next.js", "Canvas", "Vercel"],
+    "stack": [
+      "Next.js",
+      "Canvas",
+      "Vercel"
+    ],
     "href": "https://ora-website-eight.vercel.app/en",
     "preview": "/apps/ora-website.png"
   },
@@ -25,7 +51,11 @@
       "en": "Commercial landing page template for local service providers, with project sections, conversion copy, and responsive layout.",
       "he": "תבנית מסחרית לעסקי שירות מקומיים, עם אזורי פרויקטים, מסרים שיווקיים ועיצוב רספונסיבי."
     },
-    "stack": ["React", "GitHub Pages", "Template"],
+    "stack": [
+      "React",
+      "GitHub Pages",
+      "Template"
+    ],
     "href": "https://delevski.github.io/professional-services-template/#projects",
     "preview": "/apps/professional-services-template.png"
   },
@@ -40,7 +70,11 @@
       "en": "Polished Pilates studio template with premium visual direction, offer sections, and business-ready presentation.",
       "he": "תבנית מלוטשת לסטודיו פילאטיס עם כיוון ויזואלי פרימיום, אזורי הצעה והצגה עסקית מוכנה."
     },
-    "stack": ["React", "Responsive UI", "Branding"],
+    "stack": [
+      "React",
+      "Responsive UI",
+      "Branding"
+    ],
     "href": "https://delevski.github.io/PilatesTemplate/",
     "preview": "/apps/pilates-template.png"
   },
@@ -55,7 +89,11 @@
       "en": "Interactive real-estate UI concept built to explore ORA presentation, visual hierarchy, and conversion flow.",
       "he": "קונספט UI אינטראקטיבי לנדל\"ן שנבנה לבדיקת הצגת ORA, היררכיה ויזואלית וזרימת המרה."
     },
-    "stack": ["React", "UI Prototype", "Real Estate"],
+    "stack": [
+      "React",
+      "UI Prototype",
+      "Real Estate"
+    ],
     "href": "https://delevski.github.io/ORA-Test-Build-UI/",
     "preview": "/apps/ora-test-build-ui.png"
   }

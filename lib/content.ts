@@ -122,6 +122,7 @@ export function getProjects(locale: Locale = "en"): ProjectView[] {
   const projects = readJson<Project[]>("projects.json");
   return projects.map((p) => ({
     ...p,
+    name: p.localizedName ? pickLocalized(p.localizedName, locale) : p.name,
     description: pickLocalized(p.description, locale),
   }));
 }
@@ -129,6 +130,7 @@ export function getProjects(locale: Locale = "en"): ProjectView[] {
 export function getApps(locale: Locale = "en"): AppView[] {
   return readJson<App[]>("apps.json").map((a) => ({
     ...a,
+    name: a.localizedName ? pickLocalized(a.localizedName, locale) : a.name,
     description: pickLocalized(a.description, locale),
     tagline: pickLocalized(a.tagline, locale),
   }));
