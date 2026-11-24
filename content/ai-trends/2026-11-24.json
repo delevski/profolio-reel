@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-24",
+  "trendOfTheDay": {
+    "slug": "2026-11-24-voice-isolator-v1-open-source-48-khz-voice-separation-for-live-and-recorded-audi",
+    "title": "Voice Isolator v1: Open-Source 48 kHz Voice Separation for Live and Recorded Audio",
+    "titleHe": "Voice Isolator v1: הפרדת קול בקוד פתוח ב-48 kHz לשידור חי והקלטות",
+    "excerpt": "Inworld releases an Apache-licensed voice isolation model in two variants—one for offline processing, one for real-time streaming—trained on 10,000 hours of multi-language speech and noise.",
+    "excerptHe": "Inworld משחררת מודל בידוד קול תחת רישיון Apache, בשתי גרסאות—אחת לעיבוד לא מקוון, אחת לשידור בזמן אמת—שהוכשרה על 10,000 שעות של דיבור רב-לשוני וקול רעש.",
+    "sourceHref": "https://huggingface.co/inworld/voice-isolator",
+    "image": "/blog/ai-trends/2026-11-24-voice-isolator-v1-open-source-48-khz-voice-separation-for-live-and-recorded-audi.webp",
+    "imageAlt": "Abstract illustration for: Voice Isolator v1: Open-Source 48 kHz Voice Separation for Live and Recorded Audio"
+  },
+  "items": [
+    {
+      "id": "2026-11-24-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 20850,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 64362,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 69975,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12392,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 71580,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 5666,
+      "tag": "image-text-to-text",
+      "downloads": 69042,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5666, downloads: 69042.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1195,
+      "tag": "image-text-to-text",
+      "downloads": 1913407,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 1195, downloads: 1913407.",
+        "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-24-huggingface-8",
+      "source": "huggingface",
+      "title": "inworld/voice-isolator",
+      "href": "https://huggingface.co/inworld/voice-isolator",
+      "stars": 777,
+      "tag": "audio-to-audio",
+      "downloads": 12733,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png",
+      "summary": {
+        "en": "Voice Isolator is an audio processing model that separates and cleans voice signals from background noise. It's useful for improving audio quality in real-time applications like transcription and voice assistants.",
+        "he": "מודל שמנקה קול מרעשים בחקלאות. זה עוזר לאפליקציות שמע כמו תמלול וסייעים קוליים."
+      }
+    },
+    {
+      "id": "2026-11-24-huggingface-9",
+      "source": "huggingface",
+      "title": "tencent/Hy4-flash",
+      "href": "https://huggingface.co/tencent/Hy4-flash",
+      "stars": 667,
+      "tag": "image-text-to-text",
+      "downloads": 9167,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4-flash.png",
+      "summary": {
+        "en": "Hy4-flash is Tencent's lightweight vision-language model optimized for fast inference on images and text. It balances accuracy with speed for practical deployment in resource-constrained environments.",
+        "he": "מודל קל של טנסנט שמבין תמונות וטקסט במהירות. הוא טוב למכשירים עם משאבים מוגבלים."
+      }
+    },
+    {
+      "id": "2026-11-24-huggingface-10",
+      "source": "huggingface",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "stars": 707,
+      "tag": "image-text-to-text",
+      "downloads": 573775,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png",
+      "summary": {
+        "en": "Inkling-2-Mini-Uncensored-GGUF is a quantized version of the Inkling vision-language model with minimal content restrictions. It enables developers to run powerful multimodal AI locally without filtering constraints.",
+        "he": "גרסה מקומית של מודל ראיה וטקסט ללא סינון תוכן. מאפשרת הרצה עצמאית על מחשבים אישיים."
+      }
+    }
+  ]
+}

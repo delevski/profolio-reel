@@ -1,18 +1,18 @@
 [
   {
-    "id": "2026-11-23-github-1",
+    "id": "2026-11-24-github-1",
     "title": "elementalsouls/Claude-BugHunter",
     "source": "GitHub",
     "description": {
-      "en": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "en": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 19029,
+    "stars": 20850,
     "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter"
   },
   {
-    "id": "2026-11-23-github-2",
+    "id": "2026-11-24-github-2",
     "title": "HKUDS/CLI-Anything",
     "source": "GitHub",
     "description": {
@@ -20,11 +20,11 @@
       "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 63288,
+    "stars": 64362,
     "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
-    "id": "2026-11-23-github-3",
+    "id": "2026-11-24-github-3",
     "title": "jingyaogong/minimind",
     "source": "GitHub",
     "description": {
@@ -32,11 +32,11 @@
       "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/jingyaogong/minimind",
-    "stars": 69266,
+    "stars": 69975,
     "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
-    "id": "2026-11-23-github-4",
+    "id": "2026-11-24-github-4",
     "title": "openvinotoolkit/openvino",
     "source": "GitHub",
     "description": {
@@ -44,79 +44,79 @@
       "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openvinotoolkit/openvino",
-    "stars": 12217,
+    "stars": 12392,
     "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino"
   },
   {
-    "id": "2026-11-23-github-5",
+    "id": "2026-11-24-github-5",
     "title": "cathrynlavery/diagram-design",
     "source": "GitHub",
     "description": {
-      "en": "A specialized diagram design system for AI code editors with 52 diagram types using pure HTML and SVG, eliminating bloated rendering libraries. Designed for Claude Code, GitHub Copilot, Cursor, and other AI-native development tools.",
-      "he": "ספריית דיאגרמות עם 52 סוגים שונים ל-Claude Code וכלים דומים, בנויה מ-HTML ו-SVG טהורים ללא תלויות כבדות."
+      "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 70725,
+    "stars": 71580,
     "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design"
   },
   {
-    "id": "2026-11-23-huggingface-6",
+    "id": "2026-11-24-huggingface-6",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5301, downloads: 41888.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5666, downloads: 69042.",
       "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 5301,
+    "stars": 5666,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   },
   {
-    "id": "2026-11-23-huggingface-7",
+    "id": "2026-11-24-huggingface-7",
     "title": "unsloth/Inkling-2-Mini-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1010, downloads: 1292888.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1195, downloads: 1913407.",
       "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "stars": 1010,
+    "stars": 1195,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png"
   },
   {
-    "id": "2026-11-23-huggingface-8",
+    "id": "2026-11-24-huggingface-8",
     "title": "inworld/voice-isolator",
     "source": "Hugging Face",
     "description": {
-      "en": "A voice isolation model that separates speech from background noise in audio processing tasks. Useful for cleaning audio streams in real-time applications and voice-based AI systems.",
-      "he": "מודל שמנקה קול מרעשים בתקליטים, שימושי לאפליקציות שמע בזמן אמת ומערכות קול מבוססות AI."
+      "en": "Voice Isolator is an audio processing model that separates and cleans voice signals from background noise. It's useful for improving audio quality in real-time applications like transcription and voice assistants.",
+      "he": "מודל שמנקה קול מרעשים בחקלאות. זה עוזר לאפליקציות שמע כמו תמלול וסייעים קוליים."
     },
     "href": "https://huggingface.co/inworld/voice-isolator",
-    "stars": 696,
+    "stars": 777,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png"
   },
   {
-    "id": "2026-11-23-huggingface-9",
+    "id": "2026-11-24-huggingface-9",
+    "title": "tencent/Hy4-flash",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Hy4-flash is Tencent's lightweight vision-language model optimized for fast inference on images and text. It balances accuracy with speed for practical deployment in resource-constrained environments.",
+      "he": "מודל קל של טנסנט שמבין תמונות וטקסט במהירות. הוא טוב למכשירים עם משאבים מוגבלים."
+    },
+    "href": "https://huggingface.co/tencent/Hy4-flash",
+    "stars": 667,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4-flash.png"
+  },
+  {
+    "id": "2026-11-24-huggingface-10",
     "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "An uncensored quantized version of the Inkling-2-Mini multimodal model optimized for local deployment with high download adoption. Enables image-text understanding without content restrictions.",
-      "he": "גרסה מותאמת של מודל Inkling-2-Mini שמבינה תמונות וטקסט, מותאמת להרצה מקומית על מחשבים אישיים."
+      "en": "Inkling-2-Mini-Uncensored-GGUF is a quantized version of the Inkling vision-language model with minimal content restrictions. It enables developers to run powerful multimodal AI locally without filtering constraints.",
+      "he": "גרסה מקומית של מודל ראיה וטקסט ללא סינון תוכן. מאפשרת הרצה עצמאית על מחשבים אישיים."
     },
     "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "stars": 585,
+    "stars": 707,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png"
-  },
-  {
-    "id": "2026-11-23-huggingface-10",
-    "title": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "source": "Hugging Face",
-    "description": {
-      "en": "A Qwen 27B multimodal model adapted for Pi devices, combining image-text capabilities with lightweight deployment for edge computing. Bridges large model performance with resource-constrained environments.",
-      "he": "מודל Qwen בגודל 27B המותאם להרצה על מכשירי Pi קטנים, משלב יכולות ראיה וטקסט עם צריכת משאבים נמוכה."
-    },
-    "href": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
-    "stars": 1016,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/harness-hub/Qwen3.8-27B-pi-adapted.png"
   }
 ]

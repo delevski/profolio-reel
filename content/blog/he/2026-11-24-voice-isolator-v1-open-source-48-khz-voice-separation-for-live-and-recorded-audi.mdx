@@ -1,0 +1,165 @@
+---
+title: "Voice Isolator v1: הפרדת קול בקוד פתוח ב-48 kHz לשידור חי והקלטות"
+excerpt: "Inworld משחררת מודל בידוד קול תחת רישיון Apache, בשתי גרסאות—אחת לעיבוד לא מקוון, אחת לשידור בזמן אמת—שהוכשרה על 10,000 שעות של דיבור רב-לשוני וקול רעש."
+---
+
+איכות הקול חשובה. בין אם אתה תמלל פודקאסט שהוקלט בבית קפה, מפעיל עוזר קול על קלט רועש, או מעבד שיחות חיות, קול רעש בחזקת הרקע מפחית הן את חוויית המשתמש והן את ביצועי המודלים הבאים בשרשרת. Voice Isolator v1 של Inworld פותר זאת על ידי הפרדת קול מרעש ב-48 kHz, זמין תחת רישיון Apache-2.0 בשתי תצורות: מודל לא מקוון לאיכות מקסימלית ומודל שידור לאפליקציות בזמן אמת עם 20 ms של השהיית אלגוריתמית.
+
+הפרויקט מגיע כחבילת Python עם כלי CLI, מה שהופך אותו נגיש לחוקרים ולמהנדסי ייצור כאחד. הוא מעוצב כדי לשמר זהות דובר וקולות לא מילוליים—צחוק, נשימות, אנחות—תוך הסרת רעש סביבתי, קולות מתחרים, מוזיקה והד חדרים.
+
+## למה זה חשוב
+
+איכות אודיו היא צוואר בקבוק בהרבה צינורות עיבוד. הקלטות רועשות מפחיתות דיוק תמלול, ביצועי עוזר קול וגודל מערך נתונים. פתרונות קיימים לעתים קרובות או מציגים חפצים, דורשים חומרה מיוחדת, או חסרים בגמישות להפעיל הן לא מקוון והן בשידור חי.
+
+Voice Isolator מטפל בשלוש צרכים קונקרטיים:
+
+- **קיוּרציה של מערך נתונים**: מערכי דיבור נקיים שבהם זהות הדובר שורדת, שימושי להכשרת מודלים של קול או בניית קורפוסי הכשרה באיכות גבוהה.
+- **אפליקציות חיות**: שיפור קול בזמן אמת לשיחות, זרמים ועוזרי קול עם השהיה מוגבלת (63 ms ב-20 ms look-ahead).
+- **הכנת תוכן**: עיבוד מקדים של הקלטות לפני פרסום או השמעה, עם היכולת להוציא הן את הקול המבודד והן את הרקע שהוסר כקבצים נפרדים.
+
+המודל אינו בוחר דובר—הוא לא מזהה *מי* מדבר—והוא מבצע הסרת רעש ולא שחזור. כאשר שני אנשים מדברים בו-זמנית, הוא שומר על הקול החזק יותר ובדרך כלל מסיר אחד שהוא כמה dB שקט יותר; קולות ברמות דומות בדרך כלל שניהם נשמרים. שחזור (מילוי רוחב פס חסר או התאוששות פרט אבוד) מתוכנן לגרסה 2.
+
+## איך זה עובד
+
+### סקירת ארכיטקטורה
+
+Voice Isolator משתמש ברשת dual-path split-band הפועלת על Short-Time Fourier Transform (STFT). הקלט מעובד ב-48 kHz, מונו, עם גודל FFT של 2048 וגודל hop של 480 דגימות (פריימים של 10 ms).
+
+הספקטרום מחולק ל-46 פסי תדר—צרים בתדרים נמוכים, רחבים בתדרים גבוהים—ויוצרים טוקן אחד לפס לפריים. שבעה בלוקים דומים לטרנספורמר משפרים את הטוקנים הללו:
+
+- **ארבעה בלוקים** מתחלפים בין attention בזמן (עם rotary position embeddings ו-exclusive self-attention) ואחריו cross-band attention.
+- **שלושה בלוקים** משתמשים בשכבות Mamba לאורך ציר הזמן, ואז על פני פסים (עם גודל מצב 16).
+
+כל פס מייצר שני פלטים: מסכה מורכבת מוגבלת ושיורי per-bin מוגבלים, המתווספים לספקטרום הקלט. התוצאה הפוכה חזרה לאודיו.
+
+המודל לא מקוון (`voice-isolator-v1`) הוא non-causal: כל פריים רואה את חלון ההקשר המלא שלו של 8 שניות, מה שמאפשר זרימת מידע דו-כיוונית. קבצים ארוכים מעובדים בחלקים חופפים של 8 שניות (חפיפה של 2 שניות).
+
+המודל בזמן אמת (`voice-isolator-v1-realtime`) הוא causal עם look-ahead מאומן של 0, 20 או 40 ms. הוא נושא embedding look-ahead ומעבד אודיו כזרם, מה שמאפשר אפליקציות חיות.
+
+```mermaid
+flowchart TD
+    A["48 kHz mono input"] --> B["STFT<br/>n_fft=2048, hop=480"]
+    B --> C["Split into 46<br/>frequency bands"]
+    C --> D["7 transformer blocks<br/>4× time-attention +<br/>3× Mamba"]
+    D --> E["Per-band mask<br/>+ residual"]
+    E --> F["Combine & inverse STFT"]
+    F --> G["Isolated voice<br/>+ background residual"]
+```
+
+### גרסאות מודל
+
+| היבט | לא מקוון (`v1`) | בזמן אמת (`v1-realtime`) |
+|--------|---|---|
+| מקרה שימוש | אודיו מוקלט, לא רגיש לשהיה | אודיו חי, צינורות שידור |
+| עיבוד | Non-causal, הקשר של 8 שניות | Causal, 20 ms look-ahead |
+| פרמטרים | 64.0M | 58.2M |
+| השהיה | ללא (עיבוד batch) | 63 ms (ב-20 ms look-ahead) |
+
+### הכשרה והערכה
+
+המודל הוכשר על בערך 10,000 שעות של אודיו ייחודי:
+
+- **מקורות דיבור**: דיבור קריאה ודיבור שיחה בשפות מרובות, דיבור ביטויי וקולות דמויות, דיבור לחוש, שירה וקולות לא מילוליים של הדובר (צחוק, נשימות, אנחות).
+- **רעש**: רעש סביבתי וביתי, תנועה, גשם, רוח, מוזיקה, קול קהל, אירועים חולפים מבודדים, דוברים מתחרים, תגובות חדרים, הידרדרות טלפוניה וחפצי codec.
+- **נתונים אמיתיים**: הקלטות נקיות ורועשות של אותו דיבור שנתפסו בחדרים.
+
+מטרת ההכשרה היא מפורשת: החזר את הקול כפי שהוקלט, הסר הכל אחר (רעש, מוזיקה, קולות אחרים, זנב חדר), שמור על קולות וזמון של הדובר עצמו, ואל תמציא כלום.
+
+Inworld מפרסמת תוצאות על ה-VIBE (Voice Isolation Benchmark and Evals) benchmark, המדרגת מבודדי 48 kHz על שתי לוחות: הסרת רעש (למערכות שלא מוסיפות אנרגיה יתרה מחוץ לפס הקלט) ושחזור (לאלו שעושות). ניקוד מחושב על מערך ההערכה הפנימי של Inworld, שלא מופץ.
+
+## איך לנסות זאת
+
+### התקנה
+
+```bash
+pip install inworld-voice-isolation
+```
+
+או מהמקור:
+
+```bash
+git clone https://github.com/inworld-ai/voice-isolator
+cd voice-isolator
+pip install -e .
+```
+
+### עיבוד לא מקוון
+
+הורד קובץ דוגמה:
+
+```bash
+curl -LO https://raw.githubusercontent.com/inworld-ai/voice-isolator/main/demo/examples/sample_14.wav
+```
+
+בודד את הקול:
+
+```bash
+voice-isolate sample_14.wav sample_14_clean.wav
+```
+
+זה מייצר שני קבצים: `sample_14_clean.wav` (קול מבודד) ו-`sample_14_clean_background.wav` (רקע שהוסר). שניהם float32 WAV ב-48 kHz, ויחד הם משחזרים את הקלט המיושר של מונו.
+
+### Python API (לא מקוון)
+
+```python
+from inworld import voice_isolation
+
+offline = voice_isolation.VoiceIsolator("inworld/voice-isolator")
+wav, sample_rate = voice_isolation.load_audio("sample_14.wav")
+voice = offline.isolate(wav, sample_rate)
+voice_isolation.save_audio("sample_14_clean.wav", voice, sample_rate, subtype="FLOAT")
+voice_isolation.save_audio("sample_14_clean_background.wav", wav - voice, sample_rate, subtype="FLOAT")
+```
+
+### שידור (בזמן אמת)
+
+```python
+import torch
+from inworld import voice_isolation
+
+live = voice_isolation.VoiceIsolator("inworld/voice-isolator",
+                                     mode="streaming", lookahead_frames=2)
+session = live.stream()
+wav, sample_rate = voice_isolation.load_audio("sample_14.wav")
+voice = []
+for start in range(0, len(wav), 960):  # 20 ms chunks
+    voice.append(session.push(wav[start:start + 960]))
+voice.append(session.flush())
+voice_isolation.save_audio("sample_14_streamed.wav", torch.cat(voice), sample_rate)
+```
+
+או דרך CLI:
+
+```bash
+voice-isolate sample_14.wav sample_14_streamed.wav --mode streaming --lookahead 2
+```
+
+### בחירת חומרה והתקן
+
+המודל פועל על GPUs של NVIDIA (נבדק על ארכיטקטורות Ampere, Hopper ו-Blackwell), Macs של Apple Silicon עם PyTorch 2.6+ (Metal backend), וCPU. השתמש ב-`--device` לבחירה מפורשת. משקלים מורידים בשימוש ראשון עם אימות checksum.
+
+לפרטים נוספים, כולל אפשרויות כמו `--output-sr`, `--background` ו-`--no-background`, בדוק את ה-README.
+
+## למי זה מיועד (וגבולות)
+
+**התאמה טובה:**
+- קיוּרציה וניקוי מערך נתונים של דיבור
+- עיבוד מקדים לצינורות תמלול
+- שיחות קול חיות וזרמים
+- חילוץ backing tracks או שיורי רעש להפרדת מוזיקה/וקאלים
+- כל זרימת עבודה שבה זהות הדובר חייבת להישמר
+
+**לא מעוצב עבור:**
+- זיהוי או בחירת דובר (הוא לא יודע *מי* מדבר)
+- שחזור אודיו (מילוי רוחב פס חסר או התאוששות פרט אבוד—מתוכנן לגרסה 2)
+- הפרדת מספר דוברים לטראקים בודדים (הוא שומר על הקול החזק יותר כאשר שניים מדברים בו-זמנית)
+
+המודל מוכן לייצור לעבודות הסרת רעש. GPUs קטנים יותר לא נבדקו; בדוק את מאגר GitHub לעדכונים בנוגע לתמיכה.
+
+## קישורים
+
+- **כרטיס מודל ומשקלים**: https://huggingface.co/inworld/voice-isolator
+- **מאגר**: https://github.com/inworld-ai/voice-isolator
+- **דמו אינטראקטיבי וbenchmark**: ראה מאגר GitHub עבור ספריות demo ו-bench
+- **מדריך הגדרת סוכן**: ראה AGENTS.md במאגר
+
