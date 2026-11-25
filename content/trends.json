@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-11-24-github-1",
+    "id": "2026-11-25-github-1",
     "title": "elementalsouls/Claude-BugHunter",
     "source": "GitHub",
     "description": {
@@ -8,11 +8,11 @@
       "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 20850,
+    "stars": 22373,
     "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter"
   },
   {
-    "id": "2026-11-24-github-2",
+    "id": "2026-11-25-github-2",
     "title": "HKUDS/CLI-Anything",
     "source": "GitHub",
     "description": {
@@ -20,11 +20,11 @@
       "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 64362,
+    "stars": 65401,
     "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
-    "id": "2026-11-24-github-3",
+    "id": "2026-11-25-github-3",
     "title": "jingyaogong/minimind",
     "source": "GitHub",
     "description": {
@@ -32,11 +32,11 @@
       "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/jingyaogong/minimind",
-    "stars": 69975,
+    "stars": 70782,
     "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
-    "id": "2026-11-24-github-4",
+    "id": "2026-11-25-github-4",
     "title": "openvinotoolkit/openvino",
     "source": "GitHub",
     "description": {
@@ -44,11 +44,11 @@
       "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openvinotoolkit/openvino",
-    "stars": 12392,
+    "stars": 12580,
     "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino"
   },
   {
-    "id": "2026-11-24-github-5",
+    "id": "2026-11-25-github-5",
     "title": "cathrynlavery/diagram-design",
     "source": "GitHub",
     "description": {
@@ -56,67 +56,67 @@
       "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 71580,
+    "stars": 72632,
     "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design"
   },
   {
-    "id": "2026-11-24-huggingface-6",
+    "id": "2026-11-25-huggingface-6",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5666, downloads: 69042.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5903, downloads: 96527.",
       "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 5666,
+    "stars": 5903,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   },
   {
-    "id": "2026-11-24-huggingface-7",
+    "id": "2026-11-25-huggingface-7",
     "title": "unsloth/Inkling-2-Mini-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1195, downloads: 1913407.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1311, downloads: 2445633.",
       "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "stars": 1195,
+    "stars": 1311,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png"
   },
   {
-    "id": "2026-11-24-huggingface-8",
+    "id": "2026-11-25-huggingface-8",
     "title": "inworld/voice-isolator",
     "source": "Hugging Face",
     "description": {
-      "en": "Voice Isolator is an audio processing model that separates and cleans voice signals from background noise. It's useful for improving audio quality in real-time applications like transcription and voice assistants.",
-      "he": "מודל שמנקה קול מרעשים בחקלאות. זה עוזר לאפליקציות שמע כמו תמלול וסייעים קוליים."
+      "en": "Trending Hugging Face model (audio-to-audio). Likes: 851, downloads: 15244.",
+      "he": "טרנד חדש: inworld/voice-isolator. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/inworld/voice-isolator",
-    "stars": 777,
+    "stars": 851,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png"
   },
   {
-    "id": "2026-11-24-huggingface-9",
-    "title": "tencent/Hy4-flash",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Hy4-flash is Tencent's lightweight vision-language model optimized for fast inference on images and text. It balances accuracy with speed for practical deployment in resource-constrained environments.",
-      "he": "מודל קל של טנסנט שמבין תמונות וטקסט במהירות. הוא טוב למכשירים עם משאבים מוגבלים."
-    },
-    "href": "https://huggingface.co/tencent/Hy4-flash",
-    "stars": 667,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4-flash.png"
-  },
-  {
-    "id": "2026-11-24-huggingface-10",
+    "id": "2026-11-25-huggingface-9",
     "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Inkling-2-Mini-Uncensored-GGUF is a quantized version of the Inkling vision-language model with minimal content restrictions. It enables developers to run powerful multimodal AI locally without filtering constraints.",
-      "he": "גרסה מקומית של מודל ראיה וטקסט ללא סינון תוכן. מאפשרת הרצה עצמאית על מחשבים אישיים."
+      "en": "An uncensored quantized version of Inkling-2-Mini optimized for local deployment, enabling offline image-text-to-text processing without content restrictions. Popular for developers building unrestricted multimodal AI applications.",
+      "he": "גרסה ללא צנזורה של מודל תמונה-טקסט שמותאמת להרצה מקומית. מעולה למפתחים שרוצים בקרה מלאה על יישומי AI."
     },
     "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "stars": 707,
+    "stars": 794,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png"
+  },
+  {
+    "id": "2026-11-25-huggingface-10",
+    "title": "SulphurAI/Sulphur-3",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Sulphur-3 is a trending language model with strong community adoption, offering practical performance for general-purpose NLP tasks. Gaining traction as a viable alternative to larger proprietary models.",
+      "he": "מודל שפה חדש שמושך הרבה עניין בקהילה. אפשרות טובה למשימות NLP בלי צורך במודלים ענקיים."
+    },
+    "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+    "stars": 980,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png"
   }
 ]
