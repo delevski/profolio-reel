@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-26",
+  "trendOfTheDay": {
+    "slug": "2026-11-26-sulphur-3-an-uncensored-video-generation-model-built-on-minimax-h3",
+    "title": "Sulphur-3: An Uncensored Video Generation Model Built on MiniMax H3",
+    "titleHe": "Sulphur-3: מודל יצירת וידאו ללא צנזורה המבוסס על MiniMax H3",
+    "excerpt": "Sulphur-3 is an open-source video generation model derived from MiniMax H3, offering multiple deployment options and optional correction tools for community use.",
+    "excerptHe": "Sulphur-3 הוא מודל יצירת וידאו בקוד פתוח הנגזר מ-MiniMax H3, המציע אפשרויות פריסה מרובות וכלים תיקון אופציונליים לשימוש הקהילה.",
+    "sourceHref": "https://huggingface.co/SulphurAI/Sulphur-3",
+    "image": "/blog/ai-trends/2026-11-26-sulphur-3-an-uncensored-video-generation-model-built-on-minimax-h3.webp",
+    "imageAlt": "Abstract illustration for: Sulphur-3: An Uncensored Video Generation Model Built on MiniMax H3"
+  },
+  "items": [
+    {
+      "id": "2026-11-26-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 23903,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 66091,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 71447,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12750,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 73540,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 6143,
+      "tag": "image-text-to-text",
+      "downloads": 96527,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 6143, downloads: 96527.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1421,
+      "tag": "image-text-to-text",
+      "downloads": 2445633,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 1421, downloads: 2445633.",
+        "he": "טרנד חדש: unsloth/Inkling-2-Mini-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-huggingface-8",
+      "source": "huggingface",
+      "title": "inworld/voice-isolator",
+      "href": "https://huggingface.co/inworld/voice-isolator",
+      "stars": 924,
+      "tag": "audio-to-audio",
+      "downloads": 15244,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inworld/voice-isolator.png",
+      "summary": {
+        "en": "Trending Hugging Face model (audio-to-audio). Likes: 924, downloads: 15244.",
+        "he": "טרנד חדש: inworld/voice-isolator. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-huggingface-9",
+      "source": "huggingface",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "stars": 875,
+      "tag": "image-text-to-text",
+      "downloads": 762491,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 875, downloads: 762491.",
+        "he": "טרנד חדש: AtomicChat/Inkling-2-Mini-Uncensored-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-11-26-huggingface-10",
+      "source": "huggingface",
+      "title": "SulphurAI/Sulphur-3",
+      "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "stars": 1164,
+      "downloads": 189735,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png",
+      "summary": {
+        "en": "Sulphur-3 is a trending language model on Hugging Face with strong community engagement (1,164 likes, 189,735 downloads). It represents the growing ecosystem of specialized open-source models optimized for various deployment scenarios.",
+        "he": "Sulphur-3 הוא מודל שפה פופולרי שהורדו אותו כמעט 190,000 פעמים. זה מראה איך קהילת הקוד הפתוח יוצרת מודלים חדשים וחזקים."
+      }
+    }
+  ]
+}

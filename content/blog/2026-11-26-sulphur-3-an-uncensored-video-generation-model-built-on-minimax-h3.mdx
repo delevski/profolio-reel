@@ -1,0 +1,109 @@
+---
+title: "Sulphur-3: An Uncensored Video Generation Model Built on MiniMax H3"
+excerpt: "Sulphur-3 is an open-source video generation model derived from MiniMax H3, offering multiple deployment options and optional correction tools for community use."
+date: "2026-11-26"
+readTime: "3 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-11-26-sulphur-3-an-uncensored-video-generation-model-built-on-minimax-h3.webp"
+imageAlt: "Abstract illustration for: Sulphur-3: An Uncensored Video Generation Model Built on MiniMax H3"
+coverKind: "generated"
+sourceHref: "https://huggingface.co/SulphurAI/Sulphur-3"
+---
+
+Sulphur-3 represents a practical extension of the MiniMax H3 video generation framework. Released under the MiniMax H3 Community License, it provides an alternative checkpoint for users working with H3-based video synthesis, with particular attention to deployment flexibility and optional post-processing workflows.
+
+The model has accumulated 1,164 likes and 189,735 downloads on Hugging Face, indicating sustained community interest in open-source video generation tools. The project includes multiple file variants, quantized options for lower-VRAM systems, and an optional corrector module that integrates with ComfyUI.
+
+## Why it matters
+
+Video generation remains computationally demanding, and deployment flexibility is critical for adoption. Sulphur-3 addresses this by offering:
+
+- **Multiple checkpoint variants** for different use cases and hardware constraints
+- **Quantized versions** explicitly designed for systems with limited VRAM
+- **Optional correction pipeline** that works with H3 models generally, not just this checkpoint
+- **Clear licensing** under the MiniMax H3 Community License, enabling derivative work and community contribution
+
+The availability of lower-VRAM options and optional post-processing suggests the project is oriented toward practical deployment rather than benchmark optimization alone. The inclusion of alternative model recommendations (such as TenStrip's merges) indicates a collaborative ecosystem approach rather than competitive positioning.
+
+## How it works
+
+Sulphur-3 is built as a derivative of MiniMax H3. The core model is distributed as `s3.safetensors`, which runs as a standard H3 checkpoint without additional dependencies.
+
+### Architecture and variants
+
+The repository includes several checkpoint variants:
+
+- **s3.safetensors**: The primary recommended checkpoint
+- **s3_raw.safetensors**: The model without reinforcement learning LoRA applied
+- **s3_raw_lora.safetensors**: The raw variant packaged as a LoRA adapter
+- **s3_ref2va.safetensors**: A Ref2VA variant (not trained, per the documentation)
+- **Quantized versions**: Located in the `quantized/` directory for reduced memory footprint
+
+### Optional correction pipeline
+
+The corrector is an optional module that can improve output quality. It requires:
+
+- The `s3_corrector.safetensors` file
+- ComfyUI with the provided nodes and workflow (included in `S3_ComfyUI.zip`)
+- Placement of the corrector in `ComfyUI/models/h3_correctors/`
+
+The corrector is compatible with other H3 models, not exclusively Sulphur-3.
+
+### Data flow
+
+```mermaid
+flowchart TD
+    A["Video prompt input"] --> B["MiniMax H3 base model"]
+    B --> C["s3.safetensors checkpoint"]
+    C --> D{"Use corrector?"}
+    D -->|"No"| E["Video output"]
+    D -->|"Yes"| F["s3_corrector module"]
+    F --> G["ComfyUI workflow"]
+    G --> E
+    H["Quantized variants"] -.-> C
+```
+
+## How to try it
+
+The basic workflow requires minimal setup:
+
+1. Download `s3.safetensors` from the repository
+2. Run it as a standard MiniMax H3 model using your existing H3 inference setup
+
+For lower-VRAM systems, quantized versions are available in the `quantized/` directory.
+
+To use the optional corrector:
+
+1. Download `s3_corrector.safetensors`
+2. Download and extract `S3_ComfyUI.zip`
+3. Place the corrector file in `ComfyUI/models/h3_correctors/`
+4. Load the included workflow in ComfyUI
+
+For detailed setup instructions, configuration options, and troubleshooting, refer to the full README on the Hugging Face model card.
+
+## Who it's for (and limits)
+
+**Suited for:**
+
+- Researchers and developers working with MiniMax H3 video generation
+- Users with hardware constraints who need quantized checkpoints
+- Teams using ComfyUI for video synthesis workflows
+- Projects exploring H3-based model derivatives and fine-tuning
+
+**Limitations and considerations:**
+
+- Requires existing familiarity with MiniMax H3 and its inference requirements
+- The corrector is optional; baseline performance without it depends on the specific use case
+- The Ref2VA variant is explicitly noted as "not trained," suggesting it may be experimental
+- Experimental files are included in the repository; the documentation recommends caution with these
+- Deployment and performance characteristics are not detailed in the available material—check the README for specific benchmarks or requirements
+
+The project acknowledges that other community members have created merged checkpoints incorporating Sulphur-3, and explicitly recommends exploring alternatives like TenStrip's work.
+
+## Links
+
+- **Model repository**: https://huggingface.co/SulphurAI/Sulphur-3
+- **Community**: [X/Twitter](https://x.com/FusionCow11), [Discord](https://discord.gg/C3d56f39Ah)
+- **License**: MiniMax H3 Community License (see LICENSE file in repository)
+
