@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-27",
+  "trendOfTheDay": {
+    "slug": "2026-11-27-ternary-bonsai-2-5-27b-a-6gb-quantized-model-built-for-agentic-ai",
+    "title": "Ternary Bonsai 2.5 27B: A 6GB Quantized Model Built for Agentic AI",
+    "titleHe": "Ternary Bonsai 2.5 27B: מודל מכומתי בגודל 6GB שנבנה עבור AI מבוסס סוכנים",
+    "excerpt": "Prism ML's latest ternary-quantized model achieves near-FP16 performance on tool calling and coding tasks while fitting in under 10GB—a practical option for resource-constrained deployments of agentic systems.",
+    "excerptHe": "המודל החדש של Prism ML משיג ביצועים קרובים ל-FP16 במשימות קריאת כלים וקוד תוך התאמה לפחות מ-10GB — אפשרות מעשית לפריסות מוגבלות במשאבים של מערכות סוכנים.",
+    "sourceHref": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "image": "/blog/ai-trends/2026-11-27-ternary-bonsai-2-5-27b-a-6gb-quantized-model-built-for-agentic-ai.webp",
+    "imageAlt": "Abstract illustration for: Ternary Bonsai 2.5 27B: A 6GB Quantized Model Built for Agentic AI"
+  },
+  "items": [
+    {
+      "id": "2026-11-27-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 25450,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 66731,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 72059,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12894,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 74239,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 6375,
+      "tag": "image-text-to-text",
+      "downloads": 155741,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1543,
+      "tag": "image-text-to-text",
+      "downloads": 3302340,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-huggingface-8",
+      "source": "huggingface",
+      "title": "SulphurAI/Sulphur-3",
+      "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "stars": 1309,
+      "downloads": 539421,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-huggingface-9",
+      "source": "huggingface",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "stars": 973,
+      "tag": "image-text-to-text",
+      "downloads": 1059763,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-27-huggingface-10",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 576,
+      "tag": "text-generation",
+      "downloads": 382546,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "Ternary-Bonsai-2.5-27B is a quantized text-generation model offering efficient inference for developers building lightweight AI applications. With 382k downloads, it demonstrates strong adoption for resource-constrained deployments.",
+        "he": "Ternary-Bonsai-2.5-27B הוא מודל טקסט שנדחס לעבודה מהירה ויעילה. הוא פופולרי בקרב מפתחים שצריכים AI חזק אבל קל."
+      }
+    }
+  ]
+}
