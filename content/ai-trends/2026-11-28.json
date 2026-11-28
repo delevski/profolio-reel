@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-28",
+  "trendOfTheDay": null,
+  "items": [
+    {
+      "id": "2026-11-28-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 26699,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 67246,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 72413,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 12996,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 74698,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 6532,
+      "tag": "image-text-to-text",
+      "downloads": 177012,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1635,
+      "tag": "image-text-to-text",
+      "downloads": 3621301,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-huggingface-8",
+      "source": "huggingface",
+      "title": "SulphurAI/Sulphur-3",
+      "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "stars": 1402,
+      "downloads": 759937,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-huggingface-9",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 671,
+      "tag": "text-generation",
+      "downloads": 473980,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-28-huggingface-10",
+      "source": "huggingface",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "stars": 1056,
+      "tag": "image-text-to-text",
+      "downloads": 1297386,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    }
+  ]
+}
