@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "trendOfTheDay": {
+    "slug": "2026-11-30-kandinsky-imagesr-2-0-a-diffusion-based-approach-to-image-upscaling-and-restorat",
+    "title": "Kandinsky ImageSR 2.0: A Diffusion-Based Approach to Image Upscaling and Restoration",
+    "titleHe": "Kandinsky ImageSR 2.0: גישה מבוססת דיפוזיה לשיפור וטיפול בתמונות",
+    "excerpt": "Kandinsky ImageSR 2.0 brings diffusion model-based image enhancement to developers, supporting native-resolution refinement and 2× to 4× upscaling with configurable quality trade-offs.",
+    "excerptHe": "Kandinsky ImageSR 2.0 מביא שיפור תמונות מבוסס מודל דיפוזיה למפתחים, תומך בשיפור ברזולוציה מקורית והגדלה ×2 עד ×4 עם פשרויות איכות הניתנות להגדרה.",
+    "sourceHref": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "image": "/blog/ai-trends/2026-11-30-kandinsky-imagesr-2-0-a-diffusion-based-approach-to-image-upscaling-and-restorat.webp",
+    "imageAlt": "Abstract illustration for: Kandinsky ImageSR 2.0: A Diffusion-Based Approach to Image Upscaling and Restoration"
+  },
+  "items": [
+    {
+      "id": "2026-11-30-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 29613,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 68608,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 73495,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13247,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 75968,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 6857,
+      "tag": "image-text-to-text",
+      "downloads": 241735,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-huggingface-7",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 940,
+      "tag": "text-generation",
+      "downloads": 659285,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-huggingface-8",
+      "source": "huggingface",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "stars": 1780,
+      "tag": "image-text-to-text",
+      "downloads": 4246128,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-huggingface-9",
+      "source": "huggingface",
+      "title": "SulphurAI/Sulphur-3",
+      "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "stars": 1544,
+      "downloads": 966925,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "ALREADY COVERED"
+      }
+    },
+    {
+      "id": "2026-11-30-huggingface-10",
+      "source": "huggingface",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "href": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "stars": 464,
+      "tag": "image-to-image",
+      "downloads": 2958,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kandinskylab/Kandinsky-ImageSR-2.0.png",
+      "summary": {
+        "en": "Kandinsky ImageSR 2.0 enables high-quality image upscaling and restoration using advanced diffusion models. This tool is useful for developers building image enhancement features into applications.",
+        "he": "Kandinsky ImageSR 2.0 משפר תמונות בעזרת בינה מלאכותית מתקדמת. זה כלי שימושי למפתחים שרוצים להוסיף שיפור תמונות לאפליקציות שלהם."
+      }
+    }
+  ]
+}
