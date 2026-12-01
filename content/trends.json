@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-11-30-github-1",
+    "id": "2026-12-01-github-1",
     "title": "elementalsouls/Claude-BugHunter",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 29613,
+    "stars": 31620,
     "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter"
   },
   {
-    "id": "2026-11-30-github-2",
+    "id": "2026-12-01-github-2",
     "title": "HKUDS/CLI-Anything",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 68608,
+    "stars": 69386,
     "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
-    "id": "2026-11-30-github-3",
+    "id": "2026-12-01-github-3",
     "title": "jingyaogong/minimind",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/jingyaogong/minimind",
-    "stars": 73495,
+    "stars": 74252,
     "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
-    "id": "2026-11-30-github-4",
+    "id": "2026-12-01-github-4",
     "title": "openvinotoolkit/openvino",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openvinotoolkit/openvino",
-    "stars": 13247,
+    "stars": 13458,
     "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino"
   },
   {
-    "id": "2026-11-30-github-5",
+    "id": "2026-12-01-github-5",
     "title": "cathrynlavery/diagram-design",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 75968,
+    "stars": 77118,
     "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design"
   },
   {
-    "id": "2026-11-30-huggingface-6",
+    "id": "2026-12-01-huggingface-6",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 7142, downloads: 264829.",
+      "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 6857,
+    "stars": 7142,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   },
   {
-    "id": "2026-11-30-huggingface-7",
+    "id": "2026-12-01-huggingface-7",
     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "Trending Hugging Face model (text-generation). Likes: 1134, downloads: 793413.",
+      "he": "טרנד חדש: prism-ml/Ternary-Bonsai-2.5-27B-GGUF. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "stars": 940,
+    "stars": 1134,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png"
   },
   {
-    "id": "2026-11-30-huggingface-8",
-    "title": "unsloth/Inkling-2-Mini-GGUF",
+    "id": "2026-12-01-huggingface-8",
+    "title": "baidu/Unlimited-SVG",
     "source": "Hugging Face",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "Baidu's Unlimited-SVG model converts images and text descriptions into scalable vector graphics, enabling AI-powered design automation for web and print applications.",
+      "he": "מודל של באידו שהופך תמונות וטקסט לגרפיקה וקטורית, מה שמאפשר עיצוב אוטומטי בעזרת AI."
     },
-    "href": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-    "stars": 1780,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png"
+    "href": "https://huggingface.co/baidu/Unlimited-SVG",
+    "stars": 741,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
   },
   {
-    "id": "2026-11-30-huggingface-9",
+    "id": "2026-12-01-huggingface-9",
     "title": "SulphurAI/Sulphur-3",
     "source": "Hugging Face",
     "description": {
-      "en": "ALREADY COVERED",
-      "he": "ALREADY COVERED"
+      "en": "Trending Hugging Face model. Likes: 1639, downloads: 1033077.",
+      "he": "טרנד חדש: SulphurAI/Sulphur-3. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/SulphurAI/Sulphur-3",
-    "stars": 1544,
+    "stars": 1639,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png"
   },
   {
-    "id": "2026-11-30-huggingface-10",
-    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "id": "2026-12-01-huggingface-10",
+    "title": "Amazon-FMR/Ergo",
     "source": "Hugging Face",
     "description": {
-      "en": "Kandinsky ImageSR 2.0 enables high-quality image upscaling and restoration using advanced diffusion models. This tool is useful for developers building image enhancement features into applications.",
-      "he": "Kandinsky ImageSR 2.0 משפר תמונות בעזרת בינה מלאכותית מתקדמת. זה כלי שימושי למפתחים שרוצים להוסיף שיפור תמונות לאפליקציות שלהם."
+      "en": "Amazon's Ergo is a text-generation model designed for efficient language understanding and generation tasks across various enterprise applications.",
+      "he": "מודל של אמזון לייצור טקסט יעיל, מתאים ליישומים עסקיים שונים."
     },
-    "href": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "stars": 464,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kandinskylab/Kandinsky-ImageSR-2.0.png"
+    "href": "https://huggingface.co/Amazon-FMR/Ergo",
+    "stars": 516,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
   }
 ]

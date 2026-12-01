@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-01",
+  "trendOfTheDay": {
+    "slug": "2026-12-01-unlimited-svg-generating-complex-vector-graphics-with-a-compact-efficient-model",
+    "title": "Unlimited-SVG: Generating Complex Vector Graphics with a Compact, Efficient Model",
+    "titleHe": "Unlimited-SVG: יצירת גרפיקה וקטורית מורכבת עם מודל קומפקטי ויעיל",
+    "excerpt": "Baidu's Unlimited-SVG converts images into editable SVG code by compressing visual input and using sparse computation, enabling real-time generation of graphics with over 10,000 tokens on modest hardware.",
+    "excerptHe": "Unlimited-SVG של Baidu ממיר תמונות לקוד SVG הניתן לעריכה על ידי דחיסת קלט ויזואלי ושימוש בחישוב דליל, המאפשר יצירה בזמן אמת של גרפיקה עם יותר מ-10,000 טוקנים על חומרה צנועה.",
+    "sourceHref": "https://huggingface.co/baidu/Unlimited-SVG",
+    "image": "/blog/ai-trends/2026-12-01-unlimited-svg-generating-complex-vector-graphics-with-a-compact-efficient-model.webp",
+    "imageAlt": "Abstract illustration for: Unlimited-SVG: Generating Complex Vector Graphics with a Compact, Efficient Model"
+  },
+  "items": [
+    {
+      "id": "2026-12-01-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 31620,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 69386,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 74252,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13458,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 77118,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-huggingface-6",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 7142,
+      "tag": "image-text-to-text",
+      "downloads": 264829,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 7142, downloads: 264829.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-huggingface-7",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 1134,
+      "tag": "text-generation",
+      "downloads": 793413,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 1134, downloads: 793413.",
+        "he": "טרנד חדש: prism-ml/Ternary-Bonsai-2.5-27B-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-huggingface-8",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 741,
+      "tag": "image-text-to-text",
+      "downloads": 206,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Baidu's Unlimited-SVG model converts images and text descriptions into scalable vector graphics, enabling AI-powered design automation for web and print applications.",
+        "he": "מודל של באידו שהופך תמונות וטקסט לגרפיקה וקטורית, מה שמאפשר עיצוב אוטומטי בעזרת AI."
+      }
+    },
+    {
+      "id": "2026-12-01-huggingface-9",
+      "source": "huggingface",
+      "title": "SulphurAI/Sulphur-3",
+      "href": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "stars": 1639,
+      "downloads": 1033077,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/SulphurAI/Sulphur-3.png",
+      "summary": {
+        "en": "Trending Hugging Face model. Likes: 1639, downloads: 1033077.",
+        "he": "טרנד חדש: SulphurAI/Sulphur-3. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-01-huggingface-10",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 516,
+      "tag": "text-generation",
+      "downloads": 41,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Amazon's Ergo is a text-generation model designed for efficient language understanding and generation tasks across various enterprise applications.",
+        "he": "מודל של אמזון לייצור טקסט יעיל, מתאים ליישומים עסקיים שונים."
+      }
+    }
+  ]
+}
