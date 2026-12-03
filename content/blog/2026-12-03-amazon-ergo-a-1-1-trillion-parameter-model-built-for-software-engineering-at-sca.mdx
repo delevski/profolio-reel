@@ -1,0 +1,74 @@
+---
+title: "Amazon Ergo: A 1.1 Trillion Parameter Model Built for Software Engineering at Scale"
+excerpt: "Amazon's new open-weights model combines mixture-of-experts efficiency with a 1M-token context window, targeting complex coding tasks and agentic workflows with demonstrated speed and cost advantages."
+date: "2026-12-03"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-03-amazon-ergo-a-1-1-trillion-parameter-model-built-for-software-engineering-at-sca.webp"
+imageAlt: "Abstract illustration for: Amazon Ergo: A 1.1 Trillion Parameter Model Built for Software Engineering at Scale"
+coverKind: "generated"
+sourceHref: "https://huggingface.co/Amazon-FMR/Ergo"
+---
+
+Amazon has released Ergo, an open-weights language model designed specifically for software engineering and agentic workflows. The model represents a shift toward practical deployment constraints: it's a 1.1 trillion parameter mixture-of-experts (MoE) architecture with only 55 billion active parameters, a 1M-token context window, and inference speeds exceeding 400 output tokens per second on Amazon Bedrock. The model is available under Amazon's Frontier Model Open Weight License and has been evaluated under Amazon's Frontier Model Safety Framework.
+
+## Why it matters
+
+Software engineering tasks demand different capabilities than general-purpose language modeling. Long-running agentic workflows require sustained reasoning over extended contexts, and production deployments need cost efficiency without sacrificing quality. Ergo addresses these constraints directly.
+
+The model's performance on engineering-specific benchmarks shows competitive positioning. On FMR-Bench AI SWE—Amazon's internal benchmark of real engineering tasks—Ergo scores 65.4%. On public benchmarks, it achieves 74.2% on DeepSWE, 31.5% on FrontierSWE v2, and 46.2% on Terminal-Bench 4.0. These results place it ahead of several comparable models on internal benchmarks while remaining competitive on public ones.
+
+The mixture-of-experts architecture is the efficiency lever here. By activating only 55 billion of 1.1 trillion parameters per token, Ergo reduces computational cost compared to dense models of similar total capacity. This design choice directly impacts pricing and latency—critical factors for production systems that run inference at scale.
+
+The 1M-token context window enables workflows that require understanding large codebases, long conversation histories, or multi-step problem decomposition without truncation. This is particularly valuable for agentic systems that need to maintain state across many interactions or analyze entire repository structures.
+
+## How it works
+
+Ergo is a mixture-of-experts model, meaning it routes different input tokens to different subsets of parameters. This differs from dense models, which activate all parameters for every token.
+
+```mermaid
+flowchart TD
+    A["Input tokens"] --> B["Embedding layer"]
+    B --> C["Router: select active experts"]
+    C --> D["55B active parameters<br/>from 1.1T total"]
+    D --> E["Process through<br/>selected experts"]
+    E --> F["Combine expert outputs"]
+    F --> G["Output tokens"]
+```
+
+The model accepts up to 131,072 tokens (128K) of output and operates within a 1M-token context window. Recommended sampling parameters are temperature 1.0 and top_p 0.99.
+
+Three quantized versions are available, trading off model size for precision:
+- **MXFP4**: 626 GB download size (most compressed)
+- **MXFP8**: 1.17 TB download size
+- **BF16**: 2.22 TB download size (full precision for fine-tuning or inference with Hugging Face Transformers)
+
+The model is conversational and tagged for coding tasks. It has been trained on English-language data.
+
+## How to try it
+
+**On Amazon Bedrock (managed service):** Ergo is available at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens. It runs on AWS Nitro System hardware with zero operator access, and Amazon does not retain prompts or outputs for model training. A limited preview of "Turbo mode" reaches 2,200 output tokens per second, with pricing to be announced.
+
+**On your own hardware:** SGLang and vLLM both support Ergo from release. For inference or fine-tuning with Hugging Face Transformers, use the BF16 checkpoint (`Amazon-FMR/Ergo-bf16`). Specific installation commands and configuration details are in the respective framework documentation linked in the model card.
+
+For detailed setup instructions, check the README on the Hugging Face model page.
+
+## Who it's for (and limits)
+
+Ergo is positioned for teams building software engineering tools, code generation systems, and agentic workflows that need to handle long contexts and complex reasoning. The open-weights release makes it suitable for organizations that require model transparency, on-premises deployment, or fine-tuning for domain-specific tasks.
+
+The model's strengths are clearest on engineering benchmarks. On general science and ML tasks (Terminal-Bench Science 0.1), it scores 21.3%, trailing other models like Kimi K3.1 Pro (35.7%). This reflects its specialization: it is not a general-purpose frontier model, but rather one optimized for a specific workload.
+
+The mixture-of-experts design means inference speed and cost depend on routing efficiency. While the model achieves over 400 tokens per second on Bedrock, performance on your own hardware will depend on the inference framework and hardware configuration.
+
+The 1M-token context window is substantial but not unlimited. Tasks requiring analysis of multiple very large codebases or extremely long conversation histories may still hit practical limits.
+
+## Links
+
+- **Model on Hugging Face:** https://huggingface.co/Amazon-FMR/Ergo
+- **Amazon Bedrock documentation:** https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+- **SGLang integration:** https://docs.sglang.io/cookbook/autoregressive/Amazon/Ergo
+- **vLLM integration:** https://recipes.vllm.ai/Amazon-FMR/Ergo
+- **License:** https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md
+

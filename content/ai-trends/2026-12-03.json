@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "trendOfTheDay": {
+    "slug": "2026-12-03-amazon-ergo-a-1-1-trillion-parameter-model-built-for-software-engineering-at-sca",
+    "title": "Amazon Ergo: A 1.1 Trillion Parameter Model Built for Software Engineering at Scale",
+    "titleHe": "Amazon Ergo: מודל בעל 1.1 טריליון פרמטרים שנבנה להנדסת תוכנה בקנה מידה גדול",
+    "excerpt": "Amazon's new open-weights model combines mixture-of-experts efficiency with a 1M-token context window, targeting complex coding tasks and agentic workflows with demonstrated speed and cost advantages.",
+    "excerptHe": "המודל החדש של אמזון בעל משקולות פתוחות משלב יעילות mixture-of-experts עם חלון קונטקסט של מיליון טוקנים, ומכוונן למשימות קידוד מורכבות וזרימות עבודה של סוכנים עם יתרונות מוכחים במהירות ובעלות.",
+    "sourceHref": "https://huggingface.co/Amazon-FMR/Ergo",
+    "image": "/blog/ai-trends/2026-12-03-amazon-ergo-a-1-1-trillion-parameter-model-built-for-software-engineering-at-sca.webp",
+    "imageAlt": "Abstract illustration for: Amazon Ergo: A 1.1 Trillion Parameter Model Built for Software Engineering at Scale"
+  },
+  "items": [
+    {
+      "id": "2026-12-03-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 33320,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 70061,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 74908,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13626,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 77980,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-huggingface-6",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 1668,
+      "tag": "text-generation",
+      "downloads": 3035,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Amazon-FMR's Ergo is a trending text generation model gaining traction with 1,668 likes and 3,035 downloads. It represents advances in efficient language model architectures for practical deployment.",
+        "he": "Ergo הוא מודל יצירת טקסט חדש מאמזון שמושך עניין בקהילה. זה מראה התקדמות בבניית מודלים שעובדים טוב ובמהירות."
+      }
+    },
+    {
+      "id": "2026-12-03-huggingface-7",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 1371,
+      "tag": "image-text-to-text",
+      "downloads": 5610,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 1371, downloads: 5610.",
+        "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-huggingface-8",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 3908,
+      "tag": "image-text-to-text",
+      "downloads": 286752,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 3908, downloads: 286752.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-huggingface-9",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 1085,
+      "tag": "text-generation",
+      "downloads": 881090,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 1085, downloads: 881090.",
+        "he": "טרנד חדש: prism-ml/Ternary-Bonsai-2.5-27B-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-03-huggingface-10",
+      "source": "huggingface",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "href": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "stars": 566,
+      "tag": "image-to-image",
+      "downloads": 5452,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kandinskylab/Kandinsky-ImageSR-2.0.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-to-image). Likes: 566, downloads: 5452.",
+        "he": "טרנד חדש: kandinskylab/Kandinsky-ImageSR-2.0. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}
