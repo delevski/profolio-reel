@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-04",
+  "trendOfTheDay": {
+    "slug": "2026-12-04-qwen4-35b-a3b-a-sparse-35b-multimodal-model-built-for-long-context-work",
+    "title": "Qwen4-35B-A3B: A Sparse 35B Multimodal Model Built for Long-Context Work",
+    "titleHe": "Qwen4-35B-A3B: מודל דליל בן 35B מולטימודלי שנבנה לעבודה עם הקשר ארוך",
+    "excerpt": "Alibaba's latest open-weight model combines linear and sparse attention with mixture-of-experts routing to handle million-token contexts while keeping inference costs down.",
+    "excerptHe": "המודל החדש ביותר של Alibaba בקוד פתוח משלב תשומת דעת ליניארית ודלילה עם ניתוב mixture-of-experts כדי להתמודד עם הקשרים של מיליון טוקן תוך שמירה על עלויות הסקה סבירות.",
+    "sourceHref": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "image": "/blog/ai-trends/2026-12-04-qwen4-35b-a3b-a-sparse-35b-multimodal-model-built-for-long-context-work.webp",
+    "imageAlt": "Abstract illustration for: Qwen4-35B-A3B: A Sparse 35B Multimodal Model Built for Long-Context Work"
+  },
+  "items": [
+    {
+      "id": "2026-12-04-github-1",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "href": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 34657,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "summary": {
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-github-2",
+      "source": "github",
+      "title": "HKUDS/CLI-Anything",
+      "href": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 70670,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+      "summary": {
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-github-3",
+      "source": "github",
+      "title": "jingyaogong/minimind",
+      "href": "https://github.com/jingyaogong/minimind",
+      "stars": 75385,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+      "summary": {
+        "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-github-4",
+      "source": "github",
+      "title": "openvinotoolkit/openvino",
+      "href": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13771,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
+      "summary": {
+        "en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-github-5",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "href": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 78700,
+      "language": "HTML",
+      "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
+      "summary": {
+        "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-huggingface-6",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 2062,
+      "tag": "text-generation",
+      "downloads": 10312,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 2062, downloads: 10312.",
+        "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-huggingface-7",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 1627,
+      "tag": "image-text-to-text",
+      "downloads": 20060,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 1627, downloads: 20060.",
+        "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-huggingface-8",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 1367,
+      "tag": "image-text-to-text",
+      "downloads": 12,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Qwen4-35B-A3B is a multimodal AI model that processes both images and text, enabling advanced vision-language tasks with 35 billion parameters for sophisticated reasoning across visual and textual data.",
+        "he": "Qwen4-35B-A3B הוא מודל AI שמבין תמונות וטקסט ביחד, ויכול לעזור במשימות מורכבות שדורשות הבנה של שניהם."
+      }
+    },
+    {
+      "id": "2026-12-04-huggingface-9",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 4056,
+      "tag": "image-text-to-text",
+      "downloads": 300528,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 4056, downloads: 300528.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-04-huggingface-10",
+      "source": "huggingface",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "stars": 1179,
+      "tag": "text-generation",
+      "downloads": 962541,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 1179, downloads: 962541.",
+        "he": "טרנד חדש: prism-ml/Ternary-Bonsai-2.5-27B-GGUF. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}

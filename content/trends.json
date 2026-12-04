@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-12-03-github-1",
+    "id": "2026-12-04-github-1",
     "title": "elementalsouls/Claude-BugHunter",
     "source": "GitHub",
     "description": {
@@ -8,11 +8,11 @@
       "he": "טרנד חדש: elementalsouls/Claude-BugHunter. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/elementalsouls/Claude-BugHunter",
-    "stars": 33320,
+    "stars": 34657,
     "imageUrl": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter"
   },
   {
-    "id": "2026-12-03-github-2",
+    "id": "2026-12-04-github-2",
     "title": "HKUDS/CLI-Anything",
     "source": "GitHub",
     "description": {
@@ -20,11 +20,11 @@
       "he": "טרנד חדש: HKUDS/CLI-Anything. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/HKUDS/CLI-Anything",
-    "stars": 70061,
+    "stars": 70670,
     "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything"
   },
   {
-    "id": "2026-12-03-github-3",
+    "id": "2026-12-04-github-3",
     "title": "jingyaogong/minimind",
     "source": "GitHub",
     "description": {
@@ -32,11 +32,11 @@
       "he": "טרנד חדש: jingyaogong/minimind. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/jingyaogong/minimind",
-    "stars": 74908,
+    "stars": 75385,
     "imageUrl": "https://opengraph.githubassets.com/1/jingyaogong/minimind"
   },
   {
-    "id": "2026-12-03-github-4",
+    "id": "2026-12-04-github-4",
     "title": "openvinotoolkit/openvino",
     "source": "GitHub",
     "description": {
@@ -44,11 +44,11 @@
       "he": "טרנד חדש: openvinotoolkit/openvino. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openvinotoolkit/openvino",
-    "stars": 13626,
+    "stars": 13771,
     "imageUrl": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino"
   },
   {
-    "id": "2026-12-03-github-5",
+    "id": "2026-12-04-github-5",
     "title": "cathrynlavery/diagram-design",
     "source": "GitHub",
     "description": {
@@ -56,67 +56,67 @@
       "he": "טרנד חדש: cathrynlavery/diagram-design. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 77980,
+    "stars": 78700,
     "imageUrl": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design"
   },
   {
-    "id": "2026-12-03-huggingface-6",
+    "id": "2026-12-04-huggingface-6",
     "title": "Amazon-FMR/Ergo",
     "source": "Hugging Face",
     "description": {
-      "en": "Amazon-FMR's Ergo is a trending text generation model gaining traction with 1,668 likes and 3,035 downloads. It represents advances in efficient language model architectures for practical deployment.",
-      "he": "Ergo הוא מודל יצירת טקסט חדש מאמזון שמושך עניין בקהילה. זה מראה התקדמות בבניית מודלים שעובדים טוב ובמהירות."
+      "en": "Trending Hugging Face model (text-generation). Likes: 2062, downloads: 10312.",
+      "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Amazon-FMR/Ergo",
-    "stars": 1668,
+    "stars": 2062,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
   },
   {
-    "id": "2026-12-03-huggingface-7",
+    "id": "2026-12-04-huggingface-7",
     "title": "baidu/Unlimited-SVG",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1371, downloads: 5610.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1627, downloads: 20060.",
       "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/baidu/Unlimited-SVG",
-    "stars": 1371,
+    "stars": 1627,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
   },
   {
-    "id": "2026-12-03-huggingface-8",
+    "id": "2026-12-04-huggingface-8",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Qwen4-35B-A3B is a multimodal AI model that processes both images and text, enabling advanced vision-language tasks with 35 billion parameters for sophisticated reasoning across visual and textual data.",
+      "he": "Qwen4-35B-A3B הוא מודל AI שמבין תמונות וטקסט ביחד, ויכול לעזור במשימות מורכבות שדורשות הבנה של שניהם."
+    },
+    "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "stars": 1367,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+  },
+  {
+    "id": "2026-12-04-huggingface-9",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 3908, downloads: 286752.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 4056, downloads: 300528.",
       "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 3908,
+    "stars": 4056,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   },
   {
-    "id": "2026-12-03-huggingface-9",
+    "id": "2026-12-04-huggingface-10",
     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (text-generation). Likes: 1085, downloads: 881090.",
+      "en": "Trending Hugging Face model (text-generation). Likes: 1179, downloads: 962541.",
       "he": "טרנד חדש: prism-ml/Ternary-Bonsai-2.5-27B-GGUF. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "stars": 1085,
+    "stars": 1179,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF.png"
-  },
-  {
-    "id": "2026-12-03-huggingface-10",
-    "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Trending Hugging Face model (image-to-image). Likes: 566, downloads: 5452.",
-      "he": "טרנד חדש: kandinskylab/Kandinsky-ImageSR-2.0. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "stars": 566,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kandinskylab/Kandinsky-ImageSR-2.0.png"
   }
 ]
