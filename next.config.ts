@@ -24,7 +24,11 @@ const nextConfig: NextConfig = {
         { source: "/products", destination: "https://ordel-products.orworkdelevski.workers.dev/" },
         { source: "/products/:path+", destination: "https://ordel-products.orworkdelevski.workers.dev/:path+" },
       ],
-      afterFiles: [],
+      afterFiles: [
+        // Markdown twins: /en/about.md -> the markdown API for /en/about.
+        // Runs after the filesystem check, so real .md files in public/ (auth.md) win.
+        { source: "/:path*.md", destination: "/api/markdown?path=/:path*" },
+      ],
       fallback: [],
     };
   },

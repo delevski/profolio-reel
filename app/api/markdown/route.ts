@@ -17,7 +17,8 @@ export async function GET(request: NextRequest) {
   const link = (label: string, path: string) => `[${label}](${siteUrl}/${locale}${path})`;
   const contact = `## ${locale === "he" ? "יצירת קשר" : "Contact"}\n\n${site.contact.email}\n\n${site.contact.phone}\n\n${site.contact.location}\n\n${link("Contact page", "/contact")}`;
   let body: string | undefined;
-  if (!route || route === "about") {
+  // "index" is the .md twin URL of a locale homepage (/index.md, /he/index.md).
+  if (!route || route === "index" || route === "about") {
     body = `# ${site.name}\n\n> ${site.subtitle}\n\n${site.about.bio.join("\n\n")}\n\n## Experience\n\n${site.experience.map((e) => `### ${e.title} - ${e.company}\n\n${e.period}\n\n${e.bullets.map((b) => `- ${b}`).join("\n")}`).join("\n\n")}\n\n## Pages\n\n${["reel", "projects", "case-studies", "apps", "blog", "learn", "ai-trends", "contact"].map((p) => `- ${link(p, `/${p}`)}`).join("\n")}\n\n${contact}`;
   } else if (route === "reel") {
     body = `# ${site.brand} - ${locale === "he" ? "ריל" : "Reel"}\n\n> ${locale === "he" ? "הופכים רעיונות למוצרים דיגיטליים" : "Turning ideas into digital products"}\n\n${reelCaptions(locale).map((c) => `- ${c}`).join("\n")}\n\n${contact}`;
@@ -41,6 +42,17 @@ export async function GET(request: NextRequest) {
     body = `# Privacy policy\n\nRead the site's published ${link("privacy policy", "/privacy")} for privacy and data handling details.`;
   }
   const status = body ? 200 : 404;
+  if (body) {
+    // YAML frontmatter so agents get document metadata without scraping (title + description/canonical).
+    const title = body.match(/^# (.+)$/m)?.[1] ?? site.name;
+    const tagline = body.match(/^> (.+)$/m)?.[1];
+    const canonicalPath = route && route !== "index" ? `/${route}` : "";
+    const esc = (v: string) => v.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+    const frontmatter = [`title: "${esc(title)}"`];
+    if (tagline) frontmatter.push(`description: "${esc(tagline)}"`);
+    frontmatter.push(`canonical: ${siteUrl}/${locale}${canonicalPath}`);
+    body = `---\n${frontmatter.join("\n")}\n---\n\n${body}`;
+  }
   body ??= `# 404 - Page not found\n\nThe requested page does not exist on Or Delevski's website. Find available pages in the [site guide](${siteUrl}/llms.txt) or [sitemap](${siteUrl}/sitemap.xml).`;
   return new NextResponse(`${body}\n`, { status, headers: {
     "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept",
