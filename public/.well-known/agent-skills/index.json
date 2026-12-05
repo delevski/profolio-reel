@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "ordel-site-guide",
+      "type": "skill-md",
+      "description": "How to read and use ordel.dev as an agent: Markdown twins of every page, the llms.txt site guide, the built-in site chat agent, and the published contact routes.",
+      "url": "/.well-known/agent-skills/ordel-site-guide/SKILL.md"
+    }
+  ]
+}

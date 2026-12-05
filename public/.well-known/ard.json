@@ -1,0 +1,67 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Or Delevski - ORDEL",
+    "identifier": "did:web:ordel.dev",
+    "documentationUrl": "https://ordel.dev/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:ordel.dev:site:content",
+      "displayName": "ordel.dev pages as Markdown",
+      "type": "text/markdown",
+      "url": "https://ordel.dev/index.md",
+      "description": "Every page of Or Delevski's portfolio is available as Markdown: append .md to any page URL (for example /en/about -> /en/about.md) or send a GET with Accept: text/markdown. The site guide is at /llms.txt.",
+      "tags": [
+        "portfolio",
+        "markdown",
+        "llms-txt"
+      ],
+      "capabilities": [
+        "read"
+      ],
+      "auth": {
+        "status": "none"
+      }
+    },
+    {
+      "identifier": "urn:air:ordel.dev:agent:site-chat",
+      "displayName": "Ask the ordel.dev site agent",
+      "type": "application/json",
+      "url": "https://ordel.dev/api/agent",
+      "description": "Chat endpoint that answers questions about Or Delevski and ORDEL using only the site's own published content. POST JSON {\"messages\":[{\"role\":\"user\",\"content\":\"...\"}], \"locale\":\"en\"|\"he\"}. Rate-limited, no credential required, nothing logged.",
+      "tags": [
+        "chat",
+        "q-and-a",
+        "portfolio"
+      ],
+      "capabilities": [
+        "ask"
+      ],
+      "representativeQueries": [
+        "what has Or Delevski built",
+        "what services does ORDEL offer",
+        "how can I contact Or Delevski"
+      ],
+      "auth": {
+        "status": "none"
+      }
+    },
+    {
+      "identifier": "urn:air:ordel.dev:contact:published",
+      "displayName": "Contact Or Delevski",
+      "type": "text/markdown",
+      "url": "https://ordel.dev/en/contact",
+      "description": "Published contact details (email, phone, WhatsApp) for hiring and project inquiries. No automated booking, purchasing or account creation is offered.",
+      "tags": [
+        "contact"
+      ],
+      "capabilities": [
+        "contact"
+      ],
+      "auth": {
+        "status": "none"
+      }
+    }
+  ]
+}
