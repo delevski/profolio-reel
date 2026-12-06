@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-06",
+  "trendOfTheDay": {
+    "slug": "2026-12-06-unsloth-running-and-training-llms-locally-without-the-infrastructure-complexity",
+    "title": "Unsloth: Running and Training LLMs Locally Without the Infrastructure Complexity",
+    "titleHe": "Unsloth: הרצה והכשרה של מודלי שפה מקומיים ללא מורכבות תשתית",
+    "excerpt": "Unsloth is a desktop application that lets you run, train, and deploy language models on your own machine across Windows, macOS, and Linux, with support for multiple GPU types and quantization formats.",
+    "excerptHe": "Unsloth היא אפליקציית שולחן עבודה המאפשרת הרצה, הכשרה והפצה של מודלי שפה במחשב שלך ב-Windows, macOS ו-Linux, עם תמיכה בסוגי GPU מרובים וקבצי quantization שונים.",
+    "sourceHref": "https://github.com/unslothai/unsloth",
+    "image": "/blog/ai-trends/2026-12-06-unsloth-running-and-training-llms-locally-without-the-infrastructure-complexity.webp",
+    "imageAlt": "Abstract illustration for: Unsloth: Running and Training LLMs Locally Without the Infrastructure Complexity"
+  },
+  "items": [
+    {
+      "id": "2026-12-06-github-1",
+      "source": "github",
+      "title": "Niko1221/Strata",
+      "href": "https://github.com/Niko1221/Strata",
+      "stars": 52745,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+      "summary": {
+        "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "he": "טרנד חדש: Niko1221/Strata. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-06-github-2",
+      "source": "github",
+      "title": "jundot/omlx",
+      "href": "https://github.com/jundot/omlx",
+      "stars": 24611,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/jundot/omlx",
+      "summary": {
+        "en": "Run large language models efficiently on Apple Silicon with continuous batching and SSD caching, controlled directly from your Mac's menu bar. Optimized inference server built for macOS performance.",
+        "he": "הריצו מודלים שפה גדולים בצורה יעילה על Apple Silicon עם ממשק פשוט בשורת התפריטים של Mac. שרת מותאם במיוחד למחשבי אפל."
+      }
+    },
+    {
+      "id": "2026-12-06-github-3",
+      "source": "github",
+      "title": "Infisical/infisical",
+      "href": "https://github.com/Infisical/infisical",
+      "stars": 32299,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/Infisical/infisical",
+      "summary": {
+        "en": "Open-source secrets management platform that secures API keys, certificates, and access credentials for AI agents and applications. Centralized security for modern development teams.",
+        "he": "פלטפורמה קוד פתוח לניהול סודות ומפתחות API בצורה מאובטחת. מרכזית וקלה לשימוש עבור צוותי פיתוח."
+      }
+    },
+    {
+      "id": "2026-12-06-github-4",
+      "source": "github",
+      "title": "RinDig/icm-architect",
+      "href": "https://github.com/RinDig/icm-architect",
+      "stars": 6676,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+      "summary": {
+        "en": "AI agent skill that transforms any process, idea, or problem into an organized folder structure representing agent architecture. Restructure existing projects into agent-ready workspaces automatically.",
+        "he": "כלי AI שהופך תהליכים וקבצים לארכיטקטורה מסודרת של סוכנים. מארגן פרויקטים קיימים לפורמט מוכן לסוכנים."
+      }
+    },
+    {
+      "id": "2026-12-06-github-5",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "href": "https://github.com/unslothai/unsloth",
+      "stars": 81446,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "summary": {
+        "en": "Local UI for training and running LLMs and diffusion models with support for GGUF, MLX, Qwen4, DeepSeek, and FLUX formats. All-in-one tool for model experimentation on your machine.",
+        "he": "ממשק גרפי להרצה והדרכה של מודלים שפה בעברית ובעולם. תומך בפורמטים רבים ופועל ישירות על המחשב שלך."
+      }
+    },
+    {
+      "id": "2026-12-06-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 5532,
+      "tag": "image-text-to-text",
+      "downloads": 102783,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5532, downloads: 102783.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-06-huggingface-7",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 2436,
+      "tag": "text-generation",
+      "downloads": 22534,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 2436, downloads: 22534.",
+        "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-06-huggingface-8",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 1974,
+      "tag": "image-text-to-text",
+      "downloads": 11246009,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Quantized version of Qwen4-35B optimized for GGUF format with over 11 million downloads. Enables running powerful multimodal models efficiently on consumer hardware.",
+        "he": "גרסה מותאמת של מודל Qwen4 בפורמט GGUF לריצה יעילה. מודל חזק שרץ על מחשבים רגילים."
+      }
+    },
+    {
+      "id": "2026-12-06-huggingface-9",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 2402,
+      "tag": "image-text-to-text",
+      "downloads": 25432,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 2402, downloads: 25432.",
+        "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-06-huggingface-10",
+      "source": "huggingface",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "stars": 4000,
+      "tag": "image-text-to-text",
+      "downloads": 350195,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 4000, downloads: 350195.",
+        "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}

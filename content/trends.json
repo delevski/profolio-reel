@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-05-github-1",
-    "title": "Infisical/infisical",
-    "source": "GitHub",
-    "description": {
-      "en": "Infisical is an open-source secrets management platform that secures API keys, certificates, and access tokens while adding native support for AI agents. It provides a centralized way to manage sensitive data across development and production environments.",
-      "he": "Infisical היא פלטפורמה קוד פתוח לניהול סודות ומפתחות API בצורה מאובטחת. היא עוזרת לשמור על נתונים רגישים בטוחים עבור אפליקציות ו-AI agents."
-    },
-    "href": "https://github.com/Infisical/infisical",
-    "stars": 31633,
-    "imageUrl": "https://opengraph.githubassets.com/1/Infisical/infisical"
-  },
-  {
-    "id": "2026-12-05-github-2",
-    "title": "jundot/omlx",
-    "source": "GitHub",
-    "description": {
-      "en": "OMLX is a lightweight LLM inference server optimized for Apple Silicon Macs, featuring continuous batching and SSD caching for faster performance. It runs directly from the macOS menu bar for easy management.",
-      "he": "OMLX הוא שרת קל למריצת מודלי שפה על מחשבי Mac עם שבבי Apple. הוא מתחבר לתפריט ומאפשר ניהול מהיר וקל."
-    },
-    "href": "https://github.com/jundot/omlx",
-    "stars": 24324,
-    "imageUrl": "https://opengraph.githubassets.com/1/jundot/omlx"
-  },
-  {
-    "id": "2026-12-05-github-3",
-    "title": "unslothai/unsloth",
-    "source": "GitHub",
-    "description": {
-      "en": "Unsloth provides a local UI for running and fine-tuning large language models and diffusion models with support for multiple formats including GGUF, MLX, and models like DeepSeek and Gemma. It simplifies the process of working with AI models on consumer hardware.",
-      "he": "Unsloth היא ממשק משתמש לתרגול ומריצת מודלים גדולים על המחשב שלך. היא תומכת בהרבה פורמטים ומודלים שונים."
-    },
-    "href": "https://github.com/unslothai/unsloth",
-    "stars": 80980,
-    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
-  },
-  {
-    "id": "2026-12-05-github-4",
+    "id": "2026-12-06-github-1",
     "title": "Niko1221/Strata",
     "source": "GitHub",
     "description": {
-      "en": "Strata enables running large AI models on consumer hardware with a one-click installer for Windows, Linux, and Mac. Its inference engine supports Intel, AMD, Nvidia, and Apple processors for broad hardware compatibility.",
-      "he": "Strata מאפשרת להריץ מודלים גדולים של AI על כל מחשב רגיל בלחיצה אחת. היא עובדת על כל סוגי המעבדים."
+      "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "he": "טרנד חדש: Niko1221/Strata. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/Niko1221/Strata",
-    "stars": 51497,
+    "stars": 52745,
     "imageUrl": "https://opengraph.githubassets.com/1/Niko1221/Strata"
   },
   {
-    "id": "2026-12-05-github-5",
-    "title": "ggml-org/llama.cpp",
+    "id": "2026-12-06-github-2",
+    "title": "jundot/omlx",
     "source": "GitHub",
     "description": {
-      "en": "Llama.cpp is a foundational C/C++ implementation for efficient LLM inference that powers many consumer-friendly AI applications. It's widely used for running language models locally with minimal resource requirements.",
-      "he": "Llama.cpp היא ספרייה בשפת C/C++ לריצת מודלי שפה בצורה יעילה. היא משמשת בהרבה אפליקציות AI."
+      "en": "Run large language models efficiently on Apple Silicon with continuous batching and SSD caching, controlled directly from your Mac's menu bar. Optimized inference server built for macOS performance.",
+      "he": "הריצו מודלים שפה גדולים בצורה יעילה על Apple Silicon עם ממשק פשוט בשורת התפריטים של Mac. שרת מותאם במיוחד למחשבי אפל."
     },
-    "href": "https://github.com/ggml-org/llama.cpp",
-    "stars": 137425,
-    "imageUrl": "https://opengraph.githubassets.com/1/ggml-org/llama.cpp"
+    "href": "https://github.com/jundot/omlx",
+    "stars": 24611,
+    "imageUrl": "https://opengraph.githubassets.com/1/jundot/omlx"
   },
   {
-    "id": "2026-12-05-huggingface-6",
+    "id": "2026-12-06-github-3",
+    "title": "Infisical/infisical",
+    "source": "GitHub",
+    "description": {
+      "en": "Open-source secrets management platform that secures API keys, certificates, and access credentials for AI agents and applications. Centralized security for modern development teams.",
+      "he": "פלטפורמה קוד פתוח לניהול סודות ומפתחות API בצורה מאובטחת. מרכזית וקלה לשימוש עבור צוותי פיתוח."
+    },
+    "href": "https://github.com/Infisical/infisical",
+    "stars": 32299,
+    "imageUrl": "https://opengraph.githubassets.com/1/Infisical/infisical"
+  },
+  {
+    "id": "2026-12-06-github-4",
+    "title": "RinDig/icm-architect",
+    "source": "GitHub",
+    "description": {
+      "en": "AI agent skill that transforms any process, idea, or problem into an organized folder structure representing agent architecture. Restructure existing projects into agent-ready workspaces automatically.",
+      "he": "כלי AI שהופך תהליכים וקבצים לארכיטקטורה מסודרת של סוכנים. מארגן פרויקטים קיימים לפורמט מוכן לסוכנים."
+    },
+    "href": "https://github.com/RinDig/icm-architect",
+    "stars": 6676,
+    "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect"
+  },
+  {
+    "id": "2026-12-06-github-5",
+    "title": "unslothai/unsloth",
+    "source": "GitHub",
+    "description": {
+      "en": "Local UI for training and running LLMs and diffusion models with support for GGUF, MLX, Qwen4, DeepSeek, and FLUX formats. All-in-one tool for model experimentation on your machine.",
+      "he": "ממשק גרפי להרצה והדרכה של מודלים שפה בעברית ובעולם. תומך בפורמטים רבים ופועל ישירות על המחשב שלך."
+    },
+    "href": "https://github.com/unslothai/unsloth",
+    "stars": 81446,
+    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
+  },
+  {
+    "id": "2026-12-06-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 4781, downloads: 63617.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 5532, downloads: 102783.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 4781,
+    "stars": 5532,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-05-huggingface-7",
+    "id": "2026-12-06-huggingface-7",
     "title": "Amazon-FMR/Ergo",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (text-generation). Likes: 2303, downloads: 20274.",
+      "en": "Trending Hugging Face model (text-generation). Likes: 2436, downloads: 22534.",
       "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Amazon-FMR/Ergo",
-    "stars": 2303,
+    "stars": 2436,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
   },
   {
-    "id": "2026-12-05-huggingface-8",
-    "title": "baidu/Unlimited-SVG",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 1866, downloads: 24016.",
-      "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/baidu/Unlimited-SVG",
-    "stars": 1866,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
-  },
-  {
-    "id": "2026-12-05-huggingface-9",
+    "id": "2026-12-06-huggingface-8",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "This Hugging Face model is a GGUF-quantized version of Qwen4-35B-A3B optimized for local inference, with over 7.4 million downloads showing strong adoption. It enables running a powerful multimodal model efficiently on consumer devices.",
-      "he": "זה גרסה מותאמת של מודל Qwen4 לריצה מהירה על מחשבים רגילים. יותר מ-7 מיליון הורדות מראות שהוא פופולרי מאוד."
+      "en": "Quantized version of Qwen4-35B optimized for GGUF format with over 11 million downloads. Enables running powerful multimodal models efficiently on consumer hardware.",
+      "he": "גרסה מותאמת של מודל Qwen4 בפורמט GGUF לריצה יעילה. מודל חזק שרץ על מחשבים רגילים."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 1619,
+    "stars": 1974,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
   },
   {
-    "id": "2026-12-05-huggingface-10",
+    "id": "2026-12-06-huggingface-9",
+    "title": "baidu/Unlimited-SVG",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 2402, downloads: 25432.",
+      "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://huggingface.co/baidu/Unlimited-SVG",
+    "stars": 2402,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
+  },
+  {
+    "id": "2026-12-06-huggingface-10",
     "title": "thinkingmachines/Inkling-2-Mini",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 3966, downloads: 335645.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 4000, downloads: 350195.",
       "he": "טרנד חדש: thinkingmachines/Inkling-2-Mini. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "stars": 3966,
+    "stars": 4000,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini.png"
   }
 ]
