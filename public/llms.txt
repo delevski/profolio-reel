@@ -18,6 +18,7 @@ How to use this site: start with the page links below. Send an HTTP GET with `Ac
 - [Home](https://ordel.dev/en): Main portfolio page
 - [About](https://ordel.dev/en/about): Background and experience
 - [Projects](https://ordel.dev/en/projects): Selected projects
+- [MK$ concept demo](https://delevski.github.io/mks-demo/): One shared fund traded by AI bots, simulated money only; walkthrough video is the first section of the home page
 - [Case Studies](https://ordel.dev/en/case-studies): Deep dives into shipped agent systems: architecture, reliability, cost and security decisions with real numbers
 - [Apps](https://ordel.dev/en/apps): Apps and products
 - [Case Studies](https://ordel.dev/en/case-studies): Case studies of production agent systems

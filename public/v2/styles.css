@@ -530,3 +530,10 @@ html[data-theme="light"] .wcar-on .proj.is-center{box-shadow:0 46px 100px -48px 
   .ao-toggle{width:38px;height:38px;inset-inline-end:10px;bottom:10px}
   .ao .display .by{display:block;margin-top:8px;font-size:.36em;vertical-align:baseline}
 }
+
+.mks .ao-video{object-fit:contain;background:#0b0905}
+.mks .ao-screen{background:#0b0905 url(/v2/mks/poster.jpg) center/cover no-repeat}
+.mks .ao-frame{box-shadow:0 50px 120px -40px rgba(220,90,44,.35),var(--shadow)}
+.mks .lf-cta{margin-top:26px}
+.lang-he .mks .display .by{direction:rtl;unicode-bidi:isolate}
+@media(max-width:760px){.mks .display .by{display:block;margin-top:8px;font-size:.36em;vertical-align:baseline}}
