@@ -66,6 +66,20 @@ if(aoBox){
   document.addEventListener('visibilitychange',aoSync);
   if(aoRM.addEventListener)aoRM.addEventListener('change',function(e){if(e.matches){aoHeld=true;aov.pause()}});
 }
+/* MK$ walkthrough: source fetched near the viewport, muted autoplay while visible, native controls for sound */
+var mkBox=document.querySelector('[data-mks]');
+if(mkBox){
+  var mkv=mkBox.querySelector('video'), mkLoaded=false, mkHeld=false;
+  var mkRM=window.matchMedia('(prefers-reduced-motion: reduce)'), mkSave=!!(navigator.connection&&navigator.connection.saveData);
+  var mkLoad=function(){if(mkLoaded)return;mkLoaded=true;var s=document.createElement('source');s.src=mkv.getAttribute('data-mp4');s.type='video/mp4';mkv.appendChild(s);mkv.load()};
+  mkv.addEventListener('pause',function(){if(!document.hidden&&mkNear)mkHeld=true});
+  var mkNear=false;
+  mkv.addEventListener('play',function(){mkHeld=false});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){mkNear=es[es.length-1].isIntersecting;
+    if(mkNear){mkLoad();if(!mkRM.matches&&!mkSave&&!mkHeld){var p=mkv.play();if(p&&p.catch)p.catch(function(){})}}else if(!mkv.paused){mkHeld=false;mkv.pause()}},{rootMargin:'120px 0px',threshold:0.35}).observe(mkBox)}
+  else mkLoad();
+  mkv.addEventListener('click',mkLoad);mkv.addEventListener('play',mkLoad);
+}
 /* hero particles (three.js), loaded after first paint */
 var heroBase=(document.currentScript&&document.currentScript.src)||location.href;
 function loadHero(){if(!document.querySelector('.hero-gl'))return;var lite=matchMedia('(max-width:760px), (pointer:coarse)').matches||(navigator.connection&&navigator.connection.saveData);if(lite){document.querySelector('.hero').classList.add('no-gl');return}try{import(new URL('hero.js',heroBase).href).catch(function(){document.querySelector('.hero').classList.add('no-gl')})}catch(e){document.querySelector('.hero').classList.add('no-gl')}}
