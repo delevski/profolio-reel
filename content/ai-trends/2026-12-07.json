@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-07",
+  "trendOfTheDay": {
+    "slug": "2026-12-07-magnitude-running-large-ai-models-on-consumer-hardware-through-intelligent-stora",
+    "title": "Magnitude: Running Large AI Models on Consumer Hardware Through Intelligent Storage Tiering",
+    "titleHe": "Magnitude: הפעלת מודלי AI גדולים על חומרה צרכנית דרך ניהול אחסון חכם",
+    "excerpt": "Magnitude is an open-source inference engine that distributes model weights across GPU, RAM, and SSD storage, enabling large language models to run on everyday computers without cloud dependencies.",
+    "excerptHe": "Magnitude היא מנוע inference בקוד פתוח המחלק משקולות מודל בין GPU, RAM ו-SSD, ומאפשר להפעיל מודלי שפה גדולים על מחשבים יומיומיים ללא תלות בענן.",
+    "sourceHref": "https://github.com/magnitudedev/magnitude",
+    "image": "/blog/ai-trends/2026-12-07-magnitude-running-large-ai-models-on-consumer-hardware-through-intelligent-stora.webp",
+    "imageAlt": "Abstract illustration for: Magnitude: Running Large AI Models on Consumer Hardware Through Intelligent Storage Tiering"
+  },
+  "items": [
+    {
+      "id": "2026-12-07-github-1",
+      "source": "github",
+      "title": "RinDig/icm-architect",
+      "href": "https://github.com/RinDig/icm-architect",
+      "stars": 8138,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+      "summary": {
+        "en": "ICM Architect is an agent skill that automatically designs folder structures as agent architectures, helping organize complex processes and problems into workspace layouts.",
+        "he": "כלי שמארגן תיקיות וקבצים כמו מבנה סוכן AI, כדי לעזור בתכנון תהליכים ובעיות מורכבות."
+      }
+    },
+    {
+      "id": "2026-12-07-github-2",
+      "source": "github",
+      "title": "Niko1221/Strata",
+      "href": "https://github.com/Niko1221/Strata",
+      "stars": 55663,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+      "summary": {
+        "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "he": "טרנד חדש: Niko1221/Strata. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-07-github-3",
+      "source": "github",
+      "title": "Infisical/infisical",
+      "href": "https://github.com/Infisical/infisical",
+      "stars": 32899,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/Infisical/infisical",
+      "summary": {
+        "en": "Infisical is an open-source security platform that protects secrets, certificates, access tokens, and AI agent credentials in one centralized place.",
+        "he": "פלטפורמה לשמירת סודות וסיסמאות של AI agents בצורה מאובטחת ומרכזית."
+      }
+    },
+    {
+      "id": "2026-12-07-github-4",
+      "source": "github",
+      "title": "jesdga95/basalt",
+      "href": "https://github.com/jesdga95/basalt",
+      "stars": 3849,
+      "language": "C++",
+      "imageUrl": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+      "summary": {
+        "en": "Basalt is a local inference engine specifically optimized for NVIDIA Blackwell GPUs, enabling fast AI model execution on cutting-edge hardware.",
+        "he": "מנוע הרצה מקומי שמותאם לכרטיסי NVIDIA Blackwell החדשים להרצת מודלים בעיבוד מהיר."
+      }
+    },
+    {
+      "id": "2026-12-07-github-5",
+      "source": "github",
+      "title": "magnitudedev/magnitude",
+      "href": "https://github.com/magnitudedev/magnitude",
+      "stars": 11260,
+      "language": "Rust",
+      "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+      "summary": {
+        "en": "Magnitude is an open-source inference engine that splits AI models across GPU, RAM, and SSD storage, making large models run smoothly on everyday consumer computers.",
+        "he": "מנוע שמחלק מודלים גדולים בין GPU, זיכרון וכונן, כדי שיעבדו על מחשבים רגילים."
+      }
+    },
+    {
+      "id": "2026-12-07-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 6222,
+      "tag": "image-text-to-text",
+      "downloads": 133411,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 6222, downloads: 133411.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-07-huggingface-7",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 2605,
+      "tag": "text-generation",
+      "downloads": 27306,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 2605, downloads: 27306.",
+        "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-07-huggingface-8",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 2308,
+      "tag": "image-text-to-text",
+      "downloads": 14430809,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's GGUF version of Qwen4-35B-A3B is a highly optimized image-text-to-text model with over 14 million downloads, enabling efficient multimodal AI on limited hardware.",
+        "he": "גרסה מותאמת של מודל Qwen שמבין תמונות וטקסט, עם יותר מ-14 מיליון הורדות."
+      }
+    },
+    {
+      "id": "2026-12-07-huggingface-9",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 2643,
+      "tag": "image-text-to-text",
+      "downloads": 28491,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 2643, downloads: 28491.",
+        "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-07-huggingface-10",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 1304,
+      "tag": "image-text-to-text",
+      "downloads": 3389710,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's uncensored GGUF version of Qwen4-35B-A3B is a lightweight multimodal model with 3.3 million downloads, optimized for running on consumer hardware without restrictions.",
+        "he": "גרסה קלה של מודל Qwen שמעבדת תמונות וטקסט, מותאמת למחשבים רגילים."
+      }
+    }
+  ]
+}
