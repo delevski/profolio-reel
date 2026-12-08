@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-07-github-1",
+    "id": "2026-12-08-github-1",
     "title": "RinDig/icm-architect",
     "source": "GitHub",
     "description": {
-      "en": "ICM Architect is an agent skill that automatically designs folder structures as agent architectures, helping organize complex processes and problems into workspace layouts.",
-      "he": "כלי שמארגן תיקיות וקבצים כמו מבנה סוכן AI, כדי לעזור בתכנון תהליכים ובעיות מורכבות."
+      "en": "ICM Architect lets agents automatically design and restructure folder hierarchies as workspace architectures. It transforms how you organize processes and problems into agent-ready systems.",
+      "he": "כלי שמאפשר לסוכנים AI לעצב ולארגן מבנה תיקיות כמו ארכיטקטורת סוכן. זה הופך את הדרך שלך לארגן תהליכים לפורמט שמוכן לסוכנים."
     },
     "href": "https://github.com/RinDig/icm-architect",
-    "stars": 8138,
+    "stars": 9738,
     "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect"
   },
   {
-    "id": "2026-12-07-github-2",
-    "title": "Niko1221/Strata",
+    "id": "2026-12-08-github-2",
+    "title": "ruvnet/ruflo",
     "source": "GitHub",
     "description": {
-      "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "he": "טרנד חדש: Niko1221/Strata. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Ruflo is a multi-agent orchestration framework that deploys intelligent swarms with adaptive memory, self-learning, and vector RAG integration. It coordinates complex autonomous workflows and conversational AI systems at scale.",
+      "he": "Ruflo היא פלטפורמה לתיאום סוכנים מרובים עם זיכרון חכם וראג וקטורי. היא מנהלת זרימות עבודה מורכבות של סוכנים אוטונומיים."
     },
-    "href": "https://github.com/Niko1221/Strata",
-    "stars": 55663,
-    "imageUrl": "https://opengraph.githubassets.com/1/Niko1221/Strata"
+    "href": "https://github.com/ruvnet/ruflo",
+    "stars": 83252,
+    "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/ruflo"
   },
   {
-    "id": "2026-12-07-github-3",
-    "title": "Infisical/infisical",
+    "id": "2026-12-08-github-3",
+    "title": "rohitg00/ai-engineering-from-scratch",
     "source": "GitHub",
     "description": {
-      "en": "Infisical is an open-source security platform that protects secrets, certificates, access tokens, and AI agent credentials in one centralized place.",
-      "he": "פלטפורמה לשמירת סודות וסיסמאות של AI agents בצורה מאובטחת ומרכזית."
+      "en": "AI Engineering from Scratch is a comprehensive learning resource that teaches you to build and ship AI applications from fundamentals to production. It bridges the gap between theory and real-world deployment.",
+      "he": "קורס שלם ללימוד בנייה והשקת יישומי AI מאפס. הוא מלמד אותך מעקרונות בסיסיים עד להשקה בייצור."
     },
-    "href": "https://github.com/Infisical/infisical",
-    "stars": 32899,
-    "imageUrl": "https://opengraph.githubassets.com/1/Infisical/infisical"
+    "href": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "stars": 82233,
+    "imageUrl": "https://opengraph.githubassets.com/1/rohitg00/ai-engineering-from-scratch"
   },
   {
-    "id": "2026-12-07-github-4",
-    "title": "jesdga95/basalt",
-    "source": "GitHub",
-    "description": {
-      "en": "Basalt is a local inference engine specifically optimized for NVIDIA Blackwell GPUs, enabling fast AI model execution on cutting-edge hardware.",
-      "he": "מנוע הרצה מקומי שמותאם לכרטיסי NVIDIA Blackwell החדשים להרצת מודלים בעיבוד מהיר."
-    },
-    "href": "https://github.com/jesdga95/basalt",
-    "stars": 3849,
-    "imageUrl": "https://opengraph.githubassets.com/1/jesdga95/basalt"
-  },
-  {
-    "id": "2026-12-07-github-5",
+    "id": "2026-12-08-github-4",
     "title": "magnitudedev/magnitude",
     "source": "GitHub",
     "description": {
-      "en": "Magnitude is an open-source inference engine that splits AI models across GPU, RAM, and SSD storage, making large models run smoothly on everyday consumer computers.",
-      "he": "מנוע שמחלק מודלים גדולים בין GPU, זיכרון וכונן, כדי שיעבדו על מחשבים רגילים."
+      "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/magnitudedev/magnitude",
-    "stars": 11260,
+    "stars": 12643,
     "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude"
   },
   {
-    "id": "2026-12-07-huggingface-6",
+    "id": "2026-12-08-github-5",
+    "title": "BitterSecurity/Decepticon",
+    "source": "GitHub",
+    "description": {
+      "en": "Decepticon is an autonomous red-team hacking agent designed for security testing and penetration testing automation. It enables autonomous vulnerability discovery and exploitation workflows.",
+      "he": "Decepticon הוא סוכן אוטונומי לבדיקות אבטחה והתקפות מבוקרות. הוא מאפשר גילוי וניצול של פרצות באופן אוטומטי."
+    },
+    "href": "https://github.com/BitterSecurity/Decepticon",
+    "stars": 8997,
+    "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon"
+  },
+  {
+    "id": "2026-12-08-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 6222, downloads: 133411.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 6755, downloads: 155467.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 6222,
+    "stars": 6755,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-07-huggingface-7",
-    "title": "Amazon-FMR/Ergo",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Trending Hugging Face model (text-generation). Likes: 2605, downloads: 27306.",
-      "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/Amazon-FMR/Ergo",
-    "stars": 2605,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
-  },
-  {
-    "id": "2026-12-07-huggingface-8",
+    "id": "2026-12-08-huggingface-7",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's GGUF version of Qwen4-35B-A3B is a highly optimized image-text-to-text model with over 14 million downloads, enabling efficient multimodal AI on limited hardware.",
-      "he": "גרסה מותאמת של מודל Qwen שמבין תמונות וטקסט, עם יותר מ-14 מיליון הורדות."
+      "en": "Unsloth's GGUF quantization of Qwen4-35B-A3B enables efficient multimodal inference with 17M+ downloads. It makes image-text understanding accessible on consumer hardware without sacrificing performance.",
+      "he": "גרסה מותאמת של Qwen4-35B-A3B שמאפשרת הרצה יעילה על חומware רגיל. היא מאפשרת הבנת תמונות וטקסט בקלות על מחשבים רגילים."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 2308,
+    "stars": 2586,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
   },
   {
-    "id": "2026-12-07-huggingface-9",
-    "title": "baidu/Unlimited-SVG",
+    "id": "2026-12-08-huggingface-8",
+    "title": "Amazon-FMR/Ergo",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 2643, downloads: 28491.",
-      "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Trending Hugging Face model (text-generation). Likes: 2673, downloads: 31798.",
+      "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
     },
-    "href": "https://huggingface.co/baidu/Unlimited-SVG",
-    "stars": 2643,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
+    "href": "https://huggingface.co/Amazon-FMR/Ergo",
+    "stars": 2673,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
   },
   {
-    "id": "2026-12-07-huggingface-10",
+    "id": "2026-12-08-huggingface-9",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "AtomicChat's uncensored GGUF version of Qwen4-35B-A3B is a lightweight multimodal model with 3.3 million downloads, optimized for running on consumer hardware without restrictions.",
-      "he": "גרסה קלה של מודל Qwen שמעבדת תמונות וטקסט, מותאמת למחשבים רגילים."
+      "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B offers unrestricted multimodal capabilities with 4.2M downloads. It provides developers with maximum flexibility for specialized applications.",
+      "he": "גרסה ללא הגבלות של Qwen4-35B-A3B עם יכולות ראיה וטקסט. היא נותנת למפתחים גמישות מלאה לאפליקציות מיוחדות."
     },
     "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 1304,
+    "stars": 1547,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
+  },
+  {
+    "id": "2026-12-08-huggingface-10",
+    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "source": "Hugging Face",
+    "description": {
+      "en": "ISTA-DASLab's GSQ-RCO quantization of Qwen4-35B-A3B optimizes compression and inference speed for resource-constrained environments. It balances model quality with extreme efficiency for edge deployment.",
+      "he": "גרסה מותאמת של Qwen4-35B-A3B עם דחיסה מתקדמת לסביבות מוגבלות. היא מאזנת בין איכות המודל לבין יעילות קיצונית."
+    },
+    "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "stars": 931,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   }
 ]

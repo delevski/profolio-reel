@@ -1,0 +1,83 @@
+---
+title: "Ruflo: Framework TypeScript לתיאום מולטי-אגנט AI"
+excerpt: "Ruflo היא meta-harness מבוססת TypeScript המתאמת אגנטים AI אוטונומיים עם זיכרון אדפטיבי ו-vector RAG, מעוצבת לעבודה עם Claude Code וקליינטים MCP אחרים לאוטומציה של workflow מורכבים."
+---
+
+Ruflo היא framework לתיאום מולטי-אגנט שנבנתה ב-TypeScript, הממוקמת בין עוזרי קוד AI לבין הפרויקט שלך, המאפשרת workflow אוטונומיים מתואמים. בליבה שלה, היא מעוצבת לעבודה עם Claude Code וקליינטים אחרים של Model Context Protocol (MCP), ומספקת דרך מובנית לפריסה וניהול של swarms של אגנטים חכמים שיכולים להתמודד עם משימות מורכבות עם יכולות זיכרון אדפטיבי ולמידה עצמית.
+
+ה-framework קיבל תאוצה משמעותית—כרגע ב-83,252 כוכבים ב-GitHub—כשצוותים מחפשים דרכים לתאם מולטי-אגנטים על משימות production ללא בניית orchestration מאפס.
+
+## למה זה חשוב
+
+מערכות מולטי-אגנט מציגות בעיית תיאום. כשאתה רוצה ש-Claude או עוזר AI אחר יפרק משימה מורכבת לתת-משימות, יעביר עבודה לאגנטים מתמחים, יחזיק בהקשר על פני פעולות, וילמד מריצות קודמות, אתה צריך infrastructure שמטפל בstate, זיכרון, routing, ואגרגציה של תוצאות. Ruflo מופשטת את השכבה הזו.
+
+ה-framework מטפל בכמה אתגרים מעשיים: איך לשמור על סנכרון אגנטים, איך לשמור על היסטוריית שיחה וחוקים שנלמדו על פני אינטראקציות של אגנטים, איך לשלב retrieval מבוסס-וקטור (RAG) לעיגון ידע, וכיצד לתן למערכות AI את היכולת להתבונן ולשפר את ההתנהגות שלהן. אלו לא בעיות טריוויאליות בעת scaling מ-single-agent לmulti-agent swarm.
+
+עבור צוותים המשתמשים ב-Claude Code או Codex, Ruflo משתלבת ישירות בסביבת הפיתוח במקום לדרוש שירות orchestration נפרד. זה אומר שאגנטים יכולים לעבוד בתוך תיקיית הפרויקט שלך, לגשת לcodebase שלך, להריץ בדיקות, ולבצע commit לשינויים—כל זה תוך שמירה על תיאום עם אגנטים אחרים ב-swarm.
+
+## איך זה עובד
+
+Ruflo פועלת כ-meta-harness הממוקמת בין Claude Code (או קליינטים MCP אחרים) לבין הפרויקט שלך. בעת אתחול, היא מוסיפה אגנטים, hooks, מערכות זיכרון, ו-MCP server לworkspace שלך.
+
+```mermaid
+flowchart TD
+    A["Claude Code / MCP Client"] -->|"slash commands & tasks"| B["Ruflo CLI / Plugin"]
+    B -->|"routes to"| C["Agent Swarm<br/>98 agents available"]
+    C -->|"uses"| D["Adaptive Memory<br/>& Hooks"]
+    D -->|"queries"| E["Vector RAG<br/>Knowledge Base"]
+    E -->|"returns context"| C
+    C -->|"executes"| F["Project Tasks<br/>Tests, Code Review, etc"]
+    F -->|"results logged in"| G["Mission Control<br/>Console & Dashboard"]
+```
+
+### התקנה ואתחול
+
+ה-framework מספק נקודות כניסה מרובות בהתאם לsetup שלך. הנתיב המהיר ביותר הוא הרצת `npx ruflo@latest init` בתיקיית הפרויקט שלך, שמוסיפה את האגנטים, hooks, זיכרון, וקונפיגורציית MCP server של Ruflo. זה יוצר מבנה תיקייה `.claude/` ומעניק ל-Ruflo זמינות ל-Claude Code בהפעלה הבאה שלו.
+
+לחלופין, אתה יכול להתקין את Ruflo כ-Claude Code plugin ישירות מה-marketplace, או להריץ אותה כ-MCP server עצמאי שעובד עם כל קליינט תואם MCP כמו Codex או Google Antigravity.
+
+### תיאום אגנטים וזיכרון
+
+ה-framework פורס עד 98 אגנטים עם גישה ליותר מ-60 פקודות ו-30 skills. כל אגנט יכול לשמור על state דרך adaptive memory—חוקים שנלמדו והקשר מריצות קודמות—במקום להתחיל מחדש בכל פעם. זיכרון זה משתלב עם vector RAG (Retrieval-Augmented Generation), המאפשר לאגנטים לעגן החלטות בבסיס ידע שניתן לחיפוש.
+
+Hooks מספקים נקודות אינטגרציה שבהן אגנטים יכולים להפעיל פעולות בהתאם לאירועי פרויקט, ו-MCP server חושף את הכלים של Ruflo ל-Claude Code עם ממשק סטנדרטי.
+
+### קונסול Mission Control
+
+Ruflo כוללת קונסול ויזואלי נגיש דרך `/ruflo` ב-Claude Code. לוח מחוונים זה מאפשר לך לעקוב אחר workflow פעילים, לעקוב אחר שימוש בטוקנים וביעויות, לבדוק logs של אגנטים, תוצאות חיפוש, ולהשמיע מחדש ריצות כדי לתקן כשלים. אתה יכול גם לשלוט ברמת הגישה של Claude—לבחור בין read-only, write, manage, או הרשאות מלאות, עם מצבי ask-before-action או אישור אוטומטי.
+
+הקונסול תומך בהתאמה של ערכת צבעים עם שש פלטות מובנות ויכולת לשמור ערכות צבעים מותאמות אישית כ-JSON.
+
+## איך לנסות את זה
+
+ה-README מספק הדרכה קונקרטית למשימה ראשונה:
+
+```bash
+npx ruflo@latest init
+```
+
+לאחר אתחול, פתח את Claude Code באותה תיקייה ותן לו משימה אמיתית:
+
+```text
+Use a ruflo swarm to review this repo: find the riskiest module, write tests for it, and summarise what you changed.
+```
+
+הפקודה `init` מוסיפה את האגנטים וה-infrastructure של Ruflo לפרויקט שלך. Claude Code יבחר את האגנטים החדשים בהפעלה הבאה שלו. אתה יכול אז לבקש מ-Claude לשם את המודול שניתח, להציג את הבדיקה שכתב, לדווח על פקודת הבדיקה והתוצאה, ולבדוק את ה-diff בפרויקט שלך.
+
+לנתיבי התקנה אחרים—Claude Code plugin marketplace, MCP server עצמאי, או setup של wizard אינטראקטיבי—ראה את הסעיף "Other ways to install" ב-README.
+
+## למי זה מיועד (וגבולות)
+
+Ruflo מעוצבת לצוותים המשתמשים ב-Claude Code או קליינטים MCP אחרים שצריכים לתאם מולטי-אגנטים על משימות פיתוח. מקרי שימוש נפוצים כוללים אוטומציה של code review, יצירת בדיקות, workflow של refactoring, וניתוח של repository.
+
+ה-framework עובדת הכי טוב כשיש לך משימה ברורה שניתן לפרק לתת-משימות ידידותיות לאגנטים וכשאתה רוצה שאגנטים יחזיקו בהקשר שנלמד על פני ריצות. היא פחות מתאימה לשאילתות חד-פעמיות או משימות שלא מרוויחות מתיאום מולטי-אגנט.
+
+ה-README מציין שני נתיבי התקנה שונים עם surface areas שונים: נתיב ה-Claude Code plugin (אפס קבצים שנוספו לפרויקט שלך, פחות features) וה-CLI install מלא (מוסיף קבצי קונפיגורציה ו-agent suite מלא). בחר בהתאם לשאלה האם אתה רוצה להתנסות עם plugin יחיד או להתחייב לשימוש production.
+
+פרטי features ספציפיים—יכולות אגנט מדויקות, הגדרות skill, ארכיטקטורת זיכרון, וספציפיקות יישום RAG—מתועדות בתיקיית docs של הפרויקט וב-README, שצריך להיות מיוחס להחלטות פריסה production.
+
+## קישורים
+
+- **Repository:** https://github.com/ruvnet/ruflo
+- **README & תיעוד:** זמין ב-repository; התחל עם הסעיף quick-start ו-"First task walkthrough" המקושר ב-README
+

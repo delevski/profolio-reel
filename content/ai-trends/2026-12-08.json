@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "trendOfTheDay": {
+    "slug": "2026-12-08-ruflo-a-typescript-framework-for-multi-agent-ai-orchestration",
+    "title": "Ruflo: A TypeScript Framework for Multi-Agent AI Orchestration",
+    "titleHe": "Ruflo: Framework TypeScript לתיאום מולטי-אגנט AI",
+    "excerpt": "Ruflo is a TypeScript-based meta-harness that coordinates autonomous AI agents with adaptive memory and vector RAG, designed to work with Claude Code and other MCP clients for complex workflow automation.",
+    "excerptHe": "Ruflo היא meta-harness מבוססת TypeScript המתאמת אגנטים AI אוטונומיים עם זיכרון אדפטיבי ו-vector RAG, מעוצבת לעבודה עם Claude Code וקליינטים MCP אחרים לאוטומציה של workflow מורכבים.",
+    "sourceHref": "https://github.com/ruvnet/ruflo",
+    "image": "/blog/ai-trends/2026-12-08-ruflo-a-typescript-framework-for-multi-agent-ai-orchestration.webp",
+    "imageAlt": "Abstract illustration for: Ruflo: A TypeScript Framework for Multi-Agent AI Orchestration"
+  },
+  "items": [
+    {
+      "id": "2026-12-08-github-1",
+      "source": "github",
+      "title": "RinDig/icm-architect",
+      "href": "https://github.com/RinDig/icm-architect",
+      "stars": 9738,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+      "summary": {
+        "en": "ICM Architect lets agents automatically design and restructure folder hierarchies as workspace architectures. It transforms how you organize processes and problems into agent-ready systems.",
+        "he": "כלי שמאפשר לסוכנים AI לעצב ולארגן מבנה תיקיות כמו ארכיטקטורת סוכן. זה הופך את הדרך שלך לארגן תהליכים לפורמט שמוכן לסוכנים."
+      }
+    },
+    {
+      "id": "2026-12-08-github-2",
+      "source": "github",
+      "title": "ruvnet/ruflo",
+      "href": "https://github.com/ruvnet/ruflo",
+      "stars": 83252,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
+      "summary": {
+        "en": "Ruflo is a multi-agent orchestration framework that deploys intelligent swarms with adaptive memory, self-learning, and vector RAG integration. It coordinates complex autonomous workflows and conversational AI systems at scale.",
+        "he": "Ruflo היא פלטפורמה לתיאום סוכנים מרובים עם זיכרון חכם וראג וקטורי. היא מנהלת זרימות עבודה מורכבות של סוכנים אוטונומיים."
+      }
+    },
+    {
+      "id": "2026-12-08-github-3",
+      "source": "github",
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "href": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 82233,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/rohitg00/ai-engineering-from-scratch",
+      "summary": {
+        "en": "AI Engineering from Scratch is a comprehensive learning resource that teaches you to build and ship AI applications from fundamentals to production. It bridges the gap between theory and real-world deployment.",
+        "he": "קורס שלם ללימוד בנייה והשקת יישומי AI מאפס. הוא מלמד אותך מעקרונות בסיסיים עד להשקה בייצור."
+      }
+    },
+    {
+      "id": "2026-12-08-github-4",
+      "source": "github",
+      "title": "magnitudedev/magnitude",
+      "href": "https://github.com/magnitudedev/magnitude",
+      "stars": 12643,
+      "language": "Rust",
+      "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+      "summary": {
+        "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-08-github-5",
+      "source": "github",
+      "title": "BitterSecurity/Decepticon",
+      "href": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 8997,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+      "summary": {
+        "en": "Decepticon is an autonomous red-team hacking agent designed for security testing and penetration testing automation. It enables autonomous vulnerability discovery and exploitation workflows.",
+        "he": "Decepticon הוא סוכן אוטונומי לבדיקות אבטחה והתקפות מבוקרות. הוא מאפשר גילוי וניצול של פרצות באופן אוטומטי."
+      }
+    },
+    {
+      "id": "2026-12-08-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 6755,
+      "tag": "image-text-to-text",
+      "downloads": 155467,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 6755, downloads: 155467.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-08-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 2586,
+      "tag": "image-text-to-text",
+      "downloads": 17046819,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's GGUF quantization of Qwen4-35B-A3B enables efficient multimodal inference with 17M+ downloads. It makes image-text understanding accessible on consumer hardware without sacrificing performance.",
+        "he": "גרסה מותאמת של Qwen4-35B-A3B שמאפשרת הרצה יעילה על חומware רגיל. היא מאפשרת הבנת תמונות וטקסט בקלות על מחשבים רגילים."
+      }
+    },
+    {
+      "id": "2026-12-08-huggingface-8",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 2673,
+      "tag": "text-generation",
+      "downloads": 31798,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 2673, downloads: 31798.",
+        "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-08-huggingface-9",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 1547,
+      "tag": "image-text-to-text",
+      "downloads": 4287411,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B offers unrestricted multimodal capabilities with 4.2M downloads. It provides developers with maximum flexibility for specialized applications.",
+        "he": "גרסה ללא הגבלות של Qwen4-35B-A3B עם יכולות ראיה וטקסט. היא נותנת למפתחים גמישות מלאה לאפליקציות מיוחדות."
+      }
+    },
+    {
+      "id": "2026-12-08-huggingface-10",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 931,
+      "tag": "image-text-to-text",
+      "downloads": 951905,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's GSQ-RCO quantization of Qwen4-35B-A3B optimizes compression and inference speed for resource-constrained environments. It balances model quality with extreme efficiency for edge deployment.",
+        "he": "גרסה מותאמת של Qwen4-35B-A3B עם דחיסה מתקדמת לסביבות מוגבלות. היא מאזנת בין איכות המודל לבין יעילות קיצונית."
+      }
+    }
+  ]
+}

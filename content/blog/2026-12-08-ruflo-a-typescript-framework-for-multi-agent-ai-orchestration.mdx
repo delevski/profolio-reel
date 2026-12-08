@@ -1,0 +1,91 @@
+---
+title: "Ruflo: A TypeScript Framework for Multi-Agent AI Orchestration"
+excerpt: "Ruflo is a TypeScript-based meta-harness that coordinates autonomous AI agents with adaptive memory and vector RAG, designed to work with Claude Code and other MCP clients for complex workflow automation."
+date: "2026-12-08"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-08-ruflo-a-typescript-framework-for-multi-agent-ai-orchestration.webp"
+imageAlt: "Abstract illustration for: Ruflo: A TypeScript Framework for Multi-Agent AI Orchestration"
+coverKind: "generated"
+sourceHref: "https://github.com/ruvnet/ruflo"
+---
+
+Ruflo is a multi-agent orchestration framework built in TypeScript that sits between AI coding assistants and your project, enabling coordinated autonomous workflows. At its core, it's designed to work with Claude Code and other Model Context Protocol (MCP) clients, providing a structured way to deploy and manage intelligent agent swarms that can handle complex tasks with adaptive memory and self-learning capabilities.
+
+The framework has gained significant traction—currently at 83,252 GitHub stars—as teams look for ways to coordinate multiple AI agents on production tasks without building orchestration from scratch.
+
+## Why it matters
+
+Multi-agent systems introduce a coordination problem. When you want Claude or another AI assistant to break down a complex task into subtasks, delegate work to specialized agents, maintain context across operations, and learn from previous runs, you need infrastructure that handles state, memory, routing, and result aggregation. Ruflo abstracts this layer.
+
+The framework addresses several practical challenges: how to keep agents synchronized, how to maintain conversation history and learned patterns across agent interactions, how to integrate vector-based retrieval (RAG) for knowledge grounding, and how to give AI systems the ability to introspect and improve their own behavior. These are not trivial problems when scaling from single-agent to swarm-based systems.
+
+For teams using Claude Code or Codex, Ruflo integrates directly into the development environment rather than requiring a separate orchestration service. This means agents can work within your project folder, access your codebase, run tests, and commit changes—all while maintaining coordination with other agents in the swarm.
+
+## How it works
+
+Ruflo operates as a meta-harness that sits between Claude Code (or other MCP clients) and your project. When initialized, it adds agents, hooks, memory systems, and an MCP server to your workspace.
+
+```mermaid
+flowchart TD
+    A["Claude Code / MCP Client"] -->|"slash commands & tasks"| B["Ruflo CLI / Plugin"]
+    B -->|"routes to"| C["Agent Swarm<br/>98 agents available"]
+    C -->|"uses"| D["Adaptive Memory<br/>& Hooks"]
+    D -->|"queries"| E["Vector RAG<br/>Knowledge Base"]
+    E -->|"returns context"| C
+    C -->|"executes"| F["Project Tasks<br/>Tests, Code Review, etc"]
+    F -->|"results logged in"| G["Mission Control<br/>Console & Dashboard"]
+```
+
+### Installation and initialization
+
+The framework provides multiple entry points depending on your setup. The quickest path is running `npx ruflo@latest init` in your project folder, which adds Ruflo's agents, hooks, memory, and MCP server configuration. This creates a `.claude/` directory structure and makes Ruflo available to Claude Code on its next restart.
+
+Alternatively, you can install Ruflo as a Claude Code plugin directly from the marketplace, or run it as a standalone MCP server that works with any MCP-compatible client like Codex or Google Antigravity.
+
+### Agent coordination and memory
+
+The framework deploys up to 98 agents with access to over 60 commands and 30 skills. Each agent can maintain state through adaptive memory—learned patterns and context from previous runs—rather than starting fresh each time. This memory integrates with vector RAG (Retrieval-Augmented Generation), allowing agents to ground decisions in a searchable knowledge base.
+
+Hooks provide integration points where agents can trigger actions based on project events, and the MCP server exposes Ruflo's tools to Claude Code with a standardized interface.
+
+### Mission Control console
+
+Ruflo includes a visual console accessible via `/ruflo` in Claude Code. This dashboard lets you monitor active workflows, track token usage and costs, inspect agent logs, search results, and replay runs to debug failures. You can also control Claude's access level—choosing between read-only, write, manage, or full permissions, with either ask-before-action or automatic approval modes.
+
+The console supports theme customization with six built-in palettes and the ability to save custom themes as JSON.
+
+## How to try it
+
+The README provides a concrete first task walkthrough:
+
+```bash
+npx ruflo@latest init
+```
+
+After initialization, open Claude Code in the same folder and give it a real task:
+
+```text
+Use a ruflo swarm to review this repo: find the riskiest module, write tests for it, and summarise what you changed.
+```
+
+The `init` command adds Ruflo's agents and infrastructure to your project. Claude Code will pick up the new agents on its next start. You can then ask Claude to name the module it analyzed, show the test it wrote, report the test command and result, and review the diff in your project.
+
+For other installation paths—Claude Code plugin marketplace, standalone MCP server, or interactive wizard setup—see the README's "Other ways to install" section.
+
+## Who it's for (and limits)
+
+Ruflo is designed for teams using Claude Code or other MCP clients who need to coordinate multiple AI agents on development tasks. Common use cases include code review automation, test generation, refactoring workflows, and repository analysis.
+
+The framework works best when you have a clear task that can be decomposed into agent-friendly subtasks and when you want agents to maintain learned context across runs. It's less suitable for one-off queries or tasks that don't benefit from multi-agent coordination.
+
+The README notes two different install paths with different surface areas: the Claude Code plugin route (zero files added to your project, fewer features) and the full CLI install (adds configuration files and the complete agent suite). Choose based on whether you want to experiment with a single plugin or commit to production use.
+
+Specific feature details—exact agent capabilities, skill definitions, memory architecture, and RAG implementation specifics—are documented in the project's docs folder and README, which should be consulted for production deployment decisions.
+
+## Links
+
+- **Repository:** https://github.com/ruvnet/ruflo
+- **README & documentation:** Available in the repository; start with the quick-start section and "First task walkthrough" linked in the README
+
