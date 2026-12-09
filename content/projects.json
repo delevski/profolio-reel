@@ -63,6 +63,29 @@
     "imageUrl": "/projects/bridgewise-demo.webp"
   },
   {
+    "slug": "mks",
+    "name": "MK$ · Markets Killer",
+    "localizedName": {
+      "he": "MK$ · Markets Killer",
+      "en": "MK$ · Markets Killer"
+    },
+    "description": {
+      "en": "A concept demo of one shared fund traded by AI bots, visible to everyone in it, with simulated money. A personal concept project.",
+      "he": "דמו קונספט: קרן אחת משותפת שבה סוחרים בוטי AI, גלויה לכל המשתתפים, בכסף מדומה. פרויקט קונספט אישי."
+    },
+    "stars": 0,
+    "featured": true,
+    "category": "web",
+    "stack": [
+      "Web",
+      "AI Bots",
+      "UI Prototype"
+    ],
+    "href": "https://github.com/delevski/mks-concept-demo",
+    "demoUrl": "https://delevski.github.io/mks-demo/",
+    "imageUrl": "/projects/mks.webp"
+  },
+  {
     "slug": "profolio-reel",
     "name": "Ordel Portfolio & Reel",
     "description": {
