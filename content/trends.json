@@ -1,42 +1,6 @@
 [
   {
-    "id": "2026-12-08-github-1",
-    "title": "RinDig/icm-architect",
-    "source": "GitHub",
-    "description": {
-      "en": "ICM Architect lets agents automatically design and restructure folder hierarchies as workspace architectures. It transforms how you organize processes and problems into agent-ready systems.",
-      "he": "כלי שמאפשר לסוכנים AI לעצב ולארגן מבנה תיקיות כמו ארכיטקטורת סוכן. זה הופך את הדרך שלך לארגן תהליכים לפורמט שמוכן לסוכנים."
-    },
-    "href": "https://github.com/RinDig/icm-architect",
-    "stars": 9738,
-    "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect"
-  },
-  {
-    "id": "2026-12-08-github-2",
-    "title": "ruvnet/ruflo",
-    "source": "GitHub",
-    "description": {
-      "en": "Ruflo is a multi-agent orchestration framework that deploys intelligent swarms with adaptive memory, self-learning, and vector RAG integration. It coordinates complex autonomous workflows and conversational AI systems at scale.",
-      "he": "Ruflo היא פלטפורמה לתיאום סוכנים מרובים עם זיכרון חכם וראג וקטורי. היא מנהלת זרימות עבודה מורכבות של סוכנים אוטונומיים."
-    },
-    "href": "https://github.com/ruvnet/ruflo",
-    "stars": 83252,
-    "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/ruflo"
-  },
-  {
-    "id": "2026-12-08-github-3",
-    "title": "rohitg00/ai-engineering-from-scratch",
-    "source": "GitHub",
-    "description": {
-      "en": "AI Engineering from Scratch is a comprehensive learning resource that teaches you to build and ship AI applications from fundamentals to production. It bridges the gap between theory and real-world deployment.",
-      "he": "קורס שלם ללימוד בנייה והשקת יישומי AI מאפס. הוא מלמד אותך מעקרונות בסיסיים עד להשקה בייצור."
-    },
-    "href": "https://github.com/rohitg00/ai-engineering-from-scratch",
-    "stars": 82233,
-    "imageUrl": "https://opengraph.githubassets.com/1/rohitg00/ai-engineering-from-scratch"
-  },
-  {
-    "id": "2026-12-08-github-4",
+    "id": "2026-12-09-github-1",
     "title": "magnitudedev/magnitude",
     "source": "GitHub",
     "description": {
@@ -44,79 +8,115 @@
       "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/magnitudedev/magnitude",
-    "stars": 12643,
+    "stars": 14457,
     "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude"
   },
   {
-    "id": "2026-12-08-github-5",
+    "id": "2026-12-09-github-2",
     "title": "BitterSecurity/Decepticon",
     "source": "GitHub",
     "description": {
-      "en": "Decepticon is an autonomous red-team hacking agent designed for security testing and penetration testing automation. It enables autonomous vulnerability discovery and exploitation workflows.",
-      "he": "Decepticon הוא סוכן אוטונומי לבדיקות אבטחה והתקפות מבוקרות. הוא מאפשר גילוי וניצול של פרצות באופן אוטומטי."
+      "en": "Decepticon is an autonomous red team hacking agent that automates security testing and penetration testing workflows. It enables security professionals to simulate attacks and identify vulnerabilities at scale.",
+      "he": "Decepticon הוא סוכן האקינג אוטונומי לבדיקות אבטחה. הוא עוזר למומחי אבטחה לבדוק מערכות ולמצוא חולשות באופן אוטומטי."
     },
     "href": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 8997,
+    "stars": 9705,
     "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon"
   },
   {
-    "id": "2026-12-08-huggingface-6",
+    "id": "2026-12-09-github-3",
+    "title": "unslothai/unsloth",
+    "source": "GitHub",
+    "description": {
+      "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://github.com/unslothai/unsloth",
+    "stars": 82778,
+    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
+  },
+  {
+    "id": "2026-12-09-github-4",
+    "title": "hindsightai/hindsight",
+    "source": "GitHub",
+    "description": {
+      "en": "Hindsight adds intelligent memory to AI agents that learns and improves over time. It enables agents to retain context, learn from past interactions, and make better decisions.",
+      "he": "Hindsight נותן זיכרון חכם לסוכנים AI שלומדים עם הזמן. זה עוזר לסוכנים לזכור דברים ולהשתפר מניסיון."
+    },
+    "href": "https://github.com/hindsightai/hindsight",
+    "stars": 68171,
+    "imageUrl": "https://opengraph.githubassets.com/1/hindsightai/hindsight"
+  },
+  {
+    "id": "2026-12-09-github-5",
+    "title": "ruvnet/ruflo",
+    "source": "GitHub",
+    "description": {
+      "en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "he": "טרנד חדש: ruvnet/ruflo. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://github.com/ruvnet/ruflo",
+    "stars": 83726,
+    "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/ruflo"
+  },
+  {
+    "id": "2026-12-09-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 6755, downloads: 155467.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 7370, downloads: 185717.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 6755,
+    "stars": 7370,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-08-huggingface-7",
+    "id": "2026-12-09-huggingface-7",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's GGUF quantization of Qwen4-35B-A3B enables efficient multimodal inference with 17M+ downloads. It makes image-text understanding accessible on consumer hardware without sacrificing performance.",
-      "he": "גרסה מותאמת של Qwen4-35B-A3B שמאפשרת הרצה יעילה על חומware רגיל. היא מאפשרת הבנת תמונות וטקסט בקלות על מחשבים רגילים."
+      "en": "Qwen4-35B-A3B-GGUF is a highly optimized version of Qwen's multimodal model for local deployment. With nearly 20 million downloads, it's the go-to choice for running vision-language tasks efficiently on consumer hardware.",
+      "he": "Qwen4-35B-A3B-GGUF היא גרסה מותאמת של מודל Qwen לשימוש מקומי. היא פופולרית מאוד להרצת משימות ראייה ושפה על מחשבים רגילים."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 2586,
+    "stars": 2903,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
   },
   {
-    "id": "2026-12-08-huggingface-8",
-    "title": "Amazon-FMR/Ergo",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Trending Hugging Face model (text-generation). Likes: 2673, downloads: 31798.",
-      "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/Amazon-FMR/Ergo",
-    "stars": 2673,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
-  },
-  {
-    "id": "2026-12-08-huggingface-9",
+    "id": "2026-12-09-huggingface-8",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B offers unrestricted multimodal capabilities with 4.2M downloads. It provides developers with maximum flexibility for specialized applications.",
-      "he": "גרסה ללא הגבלות של Qwen4-35B-A3B עם יכולות ראיה וטקסט. היא נותנת למפתחים גמישות מלאה לאפליקציות מיוחדות."
+      "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B offers a less-restricted version for developers who need unrestricted model outputs. It has achieved over 5 million downloads.",
+      "he": "גרסה ללא הגבלות של Qwen4-35B-A3B מ-AtomicChat מאפשרת למפתחים להשתמש במודל ללא מגבלות. היא הורדה יותר מ-5 מיליון פעמים."
     },
     "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 1547,
+    "stars": 1972,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
   },
   {
-    "id": "2026-12-08-huggingface-10",
+    "id": "2026-12-09-huggingface-9",
+    "title": "Amazon-FMR/Ergo",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Trending Hugging Face model (text-generation). Likes: 2830, downloads: 35188.",
+      "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://huggingface.co/Amazon-FMR/Ergo",
+    "stars": 2830,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png"
+  },
+  {
+    "id": "2026-12-09-huggingface-10",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "ISTA-DASLab's GSQ-RCO quantization of Qwen4-35B-A3B optimizes compression and inference speed for resource-constrained environments. It balances model quality with extreme efficiency for edge deployment.",
-      "he": "גרסה מותאמת של Qwen4-35B-A3B עם דחיסה מתקדמת לסביבות מוגבלות. היא מאזנת בין איכות המודל לבין יעילות קיצונית."
+      "en": "ISTA-DASLab's GSQ-RCO-GGUF is an advanced quantized version of Qwen4-35B-A3B using specialized compression techniques. It balances model quality with extreme efficiency for resource-constrained environments.",
+      "he": "גרסה מדחוסה של Qwen4-35B-A3B עם טכניקות קידוד מתקדמות. היא מאפשרת הרצה יעילה על מחשבים עם משאבים מוגבלים."
     },
     "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 931,
+    "stars": 1200,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   }
 ]

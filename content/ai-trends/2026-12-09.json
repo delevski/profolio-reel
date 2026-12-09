@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-09",
+  "trendOfTheDay": {
+    "slug": "2026-12-09-hindsight-building-ai-agents-that-learn-not-just-remember",
+    "title": "Hindsight: Building AI Agents That Learn, Not Just Remember",
+    "titleHe": "Hindsight: בניית סוכנים AI שלומדים, לא רק זוכרים",
+    "excerpt": "A new open-source memory system for AI agents achieves state-of-the-art performance on long-term memory tasks by focusing on learning over recall. Hindsight has reached 68,000 GitHub stars and is now in production at Fortune 500 companies.",
+    "excerptHe": "מערכת זיכרון חדשה בקוד פתוח לסוכנים AI משיגה ביצועים מובילים בעולם בעבודות זיכרון ארוך טווח על ידי התמקדות בלמידה על פני הזכרון. Hindsight הגיע ל-68,000 כוכבים ב-GitHub והוא כעת בשימוש בחברות Fortune 500.",
+    "sourceHref": "https://github.com/hindsightai/hindsight",
+    "image": "/blog/ai-trends/2026-12-09-hindsight-building-ai-agents-that-learn-not-just-remember.webp",
+    "imageAlt": "Abstract illustration for: Hindsight: Building AI Agents That Learn, Not Just Remember"
+  },
+  "items": [
+    {
+      "id": "2026-12-09-github-1",
+      "source": "github",
+      "title": "magnitudedev/magnitude",
+      "href": "https://github.com/magnitudedev/magnitude",
+      "stars": 14457,
+      "language": "Rust",
+      "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+      "summary": {
+        "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-09-github-2",
+      "source": "github",
+      "title": "BitterSecurity/Decepticon",
+      "href": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 9705,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+      "summary": {
+        "en": "Decepticon is an autonomous red team hacking agent that automates security testing and penetration testing workflows. It enables security professionals to simulate attacks and identify vulnerabilities at scale.",
+        "he": "Decepticon הוא סוכן האקינג אוטונומי לבדיקות אבטחה. הוא עוזר למומחי אבטחה לבדוק מערכות ולמצוא חולשות באופן אוטומטי."
+      }
+    },
+    {
+      "id": "2026-12-09-github-3",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "href": "https://github.com/unslothai/unsloth",
+      "stars": 82778,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "summary": {
+        "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-09-github-4",
+      "source": "github",
+      "title": "hindsightai/hindsight",
+      "href": "https://github.com/hindsightai/hindsight",
+      "stars": 68171,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+      "summary": {
+        "en": "Hindsight adds intelligent memory to AI agents that learns and improves over time. It enables agents to retain context, learn from past interactions, and make better decisions.",
+        "he": "Hindsight נותן זיכרון חכם לסוכנים AI שלומדים עם הזמן. זה עוזר לסוכנים לזכור דברים ולהשתפר מניסיון."
+      }
+    },
+    {
+      "id": "2026-12-09-github-5",
+      "source": "github",
+      "title": "ruvnet/ruflo",
+      "href": "https://github.com/ruvnet/ruflo",
+      "stars": 83726,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
+      "summary": {
+        "en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "he": "טרנד חדש: ruvnet/ruflo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-09-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 7370,
+      "tag": "image-text-to-text",
+      "downloads": 185717,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 7370, downloads: 185717.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-09-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 2903,
+      "tag": "image-text-to-text",
+      "downloads": 19657794,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Qwen4-35B-A3B-GGUF is a highly optimized version of Qwen's multimodal model for local deployment. With nearly 20 million downloads, it's the go-to choice for running vision-language tasks efficiently on consumer hardware.",
+        "he": "Qwen4-35B-A3B-GGUF היא גרסה מותאמת של מודל Qwen לשימוש מקומי. היא פופולרית מאוד להרצת משימות ראייה ושפה על מחשבים רגילים."
+      }
+    },
+    {
+      "id": "2026-12-09-huggingface-8",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 1972,
+      "tag": "image-text-to-text",
+      "downloads": 5282855,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B offers a less-restricted version for developers who need unrestricted model outputs. It has achieved over 5 million downloads.",
+        "he": "גרסה ללא הגבלות של Qwen4-35B-A3B מ-AtomicChat מאפשרת למפתחים להשתמש במודל ללא מגבלות. היא הורדה יותר מ-5 מיליון פעמים."
+      }
+    },
+    {
+      "id": "2026-12-09-huggingface-9",
+      "source": "huggingface",
+      "title": "Amazon-FMR/Ergo",
+      "href": "https://huggingface.co/Amazon-FMR/Ergo",
+      "stars": 2830,
+      "tag": "text-generation",
+      "downloads": 35188,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FMR/Ergo.png",
+      "summary": {
+        "en": "Trending Hugging Face model (text-generation). Likes: 2830, downloads: 35188.",
+        "he": "טרנד חדש: Amazon-FMR/Ergo. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-09-huggingface-10",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 1200,
+      "tag": "image-text-to-text",
+      "downloads": 1597387,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's GSQ-RCO-GGUF is an advanced quantized version of Qwen4-35B-A3B using specialized compression techniques. It balances model quality with extreme efficiency for resource-constrained environments.",
+        "he": "גרסה מדחוסה של Qwen4-35B-A3B עם טכניקות קידוד מתקדמות. היא מאפשרת הרצה יעילה על מחשבים עם משאבים מוגבלים."
+      }
+    }
+  ]
+}

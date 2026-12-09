@@ -1,0 +1,112 @@
+---
+title: "Hindsight: בניית סוכנים AI שלומדים, לא רק זוכרים"
+excerpt: "מערכת זיכרון חדשה בקוד פתוח לסוכנים AI משיגה ביצועים מובילים בעולם בעבודות זיכרון ארוך טווח על ידי התמקדות בלמידה על פני הזכרון. Hindsight הגיע ל-68,000 כוכבים ב-GitHub והוא כעת בשימוש בחברות Fortune 500."
+---
+
+רוב סוכני ה-AI של היום מתייחסים לזיכרון כמו לארון קבצים: הם שומרים שיחות ומחזירים אותן כשצריך. Hindsight לוקח גישה שונה. במקום פשוט להזכיר אינטראקציות קודמות, הוא בונה מערכת למידה שעוזרת לסוכנים להבין דפוסים, ליצור מודלים נפשיים ולקבל החלטות טובות יותר לאורך זמן.
+
+הפרויקט, כעת תחת חברת Hindsight AI (לשעבר Vectorize), הוא מערכת זיכרון בקוד פתוח שנכתבה ב-Python ושוחררה תחת רישיון MIT. היא מעוצבת לטיפול בהגבלות בסיסיות בגישות קיימות כמו retrieval-augmented generation (RAG) וגרפי ידע לעבודות זיכרון של סוכנים.
+
+## למה זה חשוב
+
+זיכרון ארוך טווח במערכות AI נשאר בעיה קשה. סוכנים צריכים לשמור על הקשר על פני אינטראקציות רבות, אך רוב הפתרונות או מתנפחים עם מידע לא רלוונטי או מאבדים פרטים קריטיים. ההשלכות אמיתיות: סוכנים חוזרים על טעויות, נכשלים בהכרת דפוסים בהתנהגות המשתמש, ולא יכולים לבנות על למידות קודמות.
+
+Hindsight טוען שהוא פותר זאת על ידי הפרדת זיכרון מהזכרון בלבד. המערכת מתמקדת במה שהיא קוראת לה "למידה"—חילוץ דפוסים והשקפות משמעותיות מאינטראקציות כדי שסוכנים יוכלו ליישם אותן להחלטות עתידיות. לפי ה-README, היא השיגה ביצועים מובילים בעולם בבנצ'מארק LongMemEval, בדיקה סטנדרטית להערכת ביצועי מערכות זיכרון בתרחישי AI שיחה.
+
+תוצאות הבנצ'מארק הוכחו מחדש באופן עצמאי על ידי שותפי מחקר ב-Sanghani Center for Artificial Intelligence and Data Analytics של Virginia Tech וב-The Washington Post. הפרויקט כבר בשימוש בייצור בחברות Fortune 500 ובמספר גדל של סטארטאפים של AI, מה שמצביע על כך שלגישה יש ערך מעשי מעבר לבנצ'מארקים.
+
+## איך זה עובד
+
+Hindsight פועל סביב שלוש פעולות ליבה: **retain**, **recall**, ו-**reflect**.
+
+- **Retain** שומר מידע לתוך בנקי זיכרון
+- **Recall** חוקר זיכרונות על בסיס שאילתות
+- **Reflect** יוצר תגובות שמודעות לנטיית הסוכן ודפוסים שנלמדו
+
+המערכת מארגנת זיכרון לכמה שכבות. בבסיס יש **observations**—עובדות ואירועים גולמיים. אלה מזינים **mental models** (נקראים גם "pages"), המייצגים את הבנת הסוכן של קונספטים, אנשים או מצבים. המערכת גם שומרת **decision models** שתופסים דפוסים בכיצד יש לקבל החלטות על בסיס תוצאות קודמות.
+
+זיכרונות חיים ב-**banks**, אוספים מבודדים שיכולים לייצג סוכנים שונים, משתמשים או הקשרים. בידוד זה מאפשר למערכת להתרחב על פני סוכנים מרובים בו-זמנית ללא זיהום צולב.
+
+```mermaid
+flowchart TD
+    A["Agent Interaction"] --> B["Retain: Store Information"]
+    B --> C["Memory Banks"]
+    C --> D["Observations & Mental Models"]
+    D --> E["Decision Models"]
+    E --> F["Recall: Search Memories"]
+    F --> G["Reflect: Generate Response"]
+    G --> H["Agent Output"]
+```
+
+המערכת תומכת ב-25+ ספקי LLM, כולל OpenAI, Anthropic, Gemini, Groq, Bedrock, Ollama ונקודות קצה מקומיות. היא יכולה גם לעבוד עם מנויים קיימים כמו ChatGPT Plus, Claude Pro או GitHub Copilot ללא צורך במפתחות API נפרדים.
+
+לאחסון, Hindsight משתמש ב-PostgreSQL כברירת מחדל אך תומך גם ב-Oracle AI Database לפריסות ארגוניות. יש גם אפשרות משובצת באמצעות pg0 שלא דורשת שרת מסד נתונים נפרד.
+
+## איך לנסות זאת
+
+הנתיב המהיר ביותר הוא Docker עם ספק LLM חיצוני:
+
+```bash
+export OPENAI_API_KEY=sk-xxx
+
+docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \
+  -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
+  -v hindsight-data:/home/hindsight/.pg0 \
+  images.hindsight.ai/hindsight:latest
+```
+
+זה מתחיל את ה-API ב-`http://localhost:8888` ו-UI ב-`http://localhost:9999`.
+
+לחלופין, התקן דרך pip לפריסה bare metal:
+
+```bash
+pip install hindsight-api
+export HINDSIGHT_API_LLM_API_KEY=sk-xxx
+hindsight-api
+```
+
+לפיתוח Python ללא שרת נפרד, האפשרות המשובצת עובדת:
+
+```bash
+pip install hindsight-all -U
+```
+
+ואז השתמש בזה בקוד:
+
+```python
+import os
+from hindsight import HindsightServer, HindsightClient
+
+with HindsightServer(
+    llm_provider="openai",
+    llm_model="gpt-6-luna",
+    llm_api_key=os.environ["OPENAI_API_KEY"]
+) as server:
+    client = HindsightClient(base_url=server.url)
+    client.retain(bank_id="my-bank", content="Alice works at Google")
+    results = client.recall(bank_id="my-bank", query="Where does Alice work?")
+```
+
+לקוחות זמינים עבור Python, Node.js/TypeScript, Go ו-CLI. ה-README מזכיר LLM Wrapper שדורש רק 2 שורות קוד כדי להוסיף זיכרון לסוכן קיים על ידי החלפת לקוח ה-LLM בגרסה עטופה.
+
+פריסת Kubernetes דרך Helm נתמכת גם לסביבות ייצור. לאלה שמעדיפים תשתית מנוהלת, Hindsight Cloud מציע פריסה מתארחת עם קנה מידה אוטומטי, לוח בקרה, גיבויים ו-SLA של 99.9% זמן פעילות, עם חיוב מבוסס שימוש ואשראי חינם להתחלה.
+
+## למי זה מיועד (והגבלות)
+
+Hindsight בנוי לצוותים שמפתחים סוכני AI שצריכים לשמור על זיכרון קוהרנטי מבוסס-למידה על פני אינטראקציות ארוכות. מקרי השימוש שהוזכרו כוללים סוכני קידוד, AI שיחה ומערכות אוטומציה ארגוניות.
+
+המערכת תומכת ב-Linux (x86_64 ו-ARM64), macOS (גם Apple Silicon וגם Intel) ו-Windows. משתמשי Intel Mac צריכים להתקין `hindsight-all-slim` במקום החבילה הסטנדרטית.
+
+ה-README לא מספק בנצ'מארקים ספציפיים של ביצועים, מספרי זמן השהיה או השוואות עלויות בקטע שסופק. לתוצאות בנצ'מארק מפורטות ומעודכנות ברציפות כולל דיוק לכל מודל, זמן השהיה ועלות, התיעוד מכוון משתמשים ל-`benchmarks.hindsight.ai`.
+
+הפרויקט מורשה MIT ובקוד פתוח, אך Hindsight AI גם מציעה שירות ענן מסחרי לצוותים שמעדיפים פריסה מנוהלת.
+
+## קישורים
+
+- **Repository**: https://github.com/hindsightai/hindsight
+- **Documentation**: https://hindsight.ai/oss
+- **Benchmarks**: https://benchmarks.hindsight.ai/
+- **Paper**: https://arxiv.org/abs/2512.12818
+- **Integrations**: https://hindsight.ai/oss/integrations
+- **Cookbook**: https://hindsight.ai/oss/cookbook
+

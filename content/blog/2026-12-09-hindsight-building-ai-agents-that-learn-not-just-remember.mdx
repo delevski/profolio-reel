@@ -1,0 +1,120 @@
+---
+title: "Hindsight: Building AI Agents That Learn, Not Just Remember"
+excerpt: "A new open-source memory system for AI agents achieves state-of-the-art performance on long-term memory tasks by focusing on learning over recall. Hindsight has reached 68,000 GitHub stars and is now in production at Fortune 500 companies."
+date: "2026-12-09"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-09-hindsight-building-ai-agents-that-learn-not-just-remember.webp"
+imageAlt: "Abstract illustration for: Hindsight: Building AI Agents That Learn, Not Just Remember"
+coverKind: "generated"
+sourceHref: "https://github.com/hindsightai/hindsight"
+---
+
+Most AI agents today treat memory like a filing cabinet: they store conversations and retrieve them when needed. Hindsight takes a different approach. Rather than simply recalling past interactions, it builds a learning system that helps agents understand patterns, form mental models, and make better decisions over time.
+
+The project, now under the Hindsight AI company (formerly Vectorize), is an open-source memory system written in Python and released under the MIT license. It's designed to address fundamental limitations in existing approaches like retrieval-augmented generation (RAG) and knowledge graphs for agent memory tasks.
+
+## Why it matters
+
+Long-term memory in AI systems remains a hard problem. Agents need to retain context across many interactions, but most solutions either bloat with irrelevant information or lose critical details. The consequences are real: agents repeat mistakes, fail to recognize patterns in user behavior, and can't build on past learnings.
+
+Hindsight claims to solve this by separating memory from mere recall. The system focuses on what it calls "learning"—extracting meaningful patterns and insights from interactions so agents can apply them to future decisions. According to the README, it has achieved state-of-the-art performance on the LongMemEval benchmark, a standard test for assessing memory system performance across conversational AI scenarios.
+
+The benchmark results have been independently reproduced by research collaborators at Virginia Tech's Sanghani Center for Artificial Intelligence and Data Analytics and The Washington Post. The project is already in production use at Fortune 500 enterprises and a growing number of AI startups, suggesting the approach has practical value beyond benchmarks.
+
+## How it works
+
+Hindsight operates around three core operations: **retain**, **recall**, and **reflect**.
+
+- **Retain** stores information into memory banks
+- **Recall** searches memories based on queries
+- **Reflect** generates responses that are aware of the agent's disposition and learned patterns
+
+The system organizes memory into several layers. At the foundation are **observations**—raw facts and events. These feed into **mental models** (also called "pages"), which represent the agent's understanding of concepts, people, or situations. The system also maintains **decision models** that capture patterns in how choices should be made based on past outcomes.
+
+Memories live in **banks**, isolated collections that can represent different agents, users, or contexts. This isolation allows the system to scale across multiple concurrent agents without cross-contamination.
+
+```mermaid
+flowchart TD
+    A["Agent Interaction"] --> B["Retain: Store Information"]
+    B --> C["Memory Banks"]
+    C --> D["Observations & Mental Models"]
+    D --> E["Decision Models"]
+    E --> F["Recall: Search Memories"]
+    F --> G["Reflect: Generate Response"]
+    G --> H["Agent Output"]
+```
+
+The system supports 25+ LLM providers, including OpenAI, Anthropic, Gemini, Groq, Bedrock, Ollama, and local endpoints. It can also work with existing subscriptions like ChatGPT Plus, Claude Pro, or GitHub Copilot without requiring separate API keys.
+
+For storage, Hindsight uses PostgreSQL by default but also supports Oracle AI Database for enterprise deployments. There's also an embedded option using pg0 that requires no separate database server.
+
+## How to try it
+
+The quickest path is Docker with an external LLM provider:
+
+```bash
+export OPENAI_API_KEY=sk-xxx
+
+docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \
+  -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
+  -v hindsight-data:/home/hindsight/.pg0 \
+  images.hindsight.ai/hindsight:latest
+```
+
+This starts the API on `http://localhost:8888` and a UI on `http://localhost:9999`.
+
+Alternatively, install via pip for bare metal deployment:
+
+```bash
+pip install hindsight-api
+export HINDSIGHT_API_LLM_API_KEY=sk-xxx
+hindsight-api
+```
+
+For Python development without a separate server, the embedded option works:
+
+```bash
+pip install hindsight-all -U
+```
+
+Then use it in code:
+
+```python
+import os
+from hindsight import HindsightServer, HindsightClient
+
+with HindsightServer(
+    llm_provider="openai",
+    llm_model="gpt-6-luna",
+    llm_api_key=os.environ["OPENAI_API_KEY"]
+) as server:
+    client = HindsightClient(base_url=server.url)
+    client.retain(bank_id="my-bank", content="Alice works at Google")
+    results = client.recall(bank_id="my-bank", query="Where does Alice work?")
+```
+
+Clients are available for Python, Node.js/TypeScript, Go, and CLI. The README mentions an LLM Wrapper that requires only 2 lines of code to add memory to an existing agent by swapping the LLM client for a wrapped version.
+
+Kubernetes deployment via Helm is also supported for production environments. For those who prefer managed infrastructure, Hindsight Cloud offers hosted deployment with automatic scaling, a dashboard, backups, and a 99.9% uptime SLA, with usage-based billing and free credits to start.
+
+## Who it's for (and limits)
+
+Hindsight is built for teams developing AI agents that need to maintain coherent, learning-based memory across long interactions. The use cases mentioned include coding agents, conversational AI, and enterprise automation systems.
+
+The system supports Linux (x86_64 and ARM64), macOS (both Apple Silicon and Intel), and Windows. Intel Mac users should install `hindsight-all-slim` instead of the standard package.
+
+The README does not provide specific performance benchmarks, latency numbers, or cost comparisons in the excerpt provided. For detailed, continuously updated benchmark results including per-model accuracy, latency, and cost, the documentation directs users to `benchmarks.hindsight.ai`.
+
+The project is MIT licensed and open-source, but Hindsight AI also offers a commercial cloud service for teams that prefer managed deployment.
+
+## Links
+
+- **Repository**: https://github.com/hindsightai/hindsight
+- **Documentation**: https://hindsight.ai/oss
+- **Benchmarks**: https://benchmarks.hindsight.ai/
+- **Paper**: https://arxiv.org/abs/2512.12818
+- **Integrations**: https://hindsight.ai/oss/integrations
+- **Cookbook**: https://hindsight.ai/oss/cookbook
+
