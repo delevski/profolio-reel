@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-10",
+  "trendOfTheDay": {
+    "slug": "2026-12-10-langbot-deploying-ai-agents-across-chat-platforms-at-scale",
+    "title": "LangBot: Deploying AI Agents Across Chat Platforms at Scale",
+    "titleHe": "LangBot: פריסת סוכני AI על פני פלטפורמות צ'אט בקנה מידה",
+    "excerpt": "LangBot is an open-source platform that connects language models to Discord, Slack, Telegram, WeChat, and nine other messaging services, with built-in workflows, plugin support, and enterprise-grade controls.",
+    "excerptHe": "LangBot היא פלטפורמה בקוד פתוח המחברת מודלי שפה ל-Discord, Slack, Telegram, WeChat ועוד עשר שירותי הודעות, עם זרימות עבודה מובנות, תמיכה בתוספים ובקרות ברמת ארגון.",
+    "sourceHref": "https://github.com/langbot-app/LangBot",
+    "image": "/blog/ai-trends/2026-12-10-langbot-deploying-ai-agents-across-chat-platforms-at-scale.webp",
+    "imageAlt": "Abstract illustration for: LangBot: Deploying AI Agents Across Chat Platforms at Scale"
+  },
+  "items": [
+    {
+      "id": "2026-12-10-github-1",
+      "source": "github",
+      "title": "langbot-app/LangBot",
+      "href": "https://github.com/langbot-app/LangBot",
+      "stars": 21556,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+      "summary": {
+        "en": "LangBot is an open-source platform that deploys AI agents directly into chat applications like Slack, Discord, and WeChat, supporting multiple AI models and workflow automation through a plugin system.",
+        "he": "LangBot מאפשר להריץ סוכני AI בתוך אפליקציות צ'אט כמו Slack ו-Discord, עם תמיכה בכמה מודלים של AI ואוטומציה של תהליכים."
+      }
+    },
+    {
+      "id": "2026-12-10-github-2",
+      "source": "github",
+      "title": "magnitudedev/magnitude",
+      "href": "https://github.com/magnitudedev/magnitude",
+      "stars": 16165,
+      "language": "Rust",
+      "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+      "summary": {
+        "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-10-github-3",
+      "source": "github",
+      "title": "mksglu/context-mode",
+      "href": "https://github.com/mksglu/context-mode",
+      "stars": 35790,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "summary": {
+        "en": "Context-Mode is a free local plugin that reduces coding agent context window usage by 99% using sandboxing and SQLite search, compatible with Claude, Copilot, and other major coding agents.",
+        "he": "Context-Mode הוא כלי חינם שמקטין את גודל ההקשר של סוכני קוד ב-99%, ועובד עם Claude, Copilot וכלים נוספים."
+      }
+    },
+    {
+      "id": "2026-12-10-github-4",
+      "source": "github",
+      "title": "forcedotcom/sf-skills",
+      "href": "https://github.com/forcedotcom/sf-skills",
+      "stars": 1305,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/forcedotcom/sf-skills",
+      "summary": {
+        "en": "Salesforce's SF-Skills provides a curated library of pre-built agent capabilities optimized for Agentforce but compatible with any AI tool for faster application development.",
+        "he": "SF-Skills של Salesforce היא ספריה של יכולויות מוכנות לסוכני AI, שמאיצה את פיתוח אפליקציות עם כלים שונים."
+      }
+    },
+    {
+      "id": "2026-12-10-github-5",
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "href": "https://github.com/NousResearch/hermes-agent",
+      "stars": 270115,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "summary": {
+        "en": "Hermes Agent is an adaptive AI agent framework designed to scale and improve alongside your application's growing complexity and requirements.",
+        "he": "Hermes Agent הוא מסגרת סוכן AI שגדלה ומשתפרת ביחד עם הצרכים של האפליקציה שלך."
+      }
+    },
+    {
+      "id": "2026-12-10-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 7862,
+      "tag": "image-text-to-text",
+      "downloads": 214555,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 7862, downloads: 214555.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-10-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 3153,
+      "tag": "image-text-to-text",
+      "downloads": 22053345,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's GGUF quantization of Qwen4-35B-A3B enables efficient local inference of a powerful multimodal model with over 22 million downloads.",
+        "he": "Unsloth מציע גרסה מותאמת של Qwen4-35B-A3B שרצה בצורה יעילה על מחשבים מקומיים עם יכולות ראיית תמונה וטקסט."
+      }
+    },
+    {
+      "id": "2026-12-10-huggingface-8",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 2392,
+      "tag": "image-text-to-text",
+      "downloads": 6120465,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B provides an alternative quantized version for developers seeking less restricted model outputs.",
+        "he": "AtomicChat מציעה גרסה ללא הגבלות של Qwen4-35B-A3B עבור מפתחים שרוצים יותר חופש בתוצאות המודל."
+      }
+    },
+    {
+      "id": "2026-12-10-huggingface-9",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 1391,
+      "tag": "image-text-to-text",
+      "downloads": 2238683,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's GSQ-RCO quantization of Qwen4-35B-A3B uses advanced compression techniques to further optimize the model for resource-constrained environments.",
+        "he": "ISTA-DASLab משתמשת בטכניקות דחיסה מתקדמות כדי להפוך את Qwen4-35B-A3B לעוד יותר יעיל למכשירים עם משאבים מוגבלים."
+      }
+    },
+    {
+      "id": "2026-12-10-huggingface-10",
+      "source": "huggingface",
+      "title": "baidu/Unlimited-SVG",
+      "href": "https://huggingface.co/baidu/Unlimited-SVG",
+      "stars": 3053,
+      "tag": "image-text-to-text",
+      "downloads": 35075,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 3053, downloads: 35075.",
+        "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}
