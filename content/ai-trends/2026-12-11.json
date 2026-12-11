@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "trendOfTheDay": {
+    "slug": "2026-12-11-context-mode-a-local-plugin-that-shrinks-coding-agent-context-by-99",
+    "title": "Context Mode: A Local Plugin That Shrinks Coding Agent Context by 99%",
+    "titleHe": "Context Mode: תוסף מקומי המצמצם את ההקשר של סוכני קידוד ב-99%",
+    "excerpt": "A free, open-source plugin keeps tool output out of your AI coding agent's context window using local sandboxing and SQLite search, working offline with zero telemetry across 11 different agents.",
+    "excerptHe": "תוסף חינמי וקוד פתוח שמונע פלט כלים מחלון ההקשר של סוכן ה-AI שלך באמצעות sandbox מקומי וחיפוש SQLite, עובד במצב לא מקוון ללא טלמטריה על פני 11 סוכנים שונים.",
+    "sourceHref": "https://github.com/mksglu/context-mode",
+    "image": "/blog/ai-trends/2026-12-11-context-mode-a-local-plugin-that-shrinks-coding-agent-context-by-99.webp",
+    "imageAlt": "Abstract illustration for: Context Mode: A Local Plugin That Shrinks Coding Agent Context by 99%"
+  },
+  "items": [
+    {
+      "id": "2026-12-11-github-1",
+      "source": "github",
+      "title": "mksglu/context-mode",
+      "href": "https://github.com/mksglu/context-mode",
+      "stars": 36595,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "summary": {
+        "en": "Context-Mode is a free local plugin that reduces coding agent context window usage by 99% using sandboxing and SQLite search, compatible with Claude, Copilot, Gemini and 10+ other agents with zero telemetry.",
+        "he": "Context-Mode היא תוסף חינמי שמקטין את השימוש בחלון ההקשר של סוכני קוד ב-99% באמצעות חיפוש SQLite. זה עובד עם Claude, Copilot וגם עם סוכנים נוספים."
+      }
+    },
+    {
+      "id": "2026-12-11-github-2",
+      "source": "github",
+      "title": "cloudflare/security-audit-skill",
+      "href": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 85008,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+      "summary": {
+        "en": "Cloudflare's Security-Audit-Skill enables coding agents to perform multi-phase security audits with independently verified, machine-readable findings for automated compliance checking.",
+        "he": "Security-Audit-Skill של Cloudflare מאפשר לסוכני קוד לבצע בדיקות אבטחה מרובות שלבים עם תוצאות שניתן לקרוא על ידי מכונות."
+      }
+    },
+    {
+      "id": "2026-12-11-github-3",
+      "source": "github",
+      "title": "langbot-app/LangBot",
+      "href": "https://github.com/langbot-app/LangBot",
+      "stars": 22944,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+      "summary": {
+        "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "he": "טרנד חדש: langbot-app/LangBot. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-11-github-4",
+      "source": "github",
+      "title": "KKKKhazix/khazix-skills",
+      "href": "https://github.com/KKKKhazix/khazix-skills",
+      "stars": 23427,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
+      "summary": {
+        "en": "Khazix-Skills is an open-source collection of AI skills including multi-model collaboration, storage analysis, and content writing, supporting Claude Code and 40+ agent platforms.",
+        "he": "Khazix-Skills היא אוסף פתוח של כישורי AI הכולל שיתוף פעולה בין מודלים וניתוח אחסון, תומך ב-Claude Code ו-40+ פלטפורמות סוכנים."
+      }
+    },
+    {
+      "id": "2026-12-11-github-5",
+      "source": "github",
+      "title": "hindsightai/hindsight",
+      "href": "https://github.com/hindsightai/hindsight",
+      "stars": 70734,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+      "summary": {
+        "en": "Hindsight: Agent Memory That Learns",
+        "he": "טרנד חדש: hindsightai/hindsight. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-11-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 8474,
+      "tag": "image-text-to-text",
+      "downloads": 244580,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 8474, downloads: 244580.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-11-huggingface-7",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 3395,
+      "tag": "image-text-to-text",
+      "downloads": 24144575,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's Qwen4-35B-A3B-GGUF is a highly optimized image-text-to-text model with 24M+ downloads, enabling efficient multimodal inference on consumer hardware.",
+        "he": "Qwen4-35B-A3B-GGUF של Unsloth הוא מודל מיטוב לעיבוד תמונה וטקסט עם יותר מ-24 מיליון הורדות, המאפשר הסקה יעילה בחומרה רגילה."
+      }
+    },
+    {
+      "id": "2026-12-11-huggingface-8",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 2953,
+      "tag": "image-text-to-text",
+      "downloads": 7178563,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's Qwen4-35B-A3B-Uncensored-GGUF provides an unrestricted variant of the Qwen4 multimodal model with 7M+ downloads for flexible AI applications.",
+        "he": "Qwen4-35B-A3B-Uncensored-GGUF של AtomicChat מספק גרסה ללא הגבלות של מודל Qwen4 עם יותר מ-7 מיליון הורדות."
+      }
+    },
+    {
+      "id": "2026-12-11-huggingface-9",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 1696,
+      "tag": "image-text-to-text",
+      "downloads": 2793716,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF applies advanced quantization and optimization techniques to reduce model size while maintaining multimodal performance.",
+        "he": "Qwen4-35B-A3B-GSQ-RCO-GGUF של ISTA-DASLab משתמש בטכניקות קוונטיזציה מתקדמות כדי להקטין את גודל המודל תוך שמירה על ביצועים."
+      }
+    },
+    {
+      "id": "2026-12-11-huggingface-10",
+      "source": "huggingface",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "stars": 785,
+      "tag": "image-to-image",
+      "downloads": 3749,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+      "summary": {
+        "en": "Ideogram-4.6-dev is a cutting-edge image-to-image generation model offering advanced visual synthesis capabilities for creative and design applications.",
+        "he": "Ideogram-4.6-dev הוא מודל דור תמונה מתקדם המציע יכולות סינתזה חזותית למשימות עיצוב ויצירה."
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+---
+title: "Context Mode: A Local Plugin That Shrinks Coding Agent Context by 99%"
+excerpt: "A free, open-source plugin keeps tool output out of your AI coding agent's context window using local sandboxing and SQLite search, working offline with zero telemetry across 11 different agents."
+date: "2026-12-11"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-11-context-mode-a-local-plugin-that-shrinks-coding-agent-context-by-99.webp"
+imageAlt: "Abstract illustration for: Context Mode: A Local Plugin That Shrinks Coding Agent Context by 99%"
+coverKind: "generated"
+sourceHref: "https://github.com/mksglu/context-mode"
+---
+
+Coding agents—whether Claude Code, Copilot, or Gemini—work by reading files, running commands, and fetching pages. Every result flows into the context window, consuming tokens and slowing down reasoning. Context Mode tackles this directly: it runs tool work in a local sandbox, indexes full output in SQLite on your machine, and feeds the agent only what it asks for.
+
+The project has accumulated 36,595 GitHub stars and 1.1 million npm downloads as of late 2026, appearing on Hacker News and GitHub Trending multiple times. It's free forever under a source-available license and requires no cloud account or telemetry reporting.
+
+## Why it matters
+
+Context windows are expensive and finite. A large file read, a command's verbose output, or a web page fetch can consume thousands of tokens that never reach the agent's reasoning—they're just noise. For long-running coding sessions, this waste compounds.
+
+Context Mode addresses the problem at the plugin level, working with the agent's existing tool infrastructure rather than replacing it. The core insight is simple: the agent doesn't need the full output; it needs the *relevant part*. By keeping full results locally indexed and searchable, the plugin returns only what the agent requests, reducing median reply size by 99.4% on benchmark rows with 10 KB or more of raw output.
+
+The plugin is designed for privacy-conscious teams and individuals. All data stays in `~/.context-mode`—one SQLite database per project. There's no cloud sync, no telemetry, and no account required. After initial installation, it works entirely offline.
+
+## How it works
+
+Context Mode operates as a local plugin that intercepts tool calls before results reach the agent's context window.
+
+```mermaid
+flowchart TD
+    A["Agent requests<br/>file/command/page"] --> B["Plugin sandbox<br/>executes locally"]
+    B --> C["Full output stored<br/>in SQLite index"]
+    C --> D["Agent asks for<br/>specific data"]
+    D --> E["Search/filter<br/>in local DB"]
+    E --> F["Small reply sent<br/>to agent context"]
+    F --> G["Agent continues<br/>with minimal tokens"]
+```
+
+### Sandboxing and indexing
+
+When an agent needs to read a file or run a command, the plugin intercepts the call. The work happens in a local sandbox—no cloud round-trip. The full output (whether it's a 50 KB log file or a command's complete stderr) goes into a SQLite database on your machine, indexed for fast search.
+
+### Selective retrieval
+
+The agent then asks for what it needs: "Show me lines containing 'error'" or "Get the first 100 lines." The plugin queries the local index and returns only that slice. The agent's context window receives a compact response instead of the entire output.
+
+### Code Mode
+
+For complex queries, the agent can write a short script instead of reading raw data. Only the script's output reaches the context window. This further reduces noise and lets the agent express its intent more precisely.
+
+### Local-first architecture
+
+The plugin runs as a Node.js process alongside your agent. File indexing, search, and sandbox execution all use local runtimes and SQLite—no network calls required after installation. The README notes that the plugin works offline after setup.
+
+## How to try it
+
+Installation varies by agent. The plugin supports Claude Code, Codex, Gemini CLI, Qwen Code, Pi, OMP, OpenCode, Copilot CLI, Kiro, VS Code, and ZCode.
+
+For Claude Code:
+```sh
+claude plugin marketplace add mksglu/context-mode
+claude plugin install context-mode@context-mode
+```
+
+For Copilot CLI:
+```sh
+npm i -g context-mode
+context-mode setup --agents copilot-cli
+```
+
+For other agents, check the [install guide](https://contextmode.ai/docs/engine/install) in the README, which includes update, verification, and removal steps for each platform.
+
+The plugin requires Node 24.15.0 or later. On Windows, Git for Windows is also needed for shell tool execution.
+
+After installation, the plugin runs automatically. Tool outputs are indexed into `~/.context-mode/context.db` per project. You can verify installation with commands like `claude plugin list` or `context-mode doctor --agents <agent-name>`.
+
+## Who it's for and limits
+
+Context Mode is built for:
+
+- **Coding agents at scale**: Teams running long sessions with many file reads and command executions benefit most from reduced context overhead.
+- **Privacy-first workflows**: Anyone uncomfortable with cloud-based tool indexing or telemetry.
+- **Local-first development**: Engineers who want their tool data to stay on their machine.
+- **Multi-agent setups**: The plugin works across 11 different agents, so teams using multiple tools can standardize on one indexing layer.
+
+The plugin is free and open-source, with no paid tier required for core functionality. The README mentions a separate hosted service called Context Mode Gateway (with its own account and subscription) that extends the idea to full conversation history and cross-session learning, but the local plugin itself has no cost or account requirement.
+
+Limits are not extensively detailed in the material provided. For specifics on performance with very large projects, offline behavior, or agent-specific quirks, check the README and install guide.
+
+## Links
+
+- **Repository**: https://github.com/mksglu/context-mode
+- **Install guide**: https://contextmode.ai/docs/engine/install
+- **How saving works** (Gateway): https://contextmode.ai/docs/how-saving-works
+- **npm package**: https://www.npmjs.com/package/context-mode
+

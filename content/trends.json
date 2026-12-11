@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-10-github-1",
-    "title": "langbot-app/LangBot",
-    "source": "GitHub",
-    "description": {
-      "en": "LangBot is an open-source platform that deploys AI agents directly into chat applications like Slack, Discord, and WeChat, supporting multiple AI models and workflow automation through a plugin system.",
-      "he": "LangBot מאפשר להריץ סוכני AI בתוך אפליקציות צ'אט כמו Slack ו-Discord, עם תמיכה בכמה מודלים של AI ואוטומציה של תהליכים."
-    },
-    "href": "https://github.com/langbot-app/LangBot",
-    "stars": 21556,
-    "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot"
-  },
-  {
-    "id": "2026-12-10-github-2",
-    "title": "magnitudedev/magnitude",
-    "source": "GitHub",
-    "description": {
-      "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "he": "טרנד חדש: magnitudedev/magnitude. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/magnitudedev/magnitude",
-    "stars": 16165,
-    "imageUrl": "https://opengraph.githubassets.com/1/magnitudedev/magnitude"
-  },
-  {
-    "id": "2026-12-10-github-3",
+    "id": "2026-12-11-github-1",
     "title": "mksglu/context-mode",
     "source": "GitHub",
     "description": {
-      "en": "Context-Mode is a free local plugin that reduces coding agent context window usage by 99% using sandboxing and SQLite search, compatible with Claude, Copilot, and other major coding agents.",
-      "he": "Context-Mode הוא כלי חינם שמקטין את גודל ההקשר של סוכני קוד ב-99%, ועובד עם Claude, Copilot וכלים נוספים."
+      "en": "Context-Mode is a free local plugin that reduces coding agent context window usage by 99% using sandboxing and SQLite search, compatible with Claude, Copilot, Gemini and 10+ other agents with zero telemetry.",
+      "he": "Context-Mode היא תוסף חינמי שמקטין את השימוש בחלון ההקשר של סוכני קוד ב-99% באמצעות חיפוש SQLite. זה עובד עם Claude, Copilot וגם עם סוכנים נוספים."
     },
     "href": "https://github.com/mksglu/context-mode",
-    "stars": 35790,
+    "stars": 36595,
     "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode"
   },
   {
-    "id": "2026-12-10-github-4",
-    "title": "forcedotcom/sf-skills",
+    "id": "2026-12-11-github-2",
+    "title": "cloudflare/security-audit-skill",
     "source": "GitHub",
     "description": {
-      "en": "Salesforce's SF-Skills provides a curated library of pre-built agent capabilities optimized for Agentforce but compatible with any AI tool for faster application development.",
-      "he": "SF-Skills של Salesforce היא ספריה של יכולויות מוכנות לסוכני AI, שמאיצה את פיתוח אפליקציות עם כלים שונים."
+      "en": "Cloudflare's Security-Audit-Skill enables coding agents to perform multi-phase security audits with independently verified, machine-readable findings for automated compliance checking.",
+      "he": "Security-Audit-Skill של Cloudflare מאפשר לסוכני קוד לבצע בדיקות אבטחה מרובות שלבים עם תוצאות שניתן לקרוא על ידי מכונות."
     },
-    "href": "https://github.com/forcedotcom/sf-skills",
-    "stars": 1305,
-    "imageUrl": "https://opengraph.githubassets.com/1/forcedotcom/sf-skills"
+    "href": "https://github.com/cloudflare/security-audit-skill",
+    "stars": 85008,
+    "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill"
   },
   {
-    "id": "2026-12-10-github-5",
-    "title": "NousResearch/hermes-agent",
+    "id": "2026-12-11-github-3",
+    "title": "langbot-app/LangBot",
     "source": "GitHub",
     "description": {
-      "en": "Hermes Agent is an adaptive AI agent framework designed to scale and improve alongside your application's growing complexity and requirements.",
-      "he": "Hermes Agent הוא מסגרת סוכן AI שגדלה ומשתפרת ביחד עם הצרכים של האפליקציה שלך."
+      "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "he": "טרנד חדש: langbot-app/LangBot. כדאי לעקוב אחרי העדכון הזה."
     },
-    "href": "https://github.com/NousResearch/hermes-agent",
-    "stars": 270115,
-    "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent"
+    "href": "https://github.com/langbot-app/LangBot",
+    "stars": 22944,
+    "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot"
   },
   {
-    "id": "2026-12-10-huggingface-6",
+    "id": "2026-12-11-github-4",
+    "title": "KKKKhazix/khazix-skills",
+    "source": "GitHub",
+    "description": {
+      "en": "Khazix-Skills is an open-source collection of AI skills including multi-model collaboration, storage analysis, and content writing, supporting Claude Code and 40+ agent platforms.",
+      "he": "Khazix-Skills היא אוסף פתוח של כישורי AI הכולל שיתוף פעולה בין מודלים וניתוח אחסון, תומך ב-Claude Code ו-40+ פלטפורמות סוכנים."
+    },
+    "href": "https://github.com/KKKKhazix/khazix-skills",
+    "stars": 23427,
+    "imageUrl": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills"
+  },
+  {
+    "id": "2026-12-11-github-5",
+    "title": "hindsightai/hindsight",
+    "source": "GitHub",
+    "description": {
+      "en": "Hindsight: Agent Memory That Learns",
+      "he": "טרנד חדש: hindsightai/hindsight. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://github.com/hindsightai/hindsight",
+    "stars": 70734,
+    "imageUrl": "https://opengraph.githubassets.com/1/hindsightai/hindsight"
+  },
+  {
+    "id": "2026-12-11-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 7862, downloads: 214555.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 8474, downloads: 244580.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 7862,
+    "stars": 8474,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-10-huggingface-7",
+    "id": "2026-12-11-huggingface-7",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's GGUF quantization of Qwen4-35B-A3B enables efficient local inference of a powerful multimodal model with over 22 million downloads.",
-      "he": "Unsloth מציע גרסה מותאמת של Qwen4-35B-A3B שרצה בצורה יעילה על מחשבים מקומיים עם יכולות ראיית תמונה וטקסט."
+      "en": "Unsloth's Qwen4-35B-A3B-GGUF is a highly optimized image-text-to-text model with 24M+ downloads, enabling efficient multimodal inference on consumer hardware.",
+      "he": "Qwen4-35B-A3B-GGUF של Unsloth הוא מודל מיטוב לעיבוד תמונה וטקסט עם יותר מ-24 מיליון הורדות, המאפשר הסקה יעילה בחומרה רגילה."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 3153,
+    "stars": 3395,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
   },
   {
-    "id": "2026-12-10-huggingface-8",
+    "id": "2026-12-11-huggingface-8",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "AtomicChat's uncensored GGUF variant of Qwen4-35B-A3B provides an alternative quantized version for developers seeking less restricted model outputs.",
-      "he": "AtomicChat מציעה גרסה ללא הגבלות של Qwen4-35B-A3B עבור מפתחים שרוצים יותר חופש בתוצאות המודל."
+      "en": "AtomicChat's Qwen4-35B-A3B-Uncensored-GGUF provides an unrestricted variant of the Qwen4 multimodal model with 7M+ downloads for flexible AI applications.",
+      "he": "Qwen4-35B-A3B-Uncensored-GGUF של AtomicChat מספק גרסה ללא הגבלות של מודל Qwen4 עם יותר מ-7 מיליון הורדות."
     },
     "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 2392,
+    "stars": 2953,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
   },
   {
-    "id": "2026-12-10-huggingface-9",
+    "id": "2026-12-11-huggingface-9",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "ISTA-DASLab's GSQ-RCO quantization of Qwen4-35B-A3B uses advanced compression techniques to further optimize the model for resource-constrained environments.",
-      "he": "ISTA-DASLab משתמשת בטכניקות דחיסה מתקדמות כדי להפוך את Qwen4-35B-A3B לעוד יותר יעיל למכשירים עם משאבים מוגבלים."
+      "en": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF applies advanced quantization and optimization techniques to reduce model size while maintaining multimodal performance.",
+      "he": "Qwen4-35B-A3B-GSQ-RCO-GGUF של ISTA-DASLab משתמש בטכניקות קוונטיזציה מתקדמות כדי להקטין את גודל המודל תוך שמירה על ביצועים."
     },
     "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 1391,
+    "stars": 1696,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   },
   {
-    "id": "2026-12-10-huggingface-10",
-    "title": "baidu/Unlimited-SVG",
+    "id": "2026-12-11-huggingface-10",
+    "title": "ideogram-ai/Ideogram-4.6-dev",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 3053, downloads: 35075.",
-      "he": "טרנד חדש: baidu/Unlimited-SVG. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Ideogram-4.6-dev is a cutting-edge image-to-image generation model offering advanced visual synthesis capabilities for creative and design applications.",
+      "he": "Ideogram-4.6-dev הוא מודל דור תמונה מתקדם המציע יכולות סינתזה חזותית למשימות עיצוב ויצירה."
     },
-    "href": "https://huggingface.co/baidu/Unlimited-SVG",
-    "stars": 3053,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png"
+    "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "stars": 785,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png"
   }
 ]
