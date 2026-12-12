@@ -1,0 +1,100 @@
+---
+title: "OpenBot: חלופה בשליטה עצמית לפלטפורמות AI Agent קנייניות"
+excerpt: "OpenBot מביא AI agents למרחב עבודה מאוחד שאתה שולט בו—תומך בכל מודל, framework או פלטפורמת ביצוע agents, עם תמיכה מקורית ל-Mac, Windows, web, mobile וכלי שיתוף פעולה בצוות."
+---
+
+OpenBot הוא מרחב עבודה בקוד פתוח עבור AI agents שפועל בתשתית שלך. בנוי על ידי CopilotKit, הוא מציג עצמו כחלופה לפלטפורמות סגורות בכך שהוא מאפשר לך לבחור את המודלים שלך, להתחבר ל-agents קיימים, ולשמור על שליטה מלאה על ההפצה. תבנית היישום היא MIT-licensed; ה-Intelligence service הבסיסי (שמטפל בזיכרון, שיחות וממשל) מורשה בנפרד אך יכול לפעול לחלוטין באופן מקומי או בקלסטר Kubernetes שלך.
+
+הפרויקט קיבל תאוצה משמעותית—15,455 כוכבי GitHub—והוא מוצב כמוכן לייצור הן לשימוש אישי והן לצוותים ארגוניים.
+
+## למה זה חשוב
+
+נוף ה-AI agents מפוצל. צוותים לעתים קרובות מפעילים agents בפלטפורמות שונות (Claude Managed Agents, Amazon Bedrock AgentCore, LangChain, CrewAI וכו'), משתמשים במודלים שונים (OpenAI, Claude, Gemini, או מודלים פתוחים), וניהול כלים דרך מערכות נפרדות. OpenBot מנסה לאחד זאת על ידי פעולה כשכבת מרחב עבודה שיושבת על גבי הבחירות הקיימות שלך, במקום לכפות עליך לאקוסיסטם של ספק יחיד.
+
+עבור ארגונים, זה חשוב כי:
+
+- **עצמאות ספק.** אתה שומר על יחסי ספק המודל שלך ויכול להחליף מודלים ללא שינוי פלטפורמה של ה-agents שלך.
+- **תשתית קיימת.** Agents שנבנו עם frameworks שונים יכולים להתקיים באותו מרחב עבודה. אם כבר מפעילים agents ב-Bedrock, Managed Agents, או בשרתים שלך, אתה יכול להתחבר אליהם דרך AG-UI (פרוטוקול ה-agent של CopilotKit) ללא שינוי.
+- **ממשל בקנה מידה.** מרחב עבודה יחיד אוכף כניסה לחברה, הרשאות מבוססות תפקיד, מדיניות גישה לכלים, אישורי פעולה ורצפי ביקורת בכל ה-agents והמשתמשים.
+- **ללא צורך בטרמינל.** מתקינים שולחניים ל-Mac ו-Windows פירושם שמשתמשים שאינם טכניים יכולים להפעיל מרחב עבודה agent מלא באופן מקומי ללא ידע Docker או CLI.
+
+עבור אנשים פרטיים, הערעור פשוט יותר: אפליקציה עצמאית שפועלת באופן מקומי, ללא תלות בענן או נעילת ספק.
+
+## איך זה עובד
+
+הארכיטקטורה של OpenBot מפרידה בין שלוש שכבות: frontends, backend ו-Intelligence services.
+
+```mermaid
+flowchart TD
+    A["User Interfaces<br/>Mac, Windows, Web, iOS, Android, Slack, Teams"]
+    B["OpenBot Backend<br/>Workspace API, Built-in Bots, Tool Management"]
+    C["External Agents<br/>via AG-UI Protocol<br/>Bedrock, Claude Agents, LangChain, etc."]
+    D["CopilotKit Intelligence<br/>Conversations, Memory, Governance"]
+    E["Model Providers<br/>OpenAI, Claude, Gemini, Open Models"]
+    F["Tools & Computers<br/>MCP, Kubernetes, External Providers"]
+    
+    A -->|"API"| B
+    B -->|"AG-UI"| C
+    B -->|"Enforces Policy"| D
+    C -->|"Query"| E
+    B -->|"Manages"| F
+    D -->|"Provides Services"| B
+```
+
+### Frontends ומשטחים
+
+OpenBot משלח frontends ל-Mac (Apple silicon ו-Intel), Windows, web, iOS ו-Android. הוא גם משתלב עם Slack ו-Teams. כל frontend מתאים את אותו מרחב עבודה למשטח שלו—שיחות, תוצאות אינטראקטיביות, תצוגת מחשב וזרימות אישור עובדות בכל אחד מהם.
+
+### Backend וחיבור agents
+
+ה-backend של OpenBot מפעיל את ה-workspace API ו-Built-in Bots. הוא גם פועל כגשר: agents חיצוניים (פועלים ב-Bedrock, Claude Managed Agents, Agent Platform של Google, LangChain, או התשתית שלך) מתחברים דרך AG-UI, פרוטוקול פתוח שמתחזקת CopilotKit. זה אומר שagents שנבנו עם frameworks שונים—Claude Agent SDK של Anthropic, Microsoft Agent Framework, Google ADK, AWS Strands, LangChain, Mastra, Pydantic AI, CrewAI ואחרים—יכולים לפעול באותו מרחב עבודה ללא שינוי.
+
+ה-backend אוכף זהות, הרשאות, מדיניות פעולה וביקורת ברמת ה-API. גישה לכלים מנוהלת דרך MCP (Model Context Protocol), וביצוע מחשב ניתן לחיבור—אתה יכול להשתמש בהגדרה Kubernetes ברירת המחדל או להתחבר לספק מחשב חיצוני.
+
+### Intelligence וממשל
+
+CopilotKit Intelligence מטפל בשיחות עמידות, זיכרון, Automatic Learning וממשל ארגוני. הוא פועל בנפרד מ-OpenBot (אם כי השניים לעתים קרובות מפורסים ביחד) והוא השכבה שמנציחה מצב ואוכפת מדיניות בכל מרחב העבודה. לשימוש מקומי, זה דורש רישיון חינם; עבור פריסות Kubernetes בייצור, נדרש רישיון בתשלום.
+
+### גמישות מודל
+
+אתה בוחר את המודלים שלך. OpenAI, Claude, Gemini ומודלים פתוחים שנגישים דרך endpoints תואמים OpenAI כולם נתמכים. אתה יכול להנציח מודלים בעצמך או להשתמש בגרסה מתארחת של ספק. ניתן לשנות מודלים ללא שינוי פלטפורמה של ה-agents שלך.
+
+## איך לנסות זאת
+
+לשימוש אישי על מחשב נייד, הורד את האפליקציה השולחנית העצמאית:
+
+- **Mac (Apple silicon):** [OpenBot-mac-arm64.dmg](https://downloads.copilotkit.ai/latest/OpenBot-mac-arm64.dmg)
+- **Mac (Intel):** [OpenBot-mac-x64.dmg](https://downloads.copilotkit.ai/latest/OpenBot-mac-x64.dmg)
+- **Windows (x64):** [OpenBot-windows-x64-setup.exe](https://downloads.copilotkit.ai/latest/OpenBot-windows-x64-setup.exe)
+
+אלה הם מתקינים מאומתים (Mac) וחתומים (Windows). לא נדרשים טרמינל, Docker או כלי מפתח. ההגדרה משלבת את ה-frontend וה-backend מבוסס Docker ביישום אחד.
+
+עבור mobile, OpenBot זמין ב-iPhone ו-Android.
+
+עבור פריסת צוות או הערכת Kubernetes, ה-README מתעד הגדרת Kubernetes וגרפי Helm. בדוק את [תיעוד הארכיטקטורה](docs/architecture.md) ו-[מדריך התצורה](docs/configuration.md) לפרטים על חיבור agents, הגדרת מודלים והגדרת הרשאות כלים.
+
+כדי להפעיל מהמקור או להתאים אישית את היישום, ראה את [סעיף Getting started של ה-README](https://github.com/CopilotKit/OpenBot#getting-started).
+
+## למי זה מיועד (וגבולות)
+
+**OpenBot מיועד ל:**
+
+- צוותים המפעילים agents בפלטפורמות מרובות שרוצים מרחב עבודה מאוחד ושכבת ממשל.
+- ארגונים שצריכים לאכוף הרשאות, אישורים וביקורת בשימוש ב-AI agents.
+- אנשים פרטיים שמתנסים עם agents באופן מקומי ללא תלות בענן.
+- חברות שרוצות לתייג לבן או להתאים אישית בעמקות מרחב עבודה agent.
+
+**אילוצים חשובים:**
+
+- תבנית היישום היא בקוד פתוח (MIT), אך CopilotKit Intelligence (שכבת הממשל והזיכרון) מורשה בנפרד. אתה לא יכול להפעיל מרחב עבודה בייצור ללא רישיון ל-Intelligence.
+- להערכת Kubernetes, אתה צריך רישיון ניסיון חינם. לייצור, נדרש רישיון בתשלום.
+- פעולה מקומית לחלוטין אפשרית (OpenBot, Intelligence ומודל מקומי או מחובר), אך חלק מהתכונות עשויות להיות תלויות בשירותי ענן אם תבחר להשתמש בהם.
+- החומר לא מציין אילו agent frameworks נתמכים מעבר לאלה המפורטים (Claude Agent SDK, Microsoft Agent Framework, Google ADK, AWS Strands, LangChain, Mastra, Pydantic AI, Agno, CrewAI). בדוק את [תיעוד AG-UI](https://docs.ag-ui.com/introduction#supported-integrations) לרשימה המלאה.
+
+## קישורים
+
+- **Repository:** https://github.com/CopilotKit/OpenBot
+- **Documentation:** https://github.com/CopilotKit/OpenBot/blob/main/docs/README.md
+- **Website:** https://open.bot
+- **AG-UI (agent protocol):** https://docs.ag-ui.com
+

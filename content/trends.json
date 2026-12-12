@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-11-github-1",
+    "id": "2026-12-12-github-1",
     "title": "mksglu/context-mode",
     "source": "GitHub",
     "description": {
-      "en": "Context-Mode is a free local plugin that reduces coding agent context window usage by 99% using sandboxing and SQLite search, compatible with Claude, Copilot, Gemini and 10+ other agents with zero telemetry.",
-      "he": "Context-Mode היא תוסף חינמי שמקטין את השימוש בחלון ההקשר של סוכני קוד ב-99% באמצעות חיפוש SQLite. זה עובד עם Claude, Copilot וגם עם סוכנים נוספים."
+      "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/mksglu/context-mode",
-    "stars": 36595,
+    "stars": 37734,
     "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode"
   },
   {
-    "id": "2026-12-11-github-2",
-    "title": "cloudflare/security-audit-skill",
-    "source": "GitHub",
-    "description": {
-      "en": "Cloudflare's Security-Audit-Skill enables coding agents to perform multi-phase security audits with independently verified, machine-readable findings for automated compliance checking.",
-      "he": "Security-Audit-Skill של Cloudflare מאפשר לסוכני קוד לבצע בדיקות אבטחה מרובות שלבים עם תוצאות שניתן לקרוא על ידי מכונות."
-    },
-    "href": "https://github.com/cloudflare/security-audit-skill",
-    "stars": 85008,
-    "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill"
-  },
-  {
-    "id": "2026-12-11-github-3",
+    "id": "2026-12-12-github-2",
     "title": "langbot-app/LangBot",
     "source": "GitHub",
     "description": {
-      "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "he": "טרנד חדש: langbot-app/LangBot. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/langbot-app/LangBot",
-    "stars": 22944,
+    "stars": 23795,
     "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot"
   },
   {
-    "id": "2026-12-11-github-4",
-    "title": "KKKKhazix/khazix-skills",
+    "id": "2026-12-12-github-3",
+    "title": "BaaRai/ARTEX",
     "source": "GitHub",
     "description": {
-      "en": "Khazix-Skills is an open-source collection of AI skills including multi-model collaboration, storage analysis, and content writing, supporting Claude Code and 40+ agent platforms.",
-      "he": "Khazix-Skills היא אוסף פתוח של כישורי AI הכולל שיתוף פעולה בין מודלים וניתוח אחסון, תומך ב-Claude Code ו-40+ פלטפורמות סוכנים."
+      "en": "ARTEX is a self-hosted AI system that automates penetration testing with evidence-backed security findings. It's model-agnostic and community-maintained under AGPL-3.0.",
+      "he": "ARTEX היא מערכת AI שמבצעת בדיקות אבטחה אוטומטיות בעצמאות. היא עובדת עם כל מודל ונשמרת בשרת שלך."
     },
-    "href": "https://github.com/KKKKhazix/khazix-skills",
-    "stars": 23427,
-    "imageUrl": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills"
+    "href": "https://github.com/BaaRai/ARTEX",
+    "stars": 38936,
+    "imageUrl": "https://opengraph.githubassets.com/1/BaaRai/ARTEX"
   },
   {
-    "id": "2026-12-11-github-5",
-    "title": "hindsightai/hindsight",
+    "id": "2026-12-12-github-4",
+    "title": "cloudflare/security-audit-skill",
     "source": "GitHub",
     "description": {
-      "en": "Hindsight: Agent Memory That Learns",
-      "he": "טרנד חדש: hindsightai/hindsight. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Cloudflare's security-audit-skill enables coding agents to run multi-phase security audits with independently verified, machine-readable results. It integrates directly into agent workflows.",
+      "he": "כלי של Cloudflare שמאפשר ל-AI לבצע בדיקות אבטחה מורכבות עם תוצאות מאומתות וברורות."
     },
-    "href": "https://github.com/hindsightai/hindsight",
-    "stars": 70734,
-    "imageUrl": "https://opengraph.githubassets.com/1/hindsightai/hindsight"
+    "href": "https://github.com/cloudflare/security-audit-skill",
+    "stars": 86139,
+    "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill"
   },
   {
-    "id": "2026-12-11-huggingface-6",
+    "id": "2026-12-12-github-5",
+    "title": "CopilotKit/OpenBot",
+    "source": "GitHub",
+    "description": {
+      "en": "OpenBot is an open-source, self-hostable alternative to proprietary AI bots that works with any agent, model, or tool. It's production-ready and fully customizable.",
+      "he": "OpenBot היא חלופה פתוחה לבוטים סגורים של AI שאתה יכול להריץ בשרת שלך. היא תומכת בכל מודל וכלי."
+    },
+    "href": "https://github.com/CopilotKit/OpenBot",
+    "stars": 15455,
+    "imageUrl": "https://opengraph.githubassets.com/1/CopilotKit/OpenBot"
+  },
+  {
+    "id": "2026-12-12-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 8474, downloads: 244580.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 8826, downloads: 269386.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 8474,
+    "stars": 8826,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-11-huggingface-7",
-    "title": "unsloth/Qwen4-35B-A3B-GGUF",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Unsloth's Qwen4-35B-A3B-GGUF is a highly optimized image-text-to-text model with 24M+ downloads, enabling efficient multimodal inference on consumer hardware.",
-      "he": "Qwen4-35B-A3B-GGUF של Unsloth הוא מודל מיטוב לעיבוד תמונה וטקסט עם יותר מ-24 מיליון הורדות, המאפשר הסקה יעילה בחומרה רגילה."
-    },
-    "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 3395,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
-  },
-  {
-    "id": "2026-12-11-huggingface-8",
-    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "source": "Hugging Face",
-    "description": {
-      "en": "AtomicChat's Qwen4-35B-A3B-Uncensored-GGUF provides an unrestricted variant of the Qwen4 multimodal model with 7M+ downloads for flexible AI applications.",
-      "he": "Qwen4-35B-A3B-Uncensored-GGUF של AtomicChat מספק גרסה ללא הגבלות של מודל Qwen4 עם יותר מ-7 מיליון הורדות."
-    },
-    "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 2953,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
-  },
-  {
-    "id": "2026-12-11-huggingface-9",
+    "id": "2026-12-12-huggingface-7",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF applies advanced quantization and optimization techniques to reduce model size while maintaining multimodal performance.",
-      "he": "Qwen4-35B-A3B-GSQ-RCO-GGUF של ISTA-DASLab משתמש בטכניקות קוונטיזציה מתקדמות כדי להקטין את גודל המודל תוך שמירה על ביצועים."
+      "en": "ISTA-DASLab's Qwen4-35B quantized model brings efficient image-text processing to local deployments with 3.6M downloads. Optimized GGUF format reduces resource requirements.",
+      "he": "גרסה מותאמת של Qwen4 שמעבדת תמונות וטקסט בצורה יעילה. אפשר להריץ אותה בקלות על מחשבים חלשים יותר."
     },
     "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 1696,
+    "stars": 1903,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   },
   {
-    "id": "2026-12-11-huggingface-10",
+    "id": "2026-12-12-huggingface-8",
+    "title": "unsloth/Qwen4-35B-A3B-GGUF",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Unsloth's Qwen4-35B-GGUF is the most downloaded variant with 26M downloads, offering optimized inference for image-text tasks on consumer hardware. Ideal for local AI deployment.",
+      "he": "הגרסה הפופולרית ביותר של Qwen4 עם 26 מיליון הורדות. מותאמת לריצה מהירה על מחשבים רגילים."
+    },
+    "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "stars": 3550,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
+  },
+  {
+    "id": "2026-12-12-huggingface-9",
+    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "source": "Hugging Face",
+    "description": {
+      "en": "AtomicChat's uncensored Qwen4-35B variant provides unrestricted image-text capabilities with 8.8M downloads. Useful for research and applications requiring fewer content filters.",
+      "he": "גרסה של Qwen4 ללא הגבלות על תוכן. מתאימה למחקר ויישומים שצריכים גמישות רבה יותר."
+    },
+    "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "stars": 3209,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
+  },
+  {
+    "id": "2026-12-12-huggingface-10",
     "title": "ideogram-ai/Ideogram-4.6-dev",
     "source": "Hugging Face",
     "description": {
-      "en": "Ideogram-4.6-dev is a cutting-edge image-to-image generation model offering advanced visual synthesis capabilities for creative and design applications.",
-      "he": "Ideogram-4.6-dev הוא מודל דור תמונה מתקדם המציע יכולות סינתזה חזותית למשימות עיצוב ויצירה."
+      "en": "Ideogram-4.6-dev is a cutting-edge image-to-image model for visual generation and transformation tasks. Early access to advanced generative capabilities for creative workflows.",
+      "he": "מודל חדש של Ideogram שיוצר ומשנה תמונות. מתאים ליישומים יצירתיים וגרפיים."
     },
     "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "stars": 785,
+    "stars": 889,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png"
   }
 ]

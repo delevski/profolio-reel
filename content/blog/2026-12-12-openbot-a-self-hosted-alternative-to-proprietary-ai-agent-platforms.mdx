@@ -1,0 +1,108 @@
+---
+title: "OpenBot: A Self-Hosted Alternative to Proprietary AI Agent Platforms"
+excerpt: "OpenBot brings AI agents into a unified workspace you control—supporting any model, framework, or agent execution platform, with native support for Mac, Windows, web, mobile, and team collaboration tools."
+date: "2026-12-12"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-12-openbot-a-self-hosted-alternative-to-proprietary-ai-agent-platforms.webp"
+imageAlt: "Abstract illustration for: OpenBot: A Self-Hosted Alternative to Proprietary AI Agent Platforms"
+coverKind: "generated"
+sourceHref: "https://github.com/CopilotKit/OpenBot"
+---
+
+OpenBot is an open-source workspace for AI agents that runs on your infrastructure. Built by CopilotKit, it positions itself as an alternative to closed platforms by letting you choose your models, connect your existing agents, and maintain full control over deployment. The application template is MIT-licensed; the underlying Intelligence service (which handles memory, conversations, and governance) is separately licensed but can run entirely locally or on your own Kubernetes cluster.
+
+The project has gained significant traction—15,455 GitHub stars—and is positioned as production-ready for both individual use and enterprise teams.
+
+## Why it matters
+
+The AI agent landscape is fragmented. Teams often run agents on different platforms (Claude Managed Agents, Amazon Bedrock AgentCore, LangChain, CrewAI, etc.), use different models (OpenAI, Claude, Gemini, or open models), and manage tools through separate systems. OpenBot attempts to unify this by acting as a workspace layer that sits on top of your existing choices, rather than forcing you into a single vendor's ecosystem.
+
+For organizations, this matters because:
+
+- **Vendor independence.** You keep your model provider relationships and can switch models without replatforming your agents.
+- **Existing infrastructure.** Agents built with different frameworks can coexist in the same workspace. If you already run agents on Bedrock, Managed Agents, or your own servers, you can connect them through AG-UI (CopilotKit's agent protocol) without rebuilding.
+- **Governance at scale.** A single workspace enforces company sign-in, role-based permissions, tool access policies, action approvals, and audit trails across all agents and users.
+- **No terminal required.** Desktop installers for Mac and Windows mean non-technical users can run a full agent workspace locally without Docker or CLI knowledge.
+
+For individuals, the appeal is simpler: a self-contained app that runs locally, with no cloud dependency or vendor lock-in.
+
+## How it works
+
+OpenBot's architecture separates three layers: frontends, backend, and Intelligence services.
+
+```mermaid
+flowchart TD
+    A["User Interfaces<br/>Mac, Windows, Web, iOS, Android, Slack, Teams"]
+    B["OpenBot Backend<br/>Workspace API, Built-in Bots, Tool Management"]
+    C["External Agents<br/>via AG-UI Protocol<br/>Bedrock, Claude Agents, LangChain, etc."]
+    D["CopilotKit Intelligence<br/>Conversations, Memory, Governance"]
+    E["Model Providers<br/>OpenAI, Claude, Gemini, Open Models"]
+    F["Tools & Computers<br/>MCP, Kubernetes, External Providers"]
+    
+    A -->|"API"| B
+    B -->|"AG-UI"| C
+    B -->|"Enforces Policy"| D
+    C -->|"Query"| E
+    B -->|"Manages"| F
+    D -->|"Provides Services"| B
+```
+
+### Frontends and surfaces
+
+OpenBot ships frontends for Mac (Apple silicon and Intel), Windows, web, iOS, and Android. It also integrates with Slack and Teams. Each frontend adapts the same workspace to its surface—conversations, interactive results, computer view, and approval flows work across all of them.
+
+### Backend and agent connection
+
+The OpenBot backend runs the workspace API and built-in Bots. It also acts as a bridge: external agents (running on Bedrock, Claude Managed Agents, Google's Agent Platform, LangChain, or your own infrastructure) connect through AG-UI, an open protocol that CopilotKit maintains. This means agents built with different frameworks—Anthropic's Claude Agent SDK, Microsoft Agent Framework, Google ADK, AWS Strands, LangChain, Mastra, Pydantic AI, CrewAI, and others—can operate in the same workspace without modification.
+
+The backend enforces identity, permissions, action policies, and audit at the API level. Tool access is governed through MCP (Model Context Protocol), and computer execution is pluggable—you can use the default Kubernetes setup or connect an external computer provider.
+
+### Intelligence and governance
+
+CopilotKit Intelligence handles durable conversations, memory, Automatic Learning, and enterprise governance. It runs separately from OpenBot (though the two are often deployed together) and is the layer that persists state and enforces policies across the workspace. For local use, it requires a free license; for production Kubernetes deployments, a paid license is required.
+
+### Model flexibility
+
+You choose your models. OpenAI, Claude, Gemini, and open models accessed through OpenAI-compatible endpoints are all supported. You can host models yourself or use a provider's hosted version. Models can be changed without replatforming your agents.
+
+## How to try it
+
+For personal use on a laptop, download the self-contained desktop app:
+
+- **Mac (Apple silicon):** [OpenBot-mac-arm64.dmg](https://downloads.copilotkit.ai/latest/OpenBot-mac-arm64.dmg)
+- **Mac (Intel):** [OpenBot-mac-x64.dmg](https://downloads.copilotkit.ai/latest/OpenBot-mac-x64.dmg)
+- **Windows (x64):** [OpenBot-windows-x64-setup.exe](https://downloads.copilotkit.ai/latest/OpenBot-windows-x64-setup.exe)
+
+These are notarized (Mac) and signed (Windows) installers. No terminal, Docker, or developer tools are needed. The setup combines the frontend and Docker-based backend in one application.
+
+For mobile, OpenBot is available on iPhone and Android.
+
+For team deployment or Kubernetes evaluation, the README documents Kubernetes setup and Helm charts. Check the [architecture documentation](docs/architecture.md) and [configuration guide](docs/configuration.md) for details on connecting agents, configuring models, and setting up tool permissions.
+
+To run from source or customize the application, see the [Getting started section of the README](https://github.com/CopilotKit/OpenBot#getting-started).
+
+## Who it's for (and limits)
+
+**OpenBot is for:**
+
+- Teams running agents on multiple platforms who want a unified workspace and governance layer.
+- Organizations that need to enforce permissions, approvals, and audit across AI agent use.
+- Individuals experimenting with agents locally without cloud dependency.
+- Companies that want to white-label or deeply customize an agent workspace.
+
+**Important constraints:**
+
+- The application template is open source (MIT), but CopilotKit Intelligence (the governance and memory layer) is separately licensed. You cannot run a production workspace without a license for Intelligence.
+- For Kubernetes evaluation, you need a free trial license. For production, a paid license is required.
+- Fully local operation is possible (OpenBot, Intelligence, and a local or connected model), but some features may depend on cloud services if you choose to use them.
+- The material does not specify which agent frameworks are supported beyond those listed (Claude Agent SDK, Microsoft Agent Framework, Google ADK, AWS Strands, LangChain, Mastra, Pydantic AI, Agno, CrewAI). Check the [AG-UI documentation](https://docs.ag-ui.com/introduction#supported-integrations) for the full list.
+
+## Links
+
+- **Repository:** https://github.com/CopilotKit/OpenBot
+- **Documentation:** https://github.com/CopilotKit/OpenBot/blob/main/docs/README.md
+- **Website:** https://open.bot
+- **AG-UI (agent protocol):** https://docs.ag-ui.com
+
