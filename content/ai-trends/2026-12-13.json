@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-13",
+  "trendOfTheDay": {
+    "slug": "2026-12-13-shannon-an-ai-pentester-that-executes-real-exploits-to-prove-vulnerabilities",
+    "title": "Shannon: An AI Pentester That Executes Real Exploits to Prove Vulnerabilities",
+    "titleHe": "Shannon: בודק אבטחה בינה מלאכותית המבצע ניצול אמיתי כדי להוכיח פגיעויות",
+    "excerpt": "Shannon is an open-source autonomous pentester that analyzes source code and runs live exploits against web applications to validate security flaws before production—no proof-of-concept, no report.",
+    "excerptHe": "Shannon היא בודקת אבטחה אוטונומית בקוד פתוח המנתחת קוד מקור ומריצה ניצול חי נגד יישומי אינטרנט כדי לאמת פגיעויות אבטחה לפני הפקה—ללא הוכחת קונספט, ללא דוח.",
+    "sourceHref": "https://github.com/KeygraphHQ/shannon",
+    "image": "/blog/ai-trends/2026-12-13-shannon-an-ai-pentester-that-executes-real-exploits-to-prove-vulnerabilities.webp",
+    "imageAlt": "Abstract illustration for: Shannon: An AI Pentester That Executes Real Exploits to Prove Vulnerabilities"
+  },
+  "items": [
+    {
+      "id": "2026-12-13-github-1",
+      "source": "github",
+      "title": "mksglu/context-mode",
+      "href": "https://github.com/mksglu/context-mode",
+      "stars": 38774,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "summary": {
+        "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-13-github-2",
+      "source": "github",
+      "title": "DietrichGebert/ponytail",
+      "href": "https://github.com/DietrichGebert/ponytail",
+      "stars": 211667,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+      "summary": {
+        "en": "Ponytail teaches AI agents to code like experienced developers by minimizing unnecessary code generation. It focuses on writing only essential code, reducing bloat and improving efficiency.",
+        "he": "Ponytail מלמד סוכני AI לכתוב קוד כמו מפתחים ותיקים. הוא מדגיש כתיבת קוד חיוני בלבד, בלי קוד מיותר."
+      }
+    },
+    {
+      "id": "2026-12-13-github-3",
+      "source": "github",
+      "title": "cloudflare/security-audit-skill",
+      "href": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 86862,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+      "summary": {
+        "en": "Cloudflare's security audit skill enables AI agents to perform multi-phase security reviews with independently verified, machine-readable findings. It automates security testing in development pipelines.",
+        "he": "כלי ביקורת הביטחון של Cloudflare מאפשר לסוכני AI לבצע בדיקות ביטחון מקיפות. התוצאות מאומתות וקריאות למכונות."
+      }
+    },
+    {
+      "id": "2026-12-13-github-4",
+      "source": "github",
+      "title": "KeygraphHQ/shannon",
+      "href": "https://github.com/KeygraphHQ/shannon",
+      "stars": 53280,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+      "summary": {
+        "en": "Shannon is an AI pentester that analyzes source code, identifies vulnerabilities, and executes real exploits to prove security flaws before production. It bridges the gap between code analysis and practical security validation.",
+        "he": "Shannon הוא בוחן ביטחון AI שמנתח קוד ומוצא פגיעויות. הוא מבצע התקפות אמיתיות כדי להוכיח בעיות ביטחון."
+      }
+    },
+    {
+      "id": "2026-12-13-github-5",
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "href": "https://github.com/NousResearch/hermes-agent",
+      "stars": 271537,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "summary": {
+        "en": "Hermes Agent is an adaptive AI agent framework designed to grow and improve alongside your project needs. It scales from simple tasks to complex autonomous workflows.",
+        "he": "Hermes Agent הוא סוכן AI שגדל עם הפרויקט שלך. הוא מתאים עצמו מעבודות פשוטות לזרימות עבודה מורכבות."
+      }
+    },
+    {
+      "id": "2026-12-13-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 9183,
+      "tag": "image-text-to-text",
+      "downloads": 290818,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 9183, downloads: 290818.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-13-huggingface-7",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 2028,
+      "tag": "image-text-to-text",
+      "downloads": 4099129,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's Qwen4-35B quantized model delivers high-performance multimodal AI with optimized compression. It's downloaded over 4M times, making it a production-ready choice for image-text tasks.",
+        "he": "מודל Qwen4-35B של ISTA-DASLab הוא גרסה מותאמת וקטנה יותר. הוא מטפל בתמונות וטקסט בעלות חישוב נמוכה."
+      }
+    },
+    {
+      "id": "2026-12-13-huggingface-8",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 3697,
+      "tag": "image-text-to-text",
+      "downloads": 28462711,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's Qwen4-35B-GGUF is the most downloaded variant with 28M+ downloads, offering optimized inference for local deployment. It's the go-to choice for developers running multimodal AI locally.",
+        "he": "Unsloth's Qwen4-35B הוא הגרסה הפופולרית ביותר עם מיליוני הורדות. היא מותאמת להרצה מקומית בלי שרתים."
+      }
+    },
+    {
+      "id": "2026-12-13-huggingface-9",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 3404,
+      "tag": "image-text-to-text",
+      "downloads": 10046735,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "AtomicChat's uncensored Qwen4-35B variant removes content restrictions while maintaining performance. It's popular for research and unrestricted AI applications with 10M+ downloads.",
+        "he": "גרסת AtomicChat של Qwen4-35B מסירה הגבלות תוכן. היא משמשת למחקר ויישומים שדורשים חופש בתשובות."
+      }
+    },
+    {
+      "id": "2026-12-13-huggingface-10",
+      "source": "huggingface",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "stars": 975,
+      "tag": "image-to-image",
+      "downloads": 6432,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+      "summary": {
+        "en": "Ideogram 4.6 dev is a cutting-edge image-to-image model for visual generation and transformation tasks. It represents the latest advances in generative visual AI.",
+        "he": "Ideogram 4.6 הוא מודל חדיש ליצירת תמונות מתמונות. הוא מייצג את הטכנולוגיה העדכנית ביותר בתחום."
+      }
+    }
+  ]
+}

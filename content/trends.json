@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-12-12-github-1",
+    "id": "2026-12-13-github-1",
     "title": "mksglu/context-mode",
     "source": "GitHub",
     "description": {
@@ -8,115 +8,115 @@
       "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/mksglu/context-mode",
-    "stars": 37734,
+    "stars": 38774,
     "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode"
   },
   {
-    "id": "2026-12-12-github-2",
-    "title": "langbot-app/LangBot",
+    "id": "2026-12-13-github-2",
+    "title": "DietrichGebert/ponytail",
     "source": "GitHub",
     "description": {
-      "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "he": "טרנד חדש: langbot-app/LangBot. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Ponytail teaches AI agents to code like experienced developers by minimizing unnecessary code generation. It focuses on writing only essential code, reducing bloat and improving efficiency.",
+      "he": "Ponytail מלמד סוכני AI לכתוב קוד כמו מפתחים ותיקים. הוא מדגיש כתיבת קוד חיוני בלבד, בלי קוד מיותר."
     },
-    "href": "https://github.com/langbot-app/LangBot",
-    "stars": 23795,
-    "imageUrl": "https://opengraph.githubassets.com/1/langbot-app/LangBot"
+    "href": "https://github.com/DietrichGebert/ponytail",
+    "stars": 211667,
+    "imageUrl": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail"
   },
   {
-    "id": "2026-12-12-github-3",
-    "title": "BaaRai/ARTEX",
-    "source": "GitHub",
-    "description": {
-      "en": "ARTEX is a self-hosted AI system that automates penetration testing with evidence-backed security findings. It's model-agnostic and community-maintained under AGPL-3.0.",
-      "he": "ARTEX היא מערכת AI שמבצעת בדיקות אבטחה אוטומטיות בעצמאות. היא עובדת עם כל מודל ונשמרת בשרת שלך."
-    },
-    "href": "https://github.com/BaaRai/ARTEX",
-    "stars": 38936,
-    "imageUrl": "https://opengraph.githubassets.com/1/BaaRai/ARTEX"
-  },
-  {
-    "id": "2026-12-12-github-4",
+    "id": "2026-12-13-github-3",
     "title": "cloudflare/security-audit-skill",
     "source": "GitHub",
     "description": {
-      "en": "Cloudflare's security-audit-skill enables coding agents to run multi-phase security audits with independently verified, machine-readable results. It integrates directly into agent workflows.",
-      "he": "כלי של Cloudflare שמאפשר ל-AI לבצע בדיקות אבטחה מורכבות עם תוצאות מאומתות וברורות."
+      "en": "Cloudflare's security audit skill enables AI agents to perform multi-phase security reviews with independently verified, machine-readable findings. It automates security testing in development pipelines.",
+      "he": "כלי ביקורת הביטחון של Cloudflare מאפשר לסוכני AI לבצע בדיקות ביטחון מקיפות. התוצאות מאומתות וקריאות למכונות."
     },
     "href": "https://github.com/cloudflare/security-audit-skill",
-    "stars": 86139,
+    "stars": 86862,
     "imageUrl": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill"
   },
   {
-    "id": "2026-12-12-github-5",
-    "title": "CopilotKit/OpenBot",
+    "id": "2026-12-13-github-4",
+    "title": "KeygraphHQ/shannon",
     "source": "GitHub",
     "description": {
-      "en": "OpenBot is an open-source, self-hostable alternative to proprietary AI bots that works with any agent, model, or tool. It's production-ready and fully customizable.",
-      "he": "OpenBot היא חלופה פתוחה לבוטים סגורים של AI שאתה יכול להריץ בשרת שלך. היא תומכת בכל מודל וכלי."
+      "en": "Shannon is an AI pentester that analyzes source code, identifies vulnerabilities, and executes real exploits to prove security flaws before production. It bridges the gap between code analysis and practical security validation.",
+      "he": "Shannon הוא בוחן ביטחון AI שמנתח קוד ומוצא פגיעויות. הוא מבצע התקפות אמיתיות כדי להוכיח בעיות ביטחון."
     },
-    "href": "https://github.com/CopilotKit/OpenBot",
-    "stars": 15455,
-    "imageUrl": "https://opengraph.githubassets.com/1/CopilotKit/OpenBot"
+    "href": "https://github.com/KeygraphHQ/shannon",
+    "stars": 53280,
+    "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon"
   },
   {
-    "id": "2026-12-12-huggingface-6",
+    "id": "2026-12-13-github-5",
+    "title": "NousResearch/hermes-agent",
+    "source": "GitHub",
+    "description": {
+      "en": "Hermes Agent is an adaptive AI agent framework designed to grow and improve alongside your project needs. It scales from simple tasks to complex autonomous workflows.",
+      "he": "Hermes Agent הוא סוכן AI שגדל עם הפרויקט שלך. הוא מתאים עצמו מעבודות פשוטות לזרימות עבודה מורכבות."
+    },
+    "href": "https://github.com/NousResearch/hermes-agent",
+    "stars": 271537,
+    "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent"
+  },
+  {
+    "id": "2026-12-13-huggingface-6",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 8826, downloads: 269386.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 9183, downloads: 290818.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 8826,
+    "stars": 9183,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-12-huggingface-7",
+    "id": "2026-12-13-huggingface-7",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "ISTA-DASLab's Qwen4-35B quantized model brings efficient image-text processing to local deployments with 3.6M downloads. Optimized GGUF format reduces resource requirements.",
-      "he": "גרסה מותאמת של Qwen4 שמעבדת תמונות וטקסט בצורה יעילה. אפשר להריץ אותה בקלות על מחשבים חלשים יותר."
+      "en": "ISTA-DASLab's Qwen4-35B quantized model delivers high-performance multimodal AI with optimized compression. It's downloaded over 4M times, making it a production-ready choice for image-text tasks.",
+      "he": "מודל Qwen4-35B של ISTA-DASLab הוא גרסה מותאמת וקטנה יותר. הוא מטפל בתמונות וטקסט בעלות חישוב נמוכה."
     },
     "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 1903,
+    "stars": 2028,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   },
   {
-    "id": "2026-12-12-huggingface-8",
+    "id": "2026-12-13-huggingface-8",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's Qwen4-35B-GGUF is the most downloaded variant with 26M downloads, offering optimized inference for image-text tasks on consumer hardware. Ideal for local AI deployment.",
-      "he": "הגרסה הפופולרית ביותר של Qwen4 עם 26 מיליון הורדות. מותאמת לריצה מהירה על מחשבים רגילים."
+      "en": "Unsloth's Qwen4-35B-GGUF is the most downloaded variant with 28M+ downloads, offering optimized inference for local deployment. It's the go-to choice for developers running multimodal AI locally.",
+      "he": "Unsloth's Qwen4-35B הוא הגרסה הפופולרית ביותר עם מיליוני הורדות. היא מותאמת להרצה מקומית בלי שרתים."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 3550,
+    "stars": 3697,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
   },
   {
-    "id": "2026-12-12-huggingface-9",
+    "id": "2026-12-13-huggingface-9",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "AtomicChat's uncensored Qwen4-35B variant provides unrestricted image-text capabilities with 8.8M downloads. Useful for research and applications requiring fewer content filters.",
-      "he": "גרסה של Qwen4 ללא הגבלות על תוכן. מתאימה למחקר ויישומים שצריכים גמישות רבה יותר."
+      "en": "AtomicChat's uncensored Qwen4-35B variant removes content restrictions while maintaining performance. It's popular for research and unrestricted AI applications with 10M+ downloads.",
+      "he": "גרסת AtomicChat של Qwen4-35B מסירה הגבלות תוכן. היא משמשת למחקר ויישומים שדורשים חופש בתשובות."
     },
     "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 3209,
+    "stars": 3404,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
   },
   {
-    "id": "2026-12-12-huggingface-10",
+    "id": "2026-12-13-huggingface-10",
     "title": "ideogram-ai/Ideogram-4.6-dev",
     "source": "Hugging Face",
     "description": {
-      "en": "Ideogram-4.6-dev is a cutting-edge image-to-image model for visual generation and transformation tasks. Early access to advanced generative capabilities for creative workflows.",
-      "he": "מודל חדש של Ideogram שיוצר ומשנה תמונות. מתאים ליישומים יצירתיים וגרפיים."
+      "en": "Ideogram 4.6 dev is a cutting-edge image-to-image model for visual generation and transformation tasks. It represents the latest advances in generative visual AI.",
+      "he": "Ideogram 4.6 הוא מודל חדיש ליצירת תמונות מתמונות. הוא מייצג את הטכנולוגיה העדכנית ביותר בתחום."
     },
     "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-    "stars": 889,
+    "stars": 975,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png"
   }
 ]
