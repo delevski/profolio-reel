@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-14",
+  "trendOfTheDay": {
+    "slug": "2026-12-14-hyperframes-heygen-s-open-source-ai-video-editor-for-agents-and-humans",
+    "title": "HyperFrames: HeyGen's Open-Source AI Video Editor for Agents and Humans",
+    "titleHe": "HyperFrames: עורך וידאו AI בקוד פתוח של HeyGen לסוכנים ובני אדם",
+    "excerpt": "HeyGen released Hyperframes, an Apache 2.0 licensed framework that converts HTML, CSS, and JavaScript into deterministic MP4 videos—designed for both AI coding agents and manual editing workflows.",
+    "excerptHe": "HeyGen הוציאה את Hyperframes, framework בעל רישיון Apache 2.0 המומיר HTML, CSS ו-JavaScript לסרטוני MP4 דטרמיניסטיים—מעוצב עבור סוכני קידוד AI וזרימות עריכה ידניות כאחד.",
+    "sourceHref": "https://github.com/heygen-com/hyperframes",
+    "image": "/blog/ai-trends/2026-12-14-hyperframes-heygen-s-open-source-ai-video-editor-for-agents-and-humans.webp",
+    "imageAlt": "Abstract illustration for: HyperFrames: HeyGen's Open-Source AI Video Editor for Agents and Humans"
+  },
+  "items": [
+    {
+      "id": "2026-12-14-github-1",
+      "source": "github",
+      "title": "heygen-com/hyperframes",
+      "href": "https://github.com/heygen-com/hyperframes",
+      "stars": 103843,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+      "summary": {
+        "en": "HeyGen's Hyperframes is an open-source AI video editor that lets you edit footage or generate videos programmatically using Claude Code and HTML-to-MP4 rendering.",
+        "he": "Hyperframes היא עורכת וידאו בקוד פתוח שמאפשרת לך ליצור וערוך סרטונים עם AI באמצעות קוד ו-HTML."
+      }
+    },
+    {
+      "id": "2026-12-14-github-2",
+      "source": "github",
+      "title": "mksglu/context-mode",
+      "href": "https://github.com/mksglu/context-mode",
+      "stars": 40199,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-14-github-3",
+      "source": "github",
+      "title": "openai/skills",
+      "href": "https://github.com/openai/skills",
+      "stars": 29800,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/openai/skills",
+      "summary": {
+        "en": "OpenAI's Skills Catalog provides a collection of reusable skills and capabilities designed to extend Codex's functionality for developers.",
+        "he": "קטלוג Skills של OpenAI מציע אוסף של יכולות שניתן להשתמש בהן כדי להרחיב את Codex."
+      }
+    },
+    {
+      "id": "2026-12-14-github-4",
+      "source": "github",
+      "title": "Alishahryar1/free-claude-code",
+      "href": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 79922,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/Alishahryar1/free-claude-code",
+      "summary": {
+        "en": "Free-Claude-Code enables free access to multiple AI coding agents (Claude Code, Codex, and others) with 1.3B+ free tokens across terminal, IDE, and browser interfaces.",
+        "he": "Free-Claude-Code נותן גישה חינם לכלים רבים של AI עם מיליארדים של tokens חינם בכל הממשקים."
+      }
+    },
+    {
+      "id": "2026-12-14-github-5",
+      "source": "github",
+      "title": "KeygraphHQ/shannon",
+      "href": "https://github.com/KeygraphHQ/shannon",
+      "stars": 53987,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "טרנד חדש: KeygraphHQ/shannon. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-14-huggingface-6",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 9546,
+      "tag": "image-text-to-text",
+      "downloads": 313071,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "ALREADY COVERED",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-14-huggingface-7",
+      "source": "huggingface",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "stars": 1738,
+      "tag": "image-text-to-text",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "summary": {
+        "en": "DeepSeek-V4.1-Flash-1214 is a trending multimodal AI model supporting image, text, and text-to-text tasks with optimized performance.",
+        "he": "DeepSeek-V4.1-Flash-1214 היא מודל AI חדש שמעבד תמונות וטקסט בעיבוד מהיר."
+      }
+    },
+    {
+      "id": "2026-12-14-huggingface-8",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 3575,
+      "tag": "image-text-to-text",
+      "downloads": 11152849,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "Qwen4-35B-A3B-Uncensored-GGUF is a popular quantized version of the Qwen model with over 11M downloads, optimized for local deployment.",
+        "he": "Qwen4-35B-A3B-Uncensored-GGUF היא גרסה מותאמת של מודל Qwen שניתן להריץ מקומית."
+      }
+    },
+    {
+      "id": "2026-12-14-huggingface-9",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 3842,
+      "tag": "image-text-to-text",
+      "downloads": 30442817,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's Qwen4-35B-A3B-GGUF is the most downloaded variant with 30M+ downloads, providing an efficient quantized version for local AI inference.",
+        "he": "Unsloth's Qwen4-35B-A3B-GGUF היא הגרסה הפופולרית ביותר עם 30 מיליון הורדות לריצה מקומית."
+      }
+    },
+    {
+      "id": "2026-12-14-huggingface-10",
+      "source": "huggingface",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "stars": 2144,
+      "tag": "image-text-to-text",
+      "downloads": 4500767,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+      "summary": {
+        "en": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF is an advanced quantized model variant with specialized compression techniques for efficient local deployment.",
+        "he": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF היא גרסה מתקדמת עם טכניקות דחיסה מיוחדות."
+      }
+    }
+  ]
+}
