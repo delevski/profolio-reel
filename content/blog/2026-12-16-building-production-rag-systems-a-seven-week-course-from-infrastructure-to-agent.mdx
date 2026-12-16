@@ -1,0 +1,139 @@
+---
+title: "Building Production RAG Systems: A Seven-Week Course from Infrastructure to Agentic AI"
+excerpt: "A structured learning project that teaches retrieval-augmented generation through hands-on implementation, progressing from Docker infrastructure to LangGraph-powered agents with Telegram integration."
+date: "2026-12-16"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-16-building-production-rag-systems-a-seven-week-course-from-infrastructure-to-agent.webp"
+imageAlt: "Abstract illustration for: Building Production RAG Systems: A Seven-Week Course from Infrastructure to Agentic AI"
+coverKind: "generated"
+sourceHref: "https://github.com/jamwithai/production-agentic-rag-course"
+---
+
+Retrieval-Augmented Generation (RAG) has become central to building intelligent applications that combine AI reasoning with grounded knowledge. Yet most tutorials skip the fundamentals—solid search architecture—and jump straight to vector embeddings. This course takes a different approach: it teaches RAG the way production systems are built, starting with keyword search foundations and progressively layering in semantic understanding, monitoring, and agent reasoning.
+
+The project, titled "The Mother of AI," structures learning into seven weekly phases. Each week builds on the previous one, culminating in a fully functional research assistant that can fetch academic papers, understand their content, and answer questions using agentic workflows. By the end, you'll have both a working system and the technical depth to build RAG applications in any domain.
+
+## Why it matters
+
+RAG systems power modern search and question-answering applications, but building them for production involves far more than connecting an LLM to a vector database. Real systems need:
+
+- **Reliable retrieval foundations** before semantic search. BM25 keyword search provides precision and interpretability that pure vector search often lacks.
+- **Proper infrastructure**. Docker, orchestration, monitoring, and caching aren't afterthoughts—they're essential from day one.
+- **Adaptive reasoning**. Agentic systems that evaluate retrieval results, rewrite queries when needed, and detect out-of-domain questions prevent hallucination and improve accuracy.
+- **Observability**. Tracing and monitoring let you understand why your system made specific decisions.
+
+This course addresses all of these by building a complete system incrementally. Rather than learning isolated concepts, you implement each layer and see how it integrates with the rest.
+
+## How it works
+
+The course is organized as seven progressive phases, each with code releases, blog posts, and Jupyter notebooks:
+
+### Week 1: Infrastructure Foundation
+You set up the complete stack using Docker Compose: FastAPI for REST endpoints, PostgreSQL for metadata storage, OpenSearch as the search engine, Apache Airflow for workflow orchestration, and Ollama for local LLM inference. The goal is a working development environment where all services communicate and health checks pass. This week establishes the foundation everything else builds on.
+
+### Week 2: Data Ingestion Pipeline
+With infrastructure in place, you implement automated data pipelines. An arXiv API client fetches papers with rate limiting and retry logic. A PDF parser using Docling extracts text and structure from scientific documents. Airflow DAGs orchestrate daily ingestion workflows, storing metadata and content in PostgreSQL. This teaches pipeline design patterns used in production systems.
+
+### Week 3: Search Foundations
+Before adding vectors, you implement BM25 keyword search in OpenSearch with filtering and relevance scoring. This week emphasizes that solid retrieval—precision, recall, and interpretability—matters more than raw semantic similarity. You learn to evaluate search quality and understand why keyword search remains essential in production RAG.
+
+### Week 4: Hybrid Search and Chunking
+You add semantic search by implementing intelligent document chunking strategies and combining keyword and vector retrieval. The course emphasizes that chunking strategy directly impacts retrieval quality. Hybrid search leverages both keyword precision and semantic understanding, providing better results than either alone.
+
+### Week 5: Complete RAG Pipeline
+You connect the search layer to an LLM, implementing streaming responses and a Gradio interface for user interaction. This is the first week where the system answers questions end-to-end, grounding LLM responses in retrieved documents.
+
+### Week 6: Production Monitoring and Caching
+You add Langfuse tracing to monitor RAG pipeline behavior, understand latency bottlenecks, and debug failures. Redis caching optimizes performance by avoiding redundant retrievals and LLM calls. This week teaches observability and performance optimization.
+
+### Week 7: Agentic RAG and Telegram Integration
+The final phase implements intelligent agents using LangGraph. Agents evaluate retrieval results, grade document relevance, rewrite queries when initial results are insufficient, and detect out-of-domain questions. A Telegram bot provides mobile access to the research assistant. This demonstrates how agents improve RAG reliability and user experience.
+
+```mermaid
+flowchart TD
+    A["User Query"] --> B["Query Rewriting Agent"]
+    B --> C["Hybrid Search<br/>BM25 + Vectors"]
+    C --> D["Document Grading<br/>Relevance Check"]
+    D --> E{"Sufficient<br/>Results?"}
+    E -->|"No"| B
+    E -->|"Yes"| F["LLM Generation<br/>with Context"]
+    F --> G["Out-of-Domain<br/>Detection"]
+    G --> H["Streaming Response<br/>to User"]
+```
+
+### Technology Stack
+
+The system uses:
+- **FastAPI** for REST APIs with automatic documentation
+- **PostgreSQL 16** for structured metadata storage
+- **OpenSearch 2.19** for hybrid search with dashboards
+- **Apache Airflow 3.0** for workflow orchestration
+- **Ollama** for local LLM inference
+- **LangGraph** for agentic workflows
+- **Langfuse** for tracing and monitoring
+- **Redis** for caching
+- **Gradio** for web interface
+- **Telegram** for mobile access
+
+## How to try it
+
+### Prerequisites
+- Docker Desktop with Docker Compose
+- Python 3.12 or later
+- UV package manager
+- 8GB+ RAM and 20GB+ free disk space
+
+### Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/jamwithai/production-agentic-rag-course
+cd arxiv-paper-curator
+
+# Copy and configure environment
+cp .env.example .env
+# Add Jina embeddings API key and Langfuse keys as noted in the blogs
+
+# Install dependencies
+uv sync
+
+# Start all services
+docker compose up --build -d
+
+# Verify setup
+curl http://localhost:8000/api/v1/health
+```
+
+### Accessing Services
+
+Once running, services are available at:
+- **API docs**: http://localhost:8000/docs
+- **Gradio interface**: http://localhost:7861
+- **Langfuse dashboard**: http://localhost:3000
+- **Airflow**: http://localhost:8080
+- **OpenSearch**: http://localhost:5601
+
+Each week has a tagged release you can clone independently:
+
+```bash
+git clone --branch week1.0 https://github.com/jamwithai/production-agentic-rag-course
+```
+
+For detailed setup instructions and weekly learning paths, see the README and associated Jupyter notebooks in the `notebooks/` directory.
+
+## Who it's for (and limits)
+
+This course is designed for engineers who want to understand RAG systems deeply and build production-grade applications. It assumes familiarity with Python, Docker, and basic API concepts. The hands-on approach means you'll spend time configuring services and writing code rather than watching lectures.
+
+The project focuses on a specific use case—academic paper retrieval and question-answering—but the patterns and architecture apply broadly. You'll learn principles transferable to customer support, documentation search, enterprise knowledge bases, and other RAG applications.
+
+One practical consideration: the full stack requires significant local resources (8GB+ RAM, 20GB+ disk). The course provides weekly releases so you can start at any phase, but running the complete system locally demands a capable machine.
+
+## Links
+
+- **Repository**: https://github.com/jamwithai/production-agentic-rag-course
+- **Blog series**: Links to weekly deep-dives are in the README, covering infrastructure, data pipelines, search foundations, chunking strategies, complete RAG systems, monitoring, and agentic workflows
+- **Code releases**: Tagged releases for each week allow you to clone and run specific phases independently
+
