@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "trendOfTheDay": {
+    "slug": "2026-12-16-decepticon-an-autonomous-red-team-agent-that-actually-executes-attack-chains",
+    "title": "Decepticon: An Autonomous Red Team Agent That Actually Executes Attack Chains",
+    "titleHe": "Decepticon: סוכן Red Team אוטונומי שבעצם מבצע שרשרות התקפה",
+    "excerpt": "Decepticon automates security testing by running realistic attack workflows—reconnaissance, exploitation, lateral movement—inside an isolated sandbox, moving beyond simple vulnerability scanners.",
+    "excerptHe": "Decepticon מאוטומציה בדיקות אבטחה על ידי הפעלת זרימות עבודה התקפה מציאותיות — reconnaissance, exploitation, lateral movement — בתוך sandbox מבודד, חוצה מעבר לסורקי פגיעויות פשוטים.",
+    "sourceHref": "https://github.com/BitterSecurity/Decepticon",
+    "image": "/blog/ai-trends/2026-12-16-decepticon-an-autonomous-red-team-agent-that-actually-executes-attack-chains.webp",
+    "imageAlt": "Abstract illustration for: Decepticon: An Autonomous Red Team Agent That Actually Executes Attack Chains"
+  },
+  "items": [
+    {
+      "id": "2026-12-16-github-1",
+      "source": "github",
+      "title": "BitterSecurity/Decepticon",
+      "href": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 15987,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+      "summary": {
+        "en": "Decepticon is an autonomous red team hacking agent that automates security testing and penetration testing workflows. It enables security professionals to simulate attacks and identify vulnerabilities at scale.",
+        "he": "Decepticon הוא סוכן האקינג אוטונומי לבדיקות אבטחה. הוא עוזר למומחי אבטחה לבדוק חולשות במערכות באופן אוטומטי."
+      }
+    },
+    {
+      "id": "2026-12-16-github-2",
+      "source": "github",
+      "title": "heygen-com/hyperframes",
+      "href": "https://github.com/heygen-com/hyperframes",
+      "stars": 106683,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+      "summary": {
+        "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "he": "טרנד חדש: heygen-com/hyperframes. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-16-github-3",
+      "source": "github",
+      "title": "NousResearch/hermes-agent",
+      "href": "https://github.com/NousResearch/hermes-agent",
+      "stars": 273009,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+      "summary": {
+        "en": "Hermes Agent is an adaptive AI agent framework that learns and improves over time as you use it. It's designed to grow alongside your needs and become more capable with each interaction.",
+        "he": "Hermes Agent הוא סוכן AI שמשתפר ככל שאתה משתמש בו. הוא מתאים לצרכים שלך ונהיה חזק יותר עם הזמן."
+      }
+    },
+    {
+      "id": "2026-12-16-github-4",
+      "source": "github",
+      "title": "mksglu/context-mode",
+      "href": "https://github.com/mksglu/context-mode",
+      "stars": 41163,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "summary": {
+        "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-16-github-5",
+      "source": "github",
+      "title": "openai/plugins",
+      "href": "https://github.com/openai/plugins",
+      "stars": 9182,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/openai/plugins",
+      "summary": {
+        "en": "OpenAI Plugins enable developers to extend ChatGPT's capabilities by building custom integrations and tools. This framework allows third-party applications to connect directly with OpenAI's models.",
+        "he": "OpenAI Plugins מאפשרים למפתחים להוסיף יכולות חדשות ל-ChatGPT. אתה יכול לחבר כלים וביישומים משלך ישירות."
+      }
+    },
+    {
+      "id": "2026-12-16-huggingface-6",
+      "source": "huggingface",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "stars": 2833,
+      "tag": "image-text-to-text",
+      "downloads": 22018,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "summary": {
+        "en": "DeepSeek-V4.1-Flash is a fast multimodal model that processes images and text together efficiently. It's gaining traction as a lightweight alternative for vision-language tasks.",
+        "he": "DeepSeek-V4.1-Flash הוא מודל מהיר שמעבד תמונות וטקסט ביחד. הוא אפשרות טובה למשימות ראיה וטקסט."
+      }
+    },
+    {
+      "id": "2026-12-16-huggingface-7",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 9924,
+      "tag": "image-text-to-text",
+      "downloads": 331870,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 9924, downloads: 331870.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-16-huggingface-8",
+      "source": "huggingface",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars": 3826,
+      "tag": "image-text-to-text",
+      "downloads": 12116254,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png",
+      "summary": {
+        "en": "Qwen4-35B-A3B-Uncensored-GGUF is a quantized version of the Qwen4 model optimized for local deployment. With over 12 million downloads, it's a popular choice for running powerful language models on consumer hardware.",
+        "he": "זה גרסה מותאמת של Qwen4 שרצה על מחשבים רגילים. מיליונים של אנשים מורידים אותה כי היא חזקה וקלה."
+      }
+    },
+    {
+      "id": "2026-12-16-huggingface-9",
+      "source": "huggingface",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "stars": 1206,
+      "tag": "image-to-image",
+      "downloads": 7989,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+      "summary": {
+        "en": "Ideogram-4.6-dev is an image-to-image generation model that transforms and enhances existing images. It's useful for creative workflows that require iterative visual refinement.",
+        "he": "Ideogram-4.6-dev הוא מודל שמשנה תמונות קיימות. אתה יכול להשתמש בו לשיפור וערוך תמונות באופן יצירתי."
+      }
+    },
+    {
+      "id": "2026-12-16-huggingface-10",
+      "source": "huggingface",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars": 4014,
+      "tag": "image-text-to-text",
+      "downloads": 31858394,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+      "summary": {
+        "en": "Unsloth's Qwen4-35B-A3B-GGUF is an optimized quantized model with exceptional download popularity (31M+). It's engineered for efficient inference while maintaining strong performance on diverse language tasks.",
+        "he": "זה גרסה מהירה של Qwen4 שמיוחדת לביצועים טובים. מיליונים מורידים אותה כי היא עובדת טוב על מחשבים רגילים."
+      }
+    }
+  ]
+}

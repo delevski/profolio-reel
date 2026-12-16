@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-14-github-1",
+    "id": "2026-12-16-github-1",
+    "title": "BitterSecurity/Decepticon",
+    "source": "GitHub",
+    "description": {
+      "en": "Decepticon is an autonomous red team hacking agent that automates security testing and penetration testing workflows. It enables security professionals to simulate attacks and identify vulnerabilities at scale.",
+      "he": "Decepticon הוא סוכן האקינג אוטונומי לבדיקות אבטחה. הוא עוזר למומחי אבטחה לבדוק חולשות במערכות באופן אוטומטי."
+    },
+    "href": "https://github.com/BitterSecurity/Decepticon",
+    "stars": 15987,
+    "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon"
+  },
+  {
+    "id": "2026-12-16-github-2",
     "title": "heygen-com/hyperframes",
     "source": "GitHub",
     "description": {
-      "en": "HeyGen's Hyperframes is an open-source AI video editor that lets you edit footage or generate videos programmatically using Claude Code and HTML-to-MP4 rendering.",
-      "he": "Hyperframes היא עורכת וידאו בקוד פתוח שמאפשרת לך ליצור וערוך סרטונים עם AI באמצעות קוד ו-HTML."
+      "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "he": "טרנד חדש: heygen-com/hyperframes. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/heygen-com/hyperframes",
-    "stars": 103843,
+    "stars": 106683,
     "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes"
   },
   {
-    "id": "2026-12-14-github-2",
+    "id": "2026-12-16-github-3",
+    "title": "NousResearch/hermes-agent",
+    "source": "GitHub",
+    "description": {
+      "en": "Hermes Agent is an adaptive AI agent framework that learns and improves over time as you use it. It's designed to grow alongside your needs and become more capable with each interaction.",
+      "he": "Hermes Agent הוא סוכן AI שמשתפר ככל שאתה משתמש בו. הוא מתאים לצרכים שלך ונהיה חזק יותר עם הזמן."
+    },
+    "href": "https://github.com/NousResearch/hermes-agent",
+    "stars": 273009,
+    "imageUrl": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent"
+  },
+  {
+    "id": "2026-12-16-github-4",
     "title": "mksglu/context-mode",
     "source": "GitHub",
     "description": {
-      "en": "ALREADY COVERED",
+      "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "he": "טרנד חדש: mksglu/context-mode. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/mksglu/context-mode",
-    "stars": 40199,
+    "stars": 41163,
     "imageUrl": "https://opengraph.githubassets.com/1/mksglu/context-mode"
   },
   {
-    "id": "2026-12-14-github-3",
-    "title": "openai/skills",
+    "id": "2026-12-16-github-5",
+    "title": "openai/plugins",
     "source": "GitHub",
     "description": {
-      "en": "OpenAI's Skills Catalog provides a collection of reusable skills and capabilities designed to extend Codex's functionality for developers.",
-      "he": "קטלוג Skills של OpenAI מציע אוסף של יכולות שניתן להשתמש בהן כדי להרחיב את Codex."
+      "en": "OpenAI Plugins enable developers to extend ChatGPT's capabilities by building custom integrations and tools. This framework allows third-party applications to connect directly with OpenAI's models.",
+      "he": "OpenAI Plugins מאפשרים למפתחים להוסיף יכולות חדשות ל-ChatGPT. אתה יכול לחבר כלים וביישומים משלך ישירות."
     },
-    "href": "https://github.com/openai/skills",
-    "stars": 29800,
-    "imageUrl": "https://opengraph.githubassets.com/1/openai/skills"
+    "href": "https://github.com/openai/plugins",
+    "stars": 9182,
+    "imageUrl": "https://opengraph.githubassets.com/1/openai/plugins"
   },
   {
-    "id": "2026-12-14-github-4",
-    "title": "Alishahryar1/free-claude-code",
-    "source": "GitHub",
-    "description": {
-      "en": "Free-Claude-Code enables free access to multiple AI coding agents (Claude Code, Codex, and others) with 1.3B+ free tokens across terminal, IDE, and browser interfaces.",
-      "he": "Free-Claude-Code נותן גישה חינם לכלים רבים של AI עם מיליארדים של tokens חינם בכל הממשקים."
-    },
-    "href": "https://github.com/Alishahryar1/free-claude-code",
-    "stars": 79922,
-    "imageUrl": "https://opengraph.githubassets.com/1/Alishahryar1/free-claude-code"
-  },
-  {
-    "id": "2026-12-14-github-5",
-    "title": "KeygraphHQ/shannon",
-    "source": "GitHub",
-    "description": {
-      "en": "ALREADY COVERED",
-      "he": "טרנד חדש: KeygraphHQ/shannon. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/KeygraphHQ/shannon",
-    "stars": 53987,
-    "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon"
-  },
-  {
-    "id": "2026-12-14-huggingface-6",
-    "title": "Qwen/Qwen4-35B-A3B",
-    "source": "Hugging Face",
-    "description": {
-      "en": "ALREADY COVERED",
-      "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 9546,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
-  },
-  {
-    "id": "2026-12-14-huggingface-7",
+    "id": "2026-12-16-huggingface-6",
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "source": "Hugging Face",
     "description": {
-      "en": "DeepSeek-V4.1-Flash-1214 is a trending multimodal AI model supporting image, text, and text-to-text tasks with optimized performance.",
-      "he": "DeepSeek-V4.1-Flash-1214 היא מודל AI חדש שמעבד תמונות וטקסט בעיבוד מהיר."
+      "en": "DeepSeek-V4.1-Flash is a fast multimodal model that processes images and text together efficiently. It's gaining traction as a lightweight alternative for vision-language tasks.",
+      "he": "DeepSeek-V4.1-Flash הוא מודל מהיר שמעבד תמונות וטקסט ביחד. הוא אפשרות טובה למשימות ראיה וטקסט."
     },
     "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "stars": 1738,
+    "stars": 2833,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
   },
   {
-    "id": "2026-12-14-huggingface-8",
+    "id": "2026-12-16-huggingface-7",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 9924, downloads: 331870.",
+      "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "stars": 9924,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+  },
+  {
+    "id": "2026-12-16-huggingface-8",
     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Qwen4-35B-A3B-Uncensored-GGUF is a popular quantized version of the Qwen model with over 11M downloads, optimized for local deployment.",
-      "he": "Qwen4-35B-A3B-Uncensored-GGUF היא גרסה מותאמת של מודל Qwen שניתן להריץ מקומית."
+      "en": "Qwen4-35B-A3B-Uncensored-GGUF is a quantized version of the Qwen4 model optimized for local deployment. With over 12 million downloads, it's a popular choice for running powerful language models on consumer hardware.",
+      "he": "זה גרסה מותאמת של Qwen4 שרצה על מחשבים רגילים. מיליונים של אנשים מורידים אותה כי היא חזקה וקלה."
     },
     "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 3575,
+    "stars": 3826,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
   },
   {
-    "id": "2026-12-14-huggingface-9",
+    "id": "2026-12-16-huggingface-9",
+    "title": "ideogram-ai/Ideogram-4.6-dev",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Ideogram-4.6-dev is an image-to-image generation model that transforms and enhances existing images. It's useful for creative workflows that require iterative visual refinement.",
+      "he": "Ideogram-4.6-dev הוא מודל שמשנה תמונות קיימות. אתה יכול להשתמש בו לשיפור וערוך תמונות באופן יצירתי."
+    },
+    "href": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "stars": 1206,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png"
+  },
+  {
+    "id": "2026-12-16-huggingface-10",
     "title": "unsloth/Qwen4-35B-A3B-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's Qwen4-35B-A3B-GGUF is the most downloaded variant with 30M+ downloads, providing an efficient quantized version for local AI inference.",
-      "he": "Unsloth's Qwen4-35B-A3B-GGUF היא הגרסה הפופולרית ביותר עם 30 מיליון הורדות לריצה מקומית."
+      "en": "Unsloth's Qwen4-35B-A3B-GGUF is an optimized quantized model with exceptional download popularity (31M+). It's engineered for efficient inference while maintaining strong performance on diverse language tasks.",
+      "he": "זה גרסה מהירה של Qwen4 שמיוחדת לביצועים טובים. מיליונים מורידים אותה כי היא עובדת טוב על מחשבים רגילים."
     },
     "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 3842,
+    "stars": 4014,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
-  },
-  {
-    "id": "2026-12-14-huggingface-10",
-    "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "source": "Hugging Face",
-    "description": {
-      "en": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF is an advanced quantized model variant with specialized compression techniques for efficient local deployment.",
-      "he": "ISTA-DASLab's Qwen4-35B-A3B-GSQ-RCO-GGUF היא גרסה מתקדמת עם טכניקות דחיסה מיוחדות."
-    },
-    "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 2144,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   }
 ]

@@ -1,0 +1,89 @@
+---
+title: "Decepticon: סוכן Red Team אוטונומי שבעצם מבצע שרשרות התקפה"
+excerpt: "Decepticon מאוטומציה בדיקות אבטחה על ידי הפעלת זרימות עבודה התקפה מציאותיות — reconnaissance, exploitation, lateral movement — בתוך sandbox מבודד, חוצה מעבר לסורקי פגיעויות פשוטים."
+---
+
+Red teaming אוטונומי הפך לשדה עמוס, אבל רוב הפרויקטים בו עוקבים אחרי דפוס צפוי: הרץ nmap, צור דוח, הכרז ניצחון. Decepticon, פרויקט open-source עם כמעט 16,000 כוכבים ב-GitHub, לוקח גישה שונה. הוא בנוי להפעיל שרשרות התקפה מציאותיות כפי שיעשה יריב אנושי — ציר דרך מערכות, התאמה למה שהוא מוצא, שרשור טכניקות ביחד — במקום להפעיל בדיקות מבודדות.
+
+הפרויקט כתוב כרגע ב-Python וזמין גם ככלי CLI וגם כמרחב עבודה web מארח עצמי. הצוות מעביר באופן פעיל את כל בסיס הקוד ל-Rust ובונה יישומי desktop עבור Windows, Linux ו-macOS.
+
+## למה זה חשוב
+
+בדיקות אבטחה בקנה מידה גדול דרשו באופן מסורתי או התקשרויות ידניות יקרות או סורקים אוטומטיים שמחמיצים הקשר. סורקים מצטיינים במציאת בעיות ידועות אבל מתקשים בחשיבה רב-שלבית הנדרשת להתקפות אמיתיות: "אם אוכל להשיג אישורים כאן, למה אוכל לגשת שם? איך אני עובר לרוחב? מה הנתיב להיעד?"
+
+Decepticon מטפל בזה על ידי התייחסות ל-red teaming כבעיית אורכסטרציה. כל התקשרות מתחילה עם יעד מאושר על ידי מפעיל וכללי התקשרות. המערכת אז משאיפה להשגת יעדים דרך כל נתיב התקפה שנפתח, קבלת החלטות לגבי אילו טכניקות לנסות הבא בהתאם למה שהיא מגלה. זה חשוב כי זה משקף איך יריבים בפועל עובדים — הם מתאימים, הם שורשרים טכניקות, הם לא רק מריצים רשימת בדיקה.
+
+הפרויקט גם מדגיש בידוד וביטחון. כל הפקודות מבוצעות בתוך sandbox של Kali Linux ברשת תפעולית ייעודית, מופרדת מ-management plane. מודל הכלול הזה מפחית סיכון בעת בדיקת סוכנים אוטונומיים שעלולים לעשות צעדים בלתי צפויים.
+
+## איך זה עובד
+
+Decepticon פועל כמערכת רב-שכבתית המשלבת אורכסטרטור סוכן מונע LLM, קליפות אינטראקטיביות קבועות וסביבת ביצוע מבודדת.
+
+```mermaid
+flowchart TD
+    A["Operator Input<br/>(Target + RoE)"] --> B["Plan Mode<br/>(Optional)"]
+    B --> C["Execution Orchestrator<br/>(LangGraph)"]
+    A --> C
+    C --> D["Sandbox<br/>(Kali Linux)"]
+    D --> E["Interactive Shells<br/>(tmux sessions)"]
+    E --> F["Attack Execution<br/>(reconnaissance,<br/>exploitation,<br/>lateral movement)"]
+    F --> G["Knowledge Graph<br/>(Neo4j)"]
+    G --> C
+```
+
+### קליפות אינטראקטיביות ואינטגרציה כלים
+
+הבחנה מפתח מאוטומציה פשוטה יותר היא איך Decepticon מטפל בכלים אינטראקטיביים. כלים התקפיים אמיתיים כמו `msfconsole`, `sliver-client` ו-`evil-winrm` נופלים לתוך הנחיות אינטראקטיביות וצופים לפקודות המשך. במקום להתייחס לכל פקודה כמבודדת, Decepticon מריץ כל פקודה בתוך tmux sessions קבועות עם זיהוי הנחיה אוטומטי. כאשר כלי נכנס למצב אינטראקטיבי, הסוכן שולח פקודות המשך ללא צורך בעקיפות או הפעלות מחדש של session.
+
+### בידוד Sandbox
+
+פקודות רצות ברשת תפעולית ייעודית (`sandbox-net`), מבודדת מ-management plane (`decepticon-net`). LangGraph מתאם את ה-sandbox דרך Docker socket. עיצוב שתי-רשתות זה שומר את control plane מופרד מסביבת הביצוע, מפחית blast radius אם משהו הולך לא בסדר.
+
+### גרף ידע ושרשרות התקפה
+
+המערכת משתמשת ב-Neo4j לבניית גרף ידע של נכסים מגולים, אישורים וקשרים. גרף זה מוזן חזרה לאורכסטרטור, המאפשר לסוכן להנמק לגבי נתיבי התקפה: "מצאתי את האישורים האלה — אילו מערכות אוכל לגשת אליהן? מה הנתיב הקצר ביותר להיעד?"
+
+### תכנון וזרימת עבודה התקשרות
+
+Plan mode אופציונלי מאפשר למפעילים לדון ביעדים וליצור שבעה מסמכי תכנון לפני תחילת הביצוע. זה יעוץ; אורכסטרטור הביצוע בעל התוכנית התפעולית. Red mode מבצע התקפות; Blue mode תומך בחקירה הגנתית.
+
+## איך לנסות את זה
+
+Decepticon דורש Docker ו-Docker Compose v2. הוא רץ ב-macOS (Apple Silicon ו-Intel), Linux (amd64 ו-arm64) ו-Windows (native דרך PowerShell או דרך WSL2).
+
+**macOS / Linux / WSL2:**
+```bash
+curl -fsSL https://decepticon.red/install | bash
+decepticon onboard   # Interactive setup wizard
+decepticon           # Start services and CLI
+```
+
+**Windows (PowerShell):**
+```powershell
+irm https://decepticon.red/install.ps1 | iex
+decepticon onboard
+decepticon
+```
+
+המתקין מתחיל את ה-stack הליבה (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph וה-sandbox) ופותח terminal CLI. עומסי עבודה מומחים כמו BloodHound CE, Sliver C2 ו-Ghidra מתחילים לפי דרישה.
+
+בתוך ה-CLI, הקלד `/` לדפדוף בפקודות. פקודות מפתח כוללות `/help`, `/model` (בחר LLM), `/mode red` או `/mode blue`, `/plan` (כנס למצב תכנון) ו-`/sessions` (דפדף בשיחות שמורות). ה-README כולל [מדריך התחלה מהיר](docs/getting-started.md) ו-[הסבר setup מלא](docs/setup-guide.md).
+
+Decepticon יכול גם להיות בשימוש כספריית Python דרך pip (`pip install decepticon`) או להיות משולב עם Claude Code ו-Codex כשרת MCP.
+
+## למי זה מיועד (וגבולות)
+
+Decepticon מעוצב עבור אנשי מקצוע בתחום האבטחה המפעילים התקשרויות red team מורשות. זה דורש אישור מפורש של מפעיל של יעדים וכללי התקשרות לפני תחילת הביצוע. המערכת אינה סורק פגיעויות; היא אורכסטרטור עבור זרימות עבודה התקפה רב-שלביות.
+
+הפרויקט מפרסם תוצאות benchmark כנגד ה-XBOW validation-benchmarks suite: שיעור עבור 100% ב-Level 1 (קל), 98.0% ב-Level 2 (בינוני) ו-87.5% ב-Level 3 (קשה), לשיעור כולל של 98.08% על פני 104 אתגרים. [השוואה כנגד סוכני pentest AI אחרים](docs/benchmark-comparison.md) זמינה בתיעוד.
+
+מגבלות תלויות בהגדרה שלך. המערכת דורשת Docker וספק LLM מוגדר (דרך אשף onboard). כלים מומחים כמו Ghidra ו-BloodHound הם אופציונליים. מרחב העבודה web משוחרר כתמונת Docker בחינם מארח עצמי; יישום desktop בפיתוח.
+
+## קישורים
+
+- **Repository:** https://github.com/BitterSecurity/Decepticon
+- **Documentation:** https://docs.decepticon.red
+- **Project site:** https://decepticon.red
+- **Quick start:** ראה `docs/getting-started.md` ב-repository
+- **Engagement workflow:** ראה `docs/engagement-workflow.md` לפרטים על תכנון וביצוע
+

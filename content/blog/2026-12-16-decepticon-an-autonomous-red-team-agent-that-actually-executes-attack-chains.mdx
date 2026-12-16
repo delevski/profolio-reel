@@ -1,0 +1,97 @@
+---
+title: "Decepticon: An Autonomous Red Team Agent That Actually Executes Attack Chains"
+excerpt: "Decepticon automates security testing by running realistic attack workflows—reconnaissance, exploitation, lateral movement—inside an isolated sandbox, moving beyond simple vulnerability scanners."
+date: "2026-12-16"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-16-decepticon-an-autonomous-red-team-agent-that-actually-executes-attack-chains.webp"
+imageAlt: "Abstract illustration for: Decepticon: An Autonomous Red Team Agent That Actually Executes Attack Chains"
+coverKind: "generated"
+sourceHref: "https://github.com/BitterSecurity/Decepticon"
+---
+
+Autonomous red teaming has become a crowded space, but most projects in it follow a predictable pattern: run nmap, generate a report, declare victory. Decepticon, an open-source project with nearly 16,000 GitHub stars, takes a different approach. It's built to execute realistic attack chains the way a human adversary would—pivoting through systems, adapting to what it finds, chaining techniques together—rather than running isolated checks.
+
+The project is currently written in Python and available as both a CLI tool and a self-hosted web workspace. The team is actively porting the entire codebase to Rust and building desktop applications for Windows, Linux, and macOS.
+
+## Why it matters
+
+Security testing at scale has traditionally required either expensive manual engagements or automated scanners that miss context. Scanners excel at finding known issues but struggle with the multi-step reasoning required for real attacks: "If I can get credentials here, what can I access there? How do I move laterally? What's the path to the objective?"
+
+Decepticon addresses this by treating red teaming as an orchestration problem. Every engagement starts with an operator-approved target and rules of engagement. The system then pursues objectives through whatever attack path opens up, making decisions about which techniques to try next based on what it discovers. This matters because it mirrors how actual adversaries work—they adapt, they chain techniques, they don't just run a checklist.
+
+The project also emphasizes isolation and safety. All commands execute inside a Kali Linux sandbox on a dedicated operational network, separate from the management plane. This containment model reduces risk when testing autonomous agents that might make unexpected moves.
+
+## How it works
+
+Decepticon operates as a multi-layered system combining an LLM-driven agent orchestrator, persistent interactive shells, and a sandboxed execution environment.
+
+```mermaid
+flowchart TD
+    A["Operator Input<br/>(Target + RoE)"] --> B["Plan Mode<br/>(Optional)"]
+    B --> C["Execution Orchestrator<br/>(LangGraph)"]
+    A --> C
+    C --> D["Sandbox<br/>(Kali Linux)"]
+    D --> E["Interactive Shells<br/>(tmux sessions)"]
+    E --> F["Attack Execution<br/>(reconnaissance,<br/>exploitation,<br/>lateral movement)"]
+    F --> G["Knowledge Graph<br/>(Neo4j)"]
+    G --> C
+```
+
+### Interactive shells and tool integration
+
+A key distinction from simpler automation is how Decepticon handles interactive tools. Real offensive tools like `msfconsole`, `sliver-client`, and `evil-winrm` drop into interactive prompts and expect follow-up commands. Rather than treating each command as isolated, Decepticon runs every command inside persistent tmux sessions with automatic prompt detection. When a tool enters an interactive state, the agent sends follow-up commands without requiring workarounds or session restarts.
+
+### Sandbox isolation
+
+Commands run on a dedicated operational network (`sandbox-net`), isolated from the management plane (`decepticon-net`). LangGraph orchestrates the sandbox via the Docker socket. This two-network design keeps the control plane separate from the execution environment, reducing blast radius if something goes wrong.
+
+### Knowledge graph and attack chains
+
+The system uses Neo4j to build a knowledge graph of discovered assets, credentials, and relationships. This graph feeds back into the orchestrator, allowing the agent to reason about attack paths: "I found these credentials—what systems can I access with them? What's the shortest path to the objective?"
+
+### Planning and engagement workflow
+
+An optional Plan mode lets operators discuss objectives and generate seven planning documents before execution begins. This is advisory; the execution orchestrator owns the operational plan. Red mode executes attacks; Blue mode supports defensive investigation.
+
+## How to try it
+
+Decepticon requires Docker and Docker Compose v2. It runs on macOS (Apple Silicon and Intel), Linux (amd64 and arm64), and Windows (native via PowerShell or via WSL2).
+
+**macOS / Linux / WSL2:**
+```bash
+curl -fsSL https://decepticon.red/install | bash
+decepticon onboard   # Interactive setup wizard
+decepticon           # Start services and CLI
+```
+
+**Windows (PowerShell):**
+```powershell
+irm https://decepticon.red/install.ps1 | iex
+decepticon onboard
+decepticon
+```
+
+The installer starts the core stack (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and opens a terminal CLI. Specialist workloads like BloodHound CE, Sliver C2, and Ghidra start on demand.
+
+Inside the CLI, type `/` to browse commands. Key commands include `/help`, `/model` (choose LLM), `/mode red` or `/mode blue`, `/plan` (enter planning mode), and `/sessions` (browse saved conversations). The README includes a [quick start guide](docs/getting-started.md) and [full setup walkthrough](docs/setup-guide.md).
+
+Decepticon can also be used as a Python library via pip (`pip install decepticon`) or integrated with Claude Code and Codex as an MCP server.
+
+## Who it's for (and limits)
+
+Decepticon is designed for security professionals running authorized red team engagements. It requires explicit operator approval of targets and rules of engagement before execution begins. The system is not a vulnerability scanner; it's an orchestrator for multi-step attack workflows.
+
+The project publishes benchmark results against the XBOW validation-benchmarks suite: 100% pass rate on Level 1 (easy), 98.0% on Level 2 (medium), and 87.5% on Level 3 (hard), for an overall 98.08% pass rate across 104 challenges. A [comparison against other AI pentest agents](docs/benchmark-comparison.md) is available in the documentation.
+
+Limitations depend on your setup. The system requires Docker and a configured LLM provider (via the onboard wizard). Specialist tools like Ghidra and BloodHound are optional. The web workspace is being released as a free self-hosted Docker image; a desktop app is in development.
+
+## Links
+
+- **Repository:** https://github.com/BitterSecurity/Decepticon
+- **Documentation:** https://docs.decepticon.red
+- **Project site:** https://decepticon.red
+- **Quick start:** See `docs/getting-started.md` in the repository
+- **Engagement workflow:** See `docs/engagement-workflow.md` for details on planning and execution
+
