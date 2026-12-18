@@ -1,42 +1,54 @@
 [
   {
-    "id": "2026-12-17-github-1",
+    "id": "2026-12-18-github-1",
     "title": "openai/plugins",
     "source": "GitHub",
     "description": {
-      "en": "OpenAI Plugins enable ChatGPT to connect with external tools and services, extending its capabilities beyond text generation. Developers can build custom integrations to add real-world functionality to AI applications.",
-      "he": "תוסף OpenAI מאפשר ל-ChatGPT להתחבר לכלים וסביבות חיצוניות. מפתחים יכולים ליצור אינטגרציות מותאמות כדי להוסיף יכולויות חדשות לאפליקציות AI."
+      "en": "OpenAI Plugins",
+      "he": "טרנד חדש: openai/plugins. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/openai/plugins",
-    "stars": 10650,
+    "stars": 11749,
     "imageUrl": "https://opengraph.githubassets.com/1/openai/plugins"
   },
   {
-    "id": "2026-12-17-github-2",
-    "title": "heygen-com/hyperframes",
-    "source": "GitHub",
-    "description": {
-      "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "he": "טרנד חדש: heygen-com/hyperframes. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/heygen-com/hyperframes",
-    "stars": 109336,
-    "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes"
-  },
-  {
-    "id": "2026-12-17-github-3",
+    "id": "2026-12-18-github-2",
     "title": "shanraisshan/claude-code-best-practice",
     "source": "GitHub",
     "description": {
-      "en": "This guide teaches best practices for using Claude Code effectively, progressing from simple scripting to building autonomous AI agents. It provides structured learning for developers wanting to master agentic engineering patterns.",
-      "he": "מדריך זה מלמד איך להשתמש ב-Claude Code בצורה נכונה, מקוד פשוט ועד לבניית סוכנים אוטונומיים. זה עוזר למפתחים ללמוד דפוסים מתקדמים של AI."
+      "en": "A guide for writing production-grade code with Claude, moving from casual prompting to structured agentic engineering practices. Learn best practices for building reliable AI-assisted applications.",
+      "he": "מדריך לכתיבת קוד איכותי עם Claude, מעבר מהנדסה אקראית לגישה מובנית. למדו כיצד לבנות יישומים עם AI בצורה אמינה."
     },
     "href": "https://github.com/shanraisshan/claude-code-best-practice",
-    "stars": 71859,
+    "stars": 73012,
     "imageUrl": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice"
   },
   {
-    "id": "2026-12-17-github-4",
+    "id": "2026-12-18-github-3",
+    "title": "google-gemini/gemini-skills",
+    "source": "GitHub",
+    "description": {
+      "en": "Google's official skills library for the Gemini API, enabling developers to build powerful agent interactions and extend model capabilities. Essential toolkit for Gemini-powered applications.",
+      "he": "ספריית כלים רשמית של Google לממשק Gemini, המאפשרת בניית סוכנים חכמים. כלים חיוניים לאפליקציות מבוססות Gemini."
+    },
+    "href": "https://github.com/google-gemini/gemini-skills",
+    "stars": 6289,
+    "imageUrl": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills"
+  },
+  {
+    "id": "2026-12-18-github-4",
+    "title": "Zaneris/passenger",
+    "source": "GitHub",
+    "description": {
+      "en": "An open-source IDE for .NET development with built-in AI coding agent support, featuring debugging, profiling, and hot reload capabilities across Windows, macOS, and Linux. Bridges traditional development tools with AI assistance.",
+      "he": "סביבת פיתוח חינמית ל-.NET עם תמיכה בסוכנים AI, כולל ניפוי שגיאות וכלים לניתוח ביצועים. מחבר כלים קלאסיים עם AI."
+    },
+    "href": "https://github.com/Zaneris/passenger",
+    "stars": 2267,
+    "imageUrl": "https://opengraph.githubassets.com/1/Zaneris/passenger"
+  },
+  {
+    "id": "2026-12-18-github-5",
     "title": "BitterSecurity/Decepticon",
     "source": "GitHub",
     "description": {
@@ -44,79 +56,67 @@
       "he": "טרנד חדש: BitterSecurity/Decepticon. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 18512,
+    "stars": 19592,
     "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon"
   },
   {
-    "id": "2026-12-17-github-5",
-    "title": "jamwithai/production-agentic-rag-course",
-    "source": "GitHub",
-    "description": {
-      "en": "Trending GitHub repository",
-      "he": "טרנד חדש: jamwithai/production-agentic-rag-course. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/jamwithai/production-agentic-rag-course",
-    "stars": 11108,
-    "imageUrl": "https://opengraph.githubassets.com/1/jamwithai/production-agentic-rag-course"
-  },
-  {
-    "id": "2026-12-17-huggingface-6",
+    "id": "2026-12-18-huggingface-6",
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "source": "Hugging Face",
     "description": {
-      "en": "DeepSeek-V4.1-Flash is a lightweight multimodal model handling images and text efficiently. It offers fast inference speeds suitable for production applications requiring real-time performance.",
-      "he": "DeepSeek-V4.1-Flash היא מודל קל שמעבד תמונות וטקסט בעת ובעונה אחת. היא מהירה ומתאימה לאפליקציות שצריכות תשובות מיידיות."
+      "en": "DeepSeek's latest multimodal model combining image and text understanding with strong performance metrics. Gaining traction with 66K+ downloads for practical AI applications.",
+      "he": "מודל מולטימודאלי חדש של DeepSeek המשלב הבנת תמונות וטקסט. מקבל פופולריות בקרב משתמשים לאפליקציות מעשיות."
     },
     "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "stars": 3404,
+    "stars": 3713,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
   },
   {
-    "id": "2026-12-17-huggingface-7",
+    "id": "2026-12-18-huggingface-7",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10270, downloads: 355962.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10524, downloads: 378565.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 10270,
+    "stars": 10524,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-17-huggingface-8",
-    "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "id": "2026-12-18-huggingface-8",
+    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "This quantized version of Qwen4-35B offers high download popularity with optimized performance for local deployment. It balances model capability with reduced computational requirements for edge devices.",
-      "he": "גרסה מותאמת של Qwen4-35B שמורידים הרבה מפתחים. היא עובדת טוב על מחשבים חלשים יותר ועדיין שומרת על איכות טובה."
+      "en": "Mistral's new NemoChonk model offering efficient 95B parameter performance for edge deployment and resource-constrained environments. Represents the trend toward smaller, faster models.",
+      "he": "מודל חדש של Mistral עם 95 מיליארד פרמטרים המותאם לסביבות בעלות משאבים מוגבלים. מייצג מגמה של מודלים קטנים ויעילים."
     },
-    "href": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "stars": 4105,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.png"
+    "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "stars": 1138,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png"
   },
   {
-    "id": "2026-12-17-huggingface-9",
+    "id": "2026-12-18-huggingface-9",
     "title": "ACE-Music/ACE-Music-V1-Flash",
     "source": "Hugging Face",
     "description": {
-      "en": "ACE-Music-V1-Flash converts text descriptions into audio, enabling AI-powered music generation workflows. This text-to-audio model opens new possibilities for content creators and developers building audio applications.",
-      "he": "ACE-Music-V1-Flash הופכת טקסט לנגינה וקול. זה מאפשר ליוצרים ולמפתחים ליצור מוזיקה באמצעות AI."
+      "en": "ACE-Music brings text-to-audio generation to the mainstream with a lightweight Flash model. Opens new possibilities for AI-generated music and sound design in applications.",
+      "he": "ACE-Music מביא יצירת אודיו מטקסט לשימוש מעשי עם מודל קל. פותח אפשרויות חדשות ליצירת מוזיקה עם AI."
     },
     "href": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "stars": 1026,
+    "stars": 1115,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png"
   },
   {
-    "id": "2026-12-17-huggingface-10",
+    "id": "2026-12-18-huggingface-10",
     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "source": "Hugging Face",
     "description": {
-      "en": "This optimized Qwen4 variant uses advanced quantization techniques to reduce model size while maintaining performance. Its high download count reflects strong developer adoption for efficient local inference.",
-      "he": "גרסה משופרת של Qwen4 שמשתמשת בטכניקות חכמות להקטנת גודל. מפתחים מורידים אותה הרבה כי היא עובדת טוב ומהירה."
+      "en": "An optimized GGUF quantization of Qwen4-35B achieving massive adoption with 5.4M+ downloads. Demonstrates demand for efficient, locally-runnable multimodal models.",
+      "he": "גרסה מותאמת של Qwen4-35B עם 5.4 מיליון הורדות. מראה ביקוש גדול למודלים יעילים שניתן להריץ בעמדה."
     },
     "href": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "stars": 2399,
+    "stars": 2483,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png"
   }
 ]
