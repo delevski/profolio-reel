@@ -1,0 +1,166 @@
+---
+title: "Unity Catalog: An Open Standard for Governing Data and AI Assets Across Platforms"
+excerpt: "Unity Catalog is an open-source, multimodal catalog platform designed to unify governance, discovery, and security of data and AI assets across different tools and engines—now a Linux Foundation sandbox project with backing from major cloud and data companies."
+date: "2026-12-19"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-19-unity-catalog-an-open-standard-for-governing-data-and-ai-assets-across-platforms.webp"
+imageAlt: "Abstract illustration for: Unity Catalog: An Open Standard for Governing Data and AI Assets Across Platforms"
+coverKind: "generated"
+sourceHref: "https://github.com/unitycatalog/unitycatalog"
+---
+
+Data governance at scale remains fragmented. Organizations typically maintain separate catalogs for tables, files, models, and AI agents, each with its own access controls, metadata standards, and discovery mechanisms. Unity Catalog addresses this by providing a single, open standard for cataloging and governing all these asset types in one place.
+
+The project is written in Java and currently sits at over 4,100 GitHub stars. It's backed by a substantial ecosystem including AWS, Google Cloud, Microsoft Azure, Databricks partners like Confluent and dbt Labs, and open-source projects like DuckDB, LanceDB, and LangChain. The Linux Foundation's LF AI & Data Foundation hosts it as a sandbox project.
+
+## Why it matters
+
+Data governance typically requires multiple tools: a metastore for tables, a model registry for ML models, a knowledge base for documentation, and separate access control systems. This fragmentation creates several problems. Teams spend time mapping between systems. Governance policies become inconsistent. Discovery is scattered across platforms. And when regulations require audit trails or access controls, enforcement becomes complex across disconnected systems.
+
+Unity Catalog proposes a unified approach. Rather than building yet another proprietary system, it defines an open standard—with an OpenAPI specification and Apache 2.0 licensed implementation—that can work across different compute engines and storage formats. The platform is compatible with Apache Hive's metastore API and Apache Iceberg's REST catalog API, meaning existing tools can integrate without complete rewrites.
+
+The scope extends beyond traditional data assets. Unity Catalog handles tables, files, functions, AI models, unstructured assets, and agents. This breadth matters because modern data organizations need to govern all these things together—a model is only useful if you know which tables trained it and who can access it.
+
+## How it works
+
+### Core architecture
+
+Unity Catalog operates as a centralized governance layer that sits between data consumers (analysts, ML engineers, applications) and the actual data storage and compute engines. It doesn't move or store data itself; instead, it maintains metadata, access policies, and lineage information.
+
+```mermaid
+flowchart TD
+    A["Data Consumers<br/>CLI, UI, APIs, Agents"] -->|"Query metadata"| B["Unity Catalog Server<br/>REST API + OpenAPI"]
+    B -->|"Enforce access control"| C["Governance Layer<br/>Audit, Security, Policies"]
+    C -->|"Read metadata"| D["Storage Formats<br/>Delta Lake, Iceberg, Hudi, Parquet, CSV, JSON"]
+    E["Compute Engines<br/>DuckDB, Spark, Daft, etc."] -->|"Query via UC APIs"| B
+    B -->|"Resolve tables/assets"| D
+    F["Unity Ontology<br/>Pages, Snippets, Domains"] -->|"Provide context"| B
+```
+
+### Multimodal support
+
+The platform supports multiple storage formats through extensible connectors. Delta Lake, Apache Iceberg, and Apache Hudi are supported via UniForm. Parquet, JSON, and CSV are also handled. This format-agnostic approach means organizations don't need to standardize on a single storage layer to use Unity Catalog.
+
+Compute engine compatibility works similarly. DuckDB, Apache Spark, and other engines can query tables cataloged in Unity Catalog through its open APIs. The catalog acts as a contract layer—engines implement support for the UC API rather than each needing custom integrations with every storage system.
+
+### Unity Ontology (prototype)
+
+A prototype of Unity Ontology is available on the `ontology` branch and is planned for the 1.0 release. This layer adds semantic meaning on top of raw metadata.
+
+**Pages** are curated, governed definitions of business concepts—think "Customer" or "Revenue." They support a draft/publish workflow and can be mapped to specific tables and columns. **Typed Pages** extend this by modeling classes, properties, and relationships with RDF/OWL interchange formats.
+
+**Snippets** capture learned knowledge synced from wikis, glossaries, and Markdown folders via Python connectors. These are replaceable on each sync and can be promoted into curated Pages.
+
+**Domains** organize Pages using tags and provide an interactive graph UI. Access control is built in—when an agent or user queries the ontology, results are filtered based on their permissions to read the underlying Unity Catalog tables.
+
+The ontology exposes an MCP (Model Context Protocol) endpoint at `/api/2.1/unity-catalog/mcp/ontology`, making it accessible to AI agents. Available operations include ontology search, asset information retrieval, domain listing, page creation, and feedback submission.
+
+## How to try it
+
+### Quick start
+
+The project includes a quickstart guide. Prerequisites are:
+
+- Clone the repository
+- JDK 17 or later (versions 17, 21, and 25 are tested)
+- Compile with `build/sbt package`
+
+Start the UC server:
+
+```sh
+bin/start-uc-server
+```
+
+In another terminal, list tables:
+
+```sh
+bin/uc table list --catalog unity --schema default
+```
+
+Get metadata for a specific table:
+
+```sh
+bin/uc table get --full_name unity.default.numbers
+```
+
+Read table contents (for Delta tables):
+
+```sh
+bin/uc table read --full_name unity.default.numbers
+```
+
+### Using DuckDB
+
+If you have DuckDB 1.0 installed, you can query Unity Catalog tables through DuckDB. Start DuckDB and load the extensions:
+
+```sql
+install uc_catalog from core_nightly;
+load uc_catalog;
+install delta;
+load delta;
+```
+
+Create a secret to connect to UC:
+
+```sql
+CREATE SECRET (
+      TYPE UC,
+      TOKEN 'not-used',
+      ENDPOINT 'http://127.0.0.1:8080',
+      AWS_REGION 'us-east-2'
+ );
+```
+
+Attach the catalog:
+
+```sql
+ATTACH 'unity' AS unity (TYPE UC_CATALOG);
+```
+
+Then query:
+
+```sql
+SELECT * from unity.default.numbers;
+```
+
+### Web UI
+
+A web UI is available. Prerequisites are Node.js and Bun. From the `ui` directory:
+
+```
+bun install
+bun run start
+```
+
+For more details on CLI usage, deployment, and building, check the README's sections on CLI tutorial, deployment, and building Unity Catalog.
+
+### Docker option
+
+The project also supports Docker Compose for easier setup. See the Docker Compose documentation in the repository for details.
+
+## Who it's for (and limits)
+
+Unity Catalog is designed for organizations that:
+
+- Manage data across multiple storage formats and compute engines
+- Need unified governance and audit trails for compliance
+- Want to build AI agents that need access to governed data and business context
+- Are already using or considering Apache Iceberg, Delta Lake, or similar open formats
+
+The ecosystem backing suggests it's particularly relevant for teams using Databricks, dbt, DuckDB, or cloud platforms like AWS and Google Cloud, though the open standard means it can work with other tools.
+
+**Current state:** The APIs are explicitly noted as evolving and should not be assumed stable. Unity Ontology is a prototype on a separate branch, coming in version 1.0. This is not yet a production-hardened system, though the backing from major companies suggests serious development momentum.
+
+The project does not replace specialized tools entirely—it's a governance and discovery layer, not a data warehouse or ML platform. Organizations still need actual compute engines and storage systems; Unity Catalog coordinates and secures access to them.
+
+## Links
+
+- **Repository:** https://github.com/unitycatalog/unitycatalog
+- **REST API documentation:** https://unitycatalog.io/docs/api/
+- **Roadmap:** See `roadmap.md` in the repository
+- **Deployment guide:** See `docs/server/deployment.md`
+- **CLI usage:** See `docs/usage/cli.md`
+- **Unity Ontology guide:** Available on the `ontology` branch at `docs/usage/ontology.md`
+

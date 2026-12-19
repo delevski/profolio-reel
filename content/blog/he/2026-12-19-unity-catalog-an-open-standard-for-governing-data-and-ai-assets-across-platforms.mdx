@@ -1,0 +1,158 @@
+---
+title: "Unity Catalog: תקן פתוח לשלוט בנכסי נתונים ו-AI בפלטפורמות שונות"
+excerpt: "Unity Catalog היא פלטפורמת קטלוג קוד פתוח ורב-מודלית שנועדה לאיחוד שלוט, גילוי וביטחון של נכסי נתונים ו-AI בכלים ומנועים שונים—כעת פרויקט sandbox של Linux Foundation עם תמיכה מחברות ענן ונתונים גדולות."
+---
+
+ניהול נתונים בקנה מידה גדול נשאר מפוצל. ארגונים בדרך כלל שומרים קטלוגים נפרדים לטבלאות, קבצים, מודלים וסוכנים AI, כל אחד עם בקרות גישה משלו, תקנים של מטא-דטה ומנגנוני גילוי. Unity Catalog פותר זאת על ידי הצעת תקן פתוח יחיד לקטלוגיזציה ושלוט בכל סוגי הנכסים הללו במקום אחד.
+
+הפרויקט כתוב ב-Java ויש לו כרגע יותר מ-4,100 כוכבים ב-GitHub. הוא נתמך על ידי אקוסיסטם משמעותי הכולל AWS, Google Cloud, Microsoft Azure, שותפי Databricks כמו Confluent ו-dbt Labs, ופרויקטים קוד פתוח כמו DuckDB, LanceDB ו-LangChain. ה-Linux Foundation's LF AI & Data Foundation מארח אותו כפרויקט sandbox.
+
+## למה זה חשוב
+
+ניהול נתונים בדרך כלל דורש כלים מרובים: metastore לטבלאות, model registry למודלים של ML, בסיס ידע לתיעוד, ומערכות בקרת גישה נפרדות. פיצול זה יוצר כמה בעיות. צוותים מבלים זמן במיפוי בין מערכות. מדיניות שלוט הופכת לבלתי עקבית. גילוי מפוזר על פלטפורמות. וכאשר תקנות דורשות שיוך ביקורת או בקרות גישה, אכיפה הופכת למורכבת בין מערכות מנותקות.
+
+Unity Catalog מציע גישה מאוחדת. במקום לבנות עוד מערכת קנייני, היא מגדירה תקן פתוח—עם מפרט OpenAPI ויישום בעל רישיון Apache 2.0—שיכול לעבוד בין מנועי חישוב וקבצי אחסון שונים. הפלטפורמה תואמת את ה-API של metastore של Apache Hive ו-REST catalog API של Apache Iceberg, כלומר כלים קיימים יכולים להשתלב ללא כתיבה מחדש מלאה.
+
+ההיקף משתרע מעבר לנכסי נתונים מסורתיים. Unity Catalog מטפל בטבלאות, קבצים, פונקציות, מודלים AI, נכסים לא מובנים וסוכנים. הרוחב הזה חשוב כי ארגוני נתונים מודרניים צריכים לשלוט בכל הדברים הללו ביחד—מודל שימושי רק אם אתה יודע אילו טבלאות אימנו אותו ומי יכול לגשת אליו.
+
+## איך זה עובד
+
+### ארכיטקטורה ליבה
+
+Unity Catalog פועל כשכבת שלוט מרכזית שיושבת בין צרכני נתונים (אנליסטים, מהנדסי ML, יישומים) לבין מנועי אחסון וחישוב בפועל. היא לא מעבירה או שומרת נתונים בעצמה; במקום זאת, היא שומרת מטא-דטה, מדיניות גישה ומידע על lineage.
+
+```mermaid
+flowchart TD
+    A["Data Consumers<br/>CLI, UI, APIs, Agents"] -->|"Query metadata"| B["Unity Catalog Server<br/>REST API + OpenAPI"]
+    B -->|"Enforce access control"| C["Governance Layer<br/>Audit, Security, Policies"]
+    C -->|"Read metadata"| D["Storage Formats<br/>Delta Lake, Iceberg, Hudi, Parquet, CSV, JSON"]
+    E["Compute Engines<br/>DuckDB, Spark, Daft, etc."] -->|"Query via UC APIs"| B
+    B -->|"Resolve tables/assets"| D
+    F["Unity Ontology<br/>Pages, Snippets, Domains"] -->|"Provide context"| B
+```
+
+### תמיכה רב-מודלית
+
+הפלטפורמה תומכת בקבצי אחסון מרובים דרך מחברים הרחבים. Delta Lake, Apache Iceberg ו-Apache Hudi נתמכים דרך UniForm. Parquet, JSON ו-CSV גם מטופלים. גישה זו שאינה תלויה בפורמט פירושה שארגונים לא צריכים לתקנן שכבת אחסון יחידה כדי להשתמש ב-Unity Catalog.
+
+תאימות מנוע חישוב עובדת בדומה. DuckDB, Apache Spark וכלים אחרים יכולים לשאול טבלאות שקטלוגיות ב-Unity Catalog דרך ה-API הפתוח שלה. הקטלוג פועל כשכבת חוזה—מנועים מיישמים תמיכה ל-UC API במקום שכל אחד צריך אינטגרציות מותאמות אישית עם כל מערכת אחסון.
+
+### Unity Ontology (prototype)
+
+prototype של Unity Ontology זמין בענף `ontology` ומתוכנן ל-release 1.0.
+
+**Pages** הן הגדרות מנוהלות וממשלתיות של קונספטים עסקיים—חשוב "Customer" או "Revenue". הם תומכים בזרימת עבודה של draft/publish ויכולים להיות ממופים לטבלאות וטורים ספציפיים. **Typed Pages** מרחיבים זאת על ידי מודלינג של מחלקות, תכונות וקשרים עם פורמטי RDF/OWL.
+
+**Snippets** לוכדים ידע שנלמד מסונכרן מ-wikis, glossaries ותיקיות Markdown דרך מחברים Python. אלה ניתנים להחלפה בכל סנכרון ויכולים להיות מקודמים לתוך Pages מנוהלות.
+
+**Domains** מארגנים Pages באמצעות tags ומספקים ממשק גרף אינטראקטיבי. בקרת גישה מובנית—כאשר סוכן או משתמש שואל את ה-ontology, התוצאות מסוננות בהתאם להרשאות שלהם לקרוא את טבלאות Unity Catalog הבסיסיות.
+
+ה-ontology חושף נקודת קצה MCP (Model Context Protocol) ב-`/api/2.1/unity-catalog/mcp/ontology`, מה שהופך אותה לנגישה לסוכנים AI. הפעולות הזמינות כוללות חיפוש ontology, אחזור מידע על נכסים, רישום דומיינים, יצירת pages ושליחת משוב.
+
+## איך לנסות זאת
+
+### התחלה מהירה
+
+הפרויקט כולל מדריך quickstart. התנאים המוקדמים הם:
+
+- Clone את המאגר
+- JDK 17 או מאוחר יותר (גרסאות 17, 21 ו-25 נבדקות)
+- Compile עם `build/sbt package`
+
+התחל את שרת UC:
+
+```sh
+bin/start-uc-server
+```
+
+בטרמינל אחר, רשום טבלאות:
+
+```sh
+bin/uc table list --catalog unity --schema default
+```
+
+קבל מטא-דטה לטבלה ספציפית:
+
+```sh
+bin/uc table get --full_name unity.default.numbers
+```
+
+קרא תוכן טבלה (לטבלאות Delta):
+
+```sh
+bin/uc table read --full_name unity.default.numbers
+```
+
+### שימוש ב-DuckDB
+
+אם יש לך DuckDB 1.0 מותקן, אתה יכול לשאול טבלאות Unity Catalog דרך DuckDB. התחל DuckDB וטען את ההרחבות:
+
+```sql
+install uc_catalog from core_nightly;
+load uc_catalog;
+install delta;
+load delta;
+```
+
+צור סוד כדי להתחבר ל-UC:
+
+```sql
+CREATE SECRET (
+      TYPE UC,
+      TOKEN 'not-used',
+      ENDPOINT 'http://127.0.0.1:8080',
+      AWS_REGION 'us-east-2'
+ );
+```
+
+צרף את הקטלוג:
+
+```sql
+ATTACH 'unity' AS unity (TYPE UC_CATALOG);
+```
+
+ואז שאל:
+
+```sql
+SELECT * from unity.default.numbers;
+```
+
+### Web UI
+
+ממשק web זמין. התנאים המוקדמים הם Node.js ו-Bun. מתוך ספריית `ui`:
+
+```
+bun install
+bun run start
+```
+
+לפרטים נוספים על שימוש ב-CLI, פריסה ובנייה, בדוק את הסעיפים של README על CLI tutorial, deployment ובנייה של Unity Catalog.
+
+### אפשרות Docker
+
+הפרויקט תומך גם ב-Docker Compose להגדרה קלה יותר. ראה את תיעוד Docker Compose במאגר לפרטים.
+
+## למי זה מיועד (וגבולות)
+
+Unity Catalog מעוצב לארגונים ש:
+
+- מנהלים נתונים בפורמטי אחסון ומנועי חישוב מרובים
+- צריכים שלוט מאוחד ושיוך ביקורת לציות
+- רוצים לבנות סוכנים AI שצריכים גישה לנתונים מנוהלים והקשר עסקי
+- כבר משתמשים או שוקלים Apache Iceberg, Delta Lake או פורמטים פתוחים דומים
+
+האקוסיסטם התומך מציע שזה רלוונטי במיוחד לצוותים המשתמשים ב-Databricks, dbt, DuckDB או פלטפורמות ענן כמו AWS ו-Google Cloud, אם כי התקן הפתוח פירושו שהוא יכול לעבוד עם כלים אחרים.
+
+**מצב נוכחי:** ה-APIs מסומנים במפורש כמתפתחים ולא צריכים להיות יציבים. Unity Ontology היא prototype בענף נפרד, מגיעה בגרסה 1.0. זה עדיין לא מערכת מוקשחת לייצור, אם כי התמיכה מחברות גדולות מציעה מומנטום פיתוח רציני.
+
+הפרויקט לא מחליף כלים מיוחדים לחלוטין—זו שכבת שלוט וגילוי, לא מחסן נתונים או פלטפורמת ML. ארגונים עדיין צריכים מנועי חישוב וממערכות אחסון בפועל; Unity Catalog מתאם ומאבטח גישה אליהם.
+
+## קישורים
+
+- **Repository:** https://github.com/unitycatalog/unitycatalog
+- **REST API documentation:** https://unitycatalog.io/docs/api/
+- **Roadmap:** ראה `roadmap.md` במאגר
+- **Deployment guide:** ראה `docs/server/deployment.md`
+- **CLI usage:** ראה `docs/usage/cli.md`
+- **Unity Ontology guide:** זמין בענף `ontology` ב-`docs/usage/ontology.md`
+
