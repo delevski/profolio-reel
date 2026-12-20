@@ -1,0 +1,98 @@
+---
+title: "Agentic Awesome Skills: A Library of 3,800+ Reusable Tasks for AI Agents"
+excerpt: "A community-maintained catalog of structured skills lets AI agents like Claude and Gemini handle repeatable workflows—from code review to database planning—without reinventing the wheel each time."
+date: "2026-12-20"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-20-agentic-awesome-skills-a-library-of-3-800-reusable-tasks-for-ai-agents.webp"
+imageAlt: "Abstract illustration for: Agentic Awesome Skills: A Library of 3,800+ Reusable Tasks for AI Agents"
+coverKind: "generated"
+sourceHref: "https://github.com/sickn33/agentic-awesome-skills"
+---
+
+Agentic Awesome Skills (AAS) is a Python library that centralizes how AI agents approach common tasks. Instead of agents generating solutions from scratch, they can reference a curated skill—a structured guide in markdown—that describes how to handle everything from pull request review to accessibility audits. With over 3,800 skills and support for platforms including Claude, Gemini, GitHub Copilot, and Cursor, the project addresses a practical problem: agents need consistency and repeatability.
+
+## Why it matters
+
+AI agents excel at reasoning through novel problems, but many real-world workflows are repetitive. A database migration follows patterns. A security audit has standard steps. A code review checks predictable concerns. Rather than have each agent rediscover these patterns, AAS provides a shared vocabulary—a skill library that agents can discover, select, and apply.
+
+The scale matters. With 3,873 skills indexed and browsable, the library covers enough ground that most common development and planning tasks have a documented approach. This reduces hallucination risk (agents following a written guide rather than improvising) and speeds up agent execution (no time spent reasoning about methodology).
+
+The project is also explicitly community-run and unaffiliated with any single company, which shapes its governance. Skills are licensed under CC BY 4.0 for original writing, with MIT covering the core code. Third-party imported skills retain their original terms.
+
+## How it works
+
+### Skills as structured guides
+
+Each skill is a markdown file (`SKILL.md`) that teaches an agent how to approach a task. The README doesn't detail the internal structure of individual skills, but the concept is straightforward: a skill encodes a repeatable workflow that an agent can follow, adapt, and apply to different contexts.
+
+### Discovery and selection
+
+AAS Core, the agent-first interface, allows agents to browse the catalog locally, compare skills, and select which ones to install. The system supports local catalog inspection and agent-owned selection—meaning the agent can decide which skills fit its current task rather than having all 3,800+ loaded at once.
+
+### Multi-platform integration
+
+The library works across multiple AI platforms and tools:
+
+- **Chat interfaces**: Codex and ChatGPT via plugin
+- **Code editors**: Claude Code, Cursor, GitHub Copilot
+- **CLI tools**: Gemini CLI, Autohand Code, OpenCode
+- **Specialized agents**: Kiro, Orca, Capy, T3 Code, and others
+
+Each platform has its own integration path documented in the repository. Some use MCP (Model Context Protocol) for local setup; others integrate via plugins or direct API calls.
+
+### Architecture overview
+
+```mermaid
+flowchart TD
+    A["Skill Catalog<br/>3,873+ .md files"] --> B["AAS Core<br/>Local discovery & selection"]
+    B --> C["Agent chooses<br/>relevant skills"]
+    C --> D["Skill applied to<br/>current task"]
+    D --> E["Repeatable workflow<br/>executed"]
+    F["Multiple platforms<br/>Claude, Gemini, Copilot, etc."] -.-> B
+    F -.-> D
+```
+
+### Release and stability
+
+The current release is V22.8.0. AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview. The README notes that apply and recovery features remain experimental. GitHub Releases include AAS Core and its catalog; users can prepare a release checkout to run Core locally. The project tracks the `main` branch in this README, with unreleased features documented in the CHANGELOG.
+
+## How to try it
+
+For detailed installation steps, check the [GitHub repository README](https://github.com/sickn33/agentic-awesome-skills) and the [getting-started guide](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/getting-started.md).
+
+**Quick paths:**
+
+- **Browse online**: Visit [aaskills.tech/core/](https://aaskills.tech/core/) to explore skills by topic or see the [full catalog on GitHub](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md).
+- **ChatGPT/Codex**: Install the [AAS Core plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d602f74819183e75f3190913fd3) to find and compare skills without leaving chat.
+- **Local setup**: Prepare a release checkout from [GitHub Releases](https://github.github.com/sickn33/agentic-awesome-skills/releases/latest) to run AAS Core locally with MCP. The [AAS Core preview guide](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/aas-core.md) covers local setup and trust boundaries.
+- **Individual skills**: Install specific skills using GitHub CLI and pin them to a release.
+- **Platform-specific guides**: See documentation for [Claude Code](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/claude-code-skills.md), [Cursor](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/cursor-skills.md), [Gemini CLI](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/gemini-cli-skills.md), and [Kiro](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/kiro-integration.md).
+
+## Who it's for (and limits)
+
+**Best suited for:**
+
+- Teams using AI agents for code review, planning, or documentation tasks
+- Developers who want repeatable, consistent agent workflows
+- Organizations building internal agent tools and needing a skill foundation
+- Researchers studying agentic systems (the project welcomes academic use and citation)
+
+**Considerations:**
+
+- The library is most useful when your tasks align with existing skills. Custom workflows may still require custom skill creation.
+- AAS Core is designed for local discovery and selection, but the README emphasizes checking trust boundaries when running locally—especially with experimental features like apply and recovery.
+- The project is community-maintained, so skill quality and coverage depend on contributions. Popular domains likely have more skills than niche areas.
+- npm publication of `aas_core` is permanently disabled, so installation follows GitHub release or platform-specific paths rather than npm.
+
+## Links
+
+- **Repository**: https://github.com/sickn33/agentic-awesome-skills
+- **Official site**: https://aaskills.tech/
+- **Workbench**: https://aaskills.tech/workbench/
+- **Catalog browser**: https://aaskills.tech/core/
+- **Getting started**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/getting-started.md
+- **AAS Core guide**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/aas-core.md
+- **Research & citations**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/research/README.md
+

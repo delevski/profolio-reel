@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-19-github-1",
+    "id": "2026-12-20-github-1",
     "title": "Leonxlnx/cinetic",
     "source": "GitHub",
     "description": {
-      "en": "Cinetic turns code into cinematic videos and motion graphics automatically, letting AI agents direct visual content generation. It bridges programming and film production by generating professional motion design directly from your codebase.",
-      "he": "Cinetic הופך קוד לסרטונים קולנועיים וגרפיקת תנועה באופן אוטומטי. זה מאפשר לסוכנים AI ליצור תוכן ויזואלי מקצועי ישירות מהקוד שלך."
+      "en": "Cinetic generates cinematic launch films and motion design directly from code using an AI coding agent. It automates the creation of professional video content without manual design work.",
+      "he": "Cinetic יוצר סרטי הנעה וקינמטוגרפיה מקוד באמצעות סוכן AI. זה אוטומציה של יצירת תוכן וידאו מקצועי ללא עבודה ידנית."
     },
     "href": "https://github.com/Leonxlnx/cinetic",
-    "stars": 4494,
+    "stars": 5850,
     "imageUrl": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic"
   },
   {
-    "id": "2026-12-19-github-2",
-    "title": "openai/plugins",
+    "id": "2026-12-20-github-2",
+    "title": "sickn33/agentic-awesome-skills",
     "source": "GitHub",
     "description": {
-      "en": "OpenAI Plugins",
-      "he": "טרנד חדש: openai/plugins. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Agentic Awesome Skills is a library of 3,800+ reusable skills for AI agents across multiple platforms like Claude and Gemini. It includes local discovery, agent selection, and CLI/MCP plugin support.",
+      "he": "ספריה של למעלה מ-3,800 כישורים שניתן לשימוש חוזר לסוכני AI. היא כוללת גילוי מקומי, בחירה של סוכנים, ותמיכה בתוספים CLI ו-MCP."
     },
-    "href": "https://github.com/openai/plugins",
-    "stars": 12163,
-    "imageUrl": "https://opengraph.githubassets.com/1/openai/plugins"
+    "href": "https://github.com/sickn33/agentic-awesome-skills",
+    "stars": 52378,
+    "imageUrl": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills"
   },
   {
-    "id": "2026-12-19-github-3",
-    "title": "google-gemini/gemini-skills",
+    "id": "2026-12-20-github-3",
+    "title": "HiveForensics-AI/knolo-core",
     "source": "GitHub",
     "description": {
-      "en": "Google's Gemini Skills provide reusable capabilities for the Gemini API, enabling developers to build more powerful agent interactions and model integrations. These skills extend what AI agents can accomplish across different applications.",
-      "he": "Gemini Skills של גוגל מספקות יכולויות שניתן לשימוש חוזר עבור ה-API של Gemini. הן מאפשרות לסוכנים AI לעשות יותר דברים בעזרת מודלים שונים."
+      "en": "Knolo Core is an open framework that lets AI agents share knowledge through portable, verifiable Knowledge Images without needing vector databases. It's local-first and deterministic for transparent AI collaboration.",
+      "he": "Knolo Core מאפשר לסוכני AI לשתף ידע דרך תמונות ידע ניידות וניתנות לאימות. זה מקומי-ראשון וקובע לשיתוף פעולה שקוף של AI."
     },
-    "href": "https://github.com/google-gemini/gemini-skills",
-    "stars": 6740,
-    "imageUrl": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills"
+    "href": "https://github.com/HiveForensics-AI/knolo-core",
+    "stars": 579,
+    "imageUrl": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core"
   },
   {
-    "id": "2026-12-19-github-4",
-    "title": "shanraisshan/claude-code-best-practice",
+    "id": "2026-12-20-github-4",
+    "title": "fastrepl/anarlog",
     "source": "GitHub",
     "description": {
-      "en": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "he": "טרנד חדש: shanraisshan/claude-code-best-practice. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Anarlog is a local-first AI notepad for private meetings that runs entirely on your device with SQLite, no cloud or bots. It's a privacy-focused alternative built in Rust.",
+      "he": "Anarlog הוא פנקס AI מקומי-ראשון למפגשים פרטיים שרץ כולו על המכשיר שלך. זה חלופה ממוקדת פרטיות שנבנתה ב-Rust."
     },
-    "href": "https://github.com/shanraisshan/claude-code-best-practice",
-    "stars": 73889,
-    "imageUrl": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice"
+    "href": "https://github.com/fastrepl/anarlog",
+    "stars": 11294,
+    "imageUrl": "https://opengraph.githubassets.com/1/fastrepl/anarlog"
   },
   {
-    "id": "2026-12-19-github-5",
-    "title": "unitycatalog/unitycatalog",
+    "id": "2026-12-20-github-5",
+    "title": "NVIDIA/physicsnemo",
     "source": "GitHub",
     "description": {
-      "en": "Unity Catalog is an open standard for managing data and AI assets across multiple platforms and tools. It simplifies how organizations catalog, discover, and govern their data and AI resources in one place.",
-      "he": "Unity Catalog היא תקן פתוח לניהול נתונים ונכסי AI בכל הפלטפורמות. היא מאפשרת לארגונים לנהל ולגלות את המשאבים שלהם במקום אחד."
+      "en": "PhysicsNeMo is NVIDIA's open-source framework for building and deploying Physics-AI models that combine machine learning with physics simulations. It enables research and production deployment of physics-informed AI.",
+      "he": "PhysicsNeMo היא מסגרת קוד פתוח של NVIDIA לבניית מודלים של Physics-AI. היא משלבת למידת מכונה עם סימולציות פיזיקה."
     },
-    "href": "https://github.com/unitycatalog/unitycatalog",
-    "stars": 4156,
-    "imageUrl": "https://opengraph.githubassets.com/1/unitycatalog/unitycatalog"
+    "href": "https://github.com/NVIDIA/physicsnemo",
+    "stars": 4236,
+    "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/physicsnemo"
   },
   {
-    "id": "2026-12-19-huggingface-6",
+    "id": "2026-12-20-huggingface-6",
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "source": "Hugging Face",
     "description": {
-      "en": "DeepSeek V4.1 Flash is a high-performance multimodal model handling images, text, and complex reasoning tasks with 90K+ downloads. It offers fast inference speeds while maintaining strong accuracy for production applications.",
-      "he": "DeepSeek V4.1 Flash הוא מודל חזק שמטפל בתמונות וטקסט בו-זמנית. הוא מהיר ודייק, וכבר הורד יותר מ-90,000 פעמים."
+      "en": "DeepSeek-V4.1-Flash is a trending multimodal model handling image, text, and text output with over 110,000 downloads. It offers fast inference for practical applications.",
+      "he": "DeepSeek-V4.1-Flash הוא מודל מולטימודלי עם למעלה מ-110,000 הורדות. הוא מספק הסקה מהירה ליישומים מעשיים."
     },
     "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "stars": 3910,
+    "stars": 4161,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
   },
   {
-    "id": "2026-12-19-huggingface-7",
+    "id": "2026-12-20-huggingface-7",
     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "Mistral's NemoChonk Nano is a lightweight 95B parameter model optimized for image and text understanding with minimal resource requirements. It targets developers needing efficient multimodal capabilities without heavy computational overhead.",
-      "he": "NemoChonk Nano של Mistral הוא מודל קל שמבין תמונות וטקסט. הוא דורש משאבים מעטים ומתאים למכשירים עם כוח עיבוד מוגבל."
+      "en": "NemoChonk-Nano-95B is Mistral's compact multimodal model balancing performance and efficiency for image-text tasks. It's gaining traction with nearly 16,000 downloads.",
+      "he": "NemoChonk-Nano-95B הוא מודל קומפקטי של Mistral המאזן ביצועים ויעילות. הוא מקבל תאוצה עם כמעט 16,000 הורדות."
     },
     "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "stars": 1557,
+    "stars": 1830,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png"
   },
   {
-    "id": "2026-12-19-huggingface-8",
+    "id": "2026-12-20-huggingface-8",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10637, downloads: 403520.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10807, downloads: 423983.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 10637,
+    "stars": 10807,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-19-huggingface-9",
-    "title": "ACE-Music/ACE-Music-V1-Flash",
+    "id": "2026-12-20-huggingface-9",
+    "title": "meta-models/Muse-Glimmer-1.5-30B",
     "source": "Hugging Face",
     "description": {
-      "en": "ACE Music V1 Flash generates audio from text descriptions, enabling developers to create music and sound programmatically. It opens new possibilities for interactive applications, games, and content creation tools.",
-      "he": "ACE Music V1 Flash יוצר מוזיקה מתיאור טקסט. זה מאפשר למפתחים ליצור צלילים ומוזיקה באופן אוטומטי לאפליקציות ומשחקים."
+      "en": "Muse-Glimmer-1.5-30B is Meta's lightweight multimodal model for image-text understanding. It offers an efficient option for developers seeking smaller model footprints.",
+      "he": "Muse-Glimmer-1.5-30B הוא מודל קל משקל של Meta להבנת תמונה-טקסט. הוא מציע אפשרות יעילה למפתחים."
     },
-    "href": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-    "stars": 1169,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png"
+    "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "stars": 898,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
   },
   {
-    "id": "2026-12-19-huggingface-10",
-    "title": "unsloth/Qwen4-35B-A3B-GGUF",
+    "id": "2026-12-20-huggingface-10",
+    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "Unsloth's optimized Qwen4 GGUF format has 36M+ downloads, making it the most accessible quantized version of this powerful multimodal model. It enables running advanced AI locally with minimal memory requirements.",
-      "he": "Unsloth Qwen4 הוא גרסה מותאמת של מודל חזק שהורדה יותר מ-36 מיליון פעמים. היא מאפשרת להריץ AI מתקדם על המחשב שלך ללא צורך בשרתים."
+      "en": "NemoChonk-Flash-422B is Mistral's large-scale multimodal model for advanced image-text tasks. It targets high-performance applications requiring substantial model capacity.",
+      "he": "NemoChonk-Flash-422B הוא מודל גדול של Mistral למשימות מתקדמות של תמונה-טקסט. הוא מיועד ליישומים בעלי ביצועים גבוהים."
     },
-    "href": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "stars": 4352,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png"
+    "href": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "stars": 678,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png"
   }
 ]

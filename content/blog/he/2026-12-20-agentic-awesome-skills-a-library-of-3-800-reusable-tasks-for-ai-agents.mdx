@@ -1,0 +1,90 @@
+---
+title: "Agentic Awesome Skills: ספריית 3,800+ משימות ניתנות לשימוש חוזר לסוכני AI"
+excerpt: "קטלוג המתוחזק על ידי הקהילה של כישורים מובנים מאפשר לסוכני AI כמו Claude ו-Gemini להתמודד עם זרימות עבודה חוזרות—מביקורת קוד ועד תכנון מסדי נתונים—ללא צורך להמציא את הגלגל מחדש בכל פעם."
+---
+
+Agentic Awesome Skills (AAS) היא ספריית Python שמרכזת את הדרך בה סוכני AI מתקרבים למשימות נפוצות. במקום שסוכנים יוצרים פתרונות מאפס, הם יכולים להתייחס לכישור מעוקד—מדריך מובנה בפורמט markdown—המתאר כיצד להתמודד עם הכל, החל מביקורת בקשת pull ועד ביקורות נגישות. עם למעלה מ-3,800 כישורים ותמיכה בפלטפורמות כולל Claude, Gemini, GitHub Copilot ו-Cursor, הפרויקט מטפל בבעיה מעשית: סוכנים זקוקים לעקביות וחזרתיות.
+
+## למה זה חשוב
+
+סוכני AI מצטיינים בהנמקה דרך בעיות חדשות, אך זרימות עבודה רבות בעולם האמיתי הן חוזרות. הגדרת מסד נתונים עוקבת אחר דפוסים. ביקורת אבטחה כוללת שלבים סטנדרטיים. ביקורת קוד בודקת חששות צפויים. במקום שכל סוכן יגלה מחדש את הדפוסים הללו, AAS מספקת אוצר מילים משותף—ספריית כישורים שסוכנים יכולים לגלות, לבחור ולהחיל.
+
+ההיקף חשוב. עם 3,873 כישורים מאונדקסים וניתנים לעיון, הספריה מכסה מספיק שטח כדי שלרוב משימות הפיתוח והתכנון הנפוצות יהיה גישה מתועדת. זה מקטין את סיכון ההלוציניישן (סוכנים הפועלים לפי מדריך כתוב במקום לשחזר) ומאיץ את ביצוע הסוכן (אין זמן שהוצא על הנמקה לגבי המתודולוגיה).
+
+הפרויקט הוא גם במפורש מופעל על ידי הקהילה ובלתי קשור לשום חברה בודדת, דבר המעצב את הממשל שלו. כישורים מורשים תחת CC BY 4.0 לכתיבה מקורית, כשמיט מכסה את קוד הליבה. כישורים שיובאו מצד שלישי שומרים על התנאים המקוריים שלהם.
+
+## איך זה עובד
+
+### כישורים כמדריכים מובנים
+
+כל כישור הוא קובץ markdown (`SKILL.md`) המלמד סוכן כיצד להתקרב למשימה. ה-README לא מפרט את המבנה הפנימי של כישורים בודדים, אך הקונספט פשוט: כישור מקודד זרימת עבודה חוזרת שסוכן יכול לעקוב אחריה, להתאים ולהחיל על הקשרים שונים.
+
+### גילוי ובחירה
+
+AAS Core, הממשק המכוון לסוכנים, מאפשר לסוכנים לעיין בקטלוג באופן מקומי, להשוות כישורים ולבחור אילו להתקין. המערכת תומכת בבדיקת קטלוג מקומית ובבחירה בבעלות סוכן—כלומר הסוכן יכול להחליט אילו כישורים מתאימים למשימתו הנוכחית במקום לטעון את כל 3,800+ בבת אחת.
+
+### שילוב רב-פלטפורמי
+
+הספריה עובדת על פני מספר פלטפורמות וכלים של AI:
+
+- **ממשקי צ'אט**: Codex ו-ChatGPT דרך תוסף
+- **עורכי קוד**: Claude Code, Cursor, GitHub Copilot
+- **כלי CLI**: Gemini CLI, Autohand Code, OpenCode
+- **סוכנים מיוחדים**: Kiro, Orca, Capy, T3 Code ואחרים
+
+לכל פלטפורמה יש נתיב אינטגרציה משלה המתועד במאגר. חלקם משתמשים ב-MCP (Model Context Protocol) להגדרה מקומית; אחרים משתלבים דרך תוספים או קריאות API ישירות.
+
+### סקירת ארכיטקטורה
+
+```mermaid
+flowchart TD
+    A["Skill Catalog<br/>3,873+ .md files"] --> B["AAS Core<br/>Local discovery & selection"]
+    B --> C["Agent chooses<br/>relevant skills"]
+    C --> D["Skill applied to<br/>current task"]
+    D --> E["Repeatable workflow<br/>executed"]
+    F["Multiple platforms<br/>Claude, Gemini, Copilot, etc."] -.-> B
+    F -.-> D
+```
+
+### שחרור ויציבות
+
+ההוצאה הנוכחית היא V22.8.0. AAS Core תומך בבדיקת קטלוג מקומית, בחירה בבעלות סוכן, אימות מחסנית ותצוגה מקדימה של תוכנית. ה-README מציין שתכונות החלת והחזרה נשארות ניסיוניות. GitHub Releases כוללות AAS Core והקטלוג שלו; משתמשים יכולים להכין checkout של שחרור להפעלת Core באופן מקומי. הפרויקט עוקב אחר ענף `main` ב-README זה, כשתכונות שלא שוחררו מתועדות ב-CHANGELOG.
+
+## איך לנסות זאת
+
+לשלבי התקנה מפורטים, בדוק את [README של המאגר](https://github.com/sickn33/agentic-awesome-skills) ו[מדריך ההתחלה](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/getting-started.md).
+
+**נתיבים מהירים:**
+
+- **עיון באינטרנט**: בקר ב-[aaskills.tech/core/](https://aaskills.tech/core/) כדי לחקור כישורים לפי נושא או ראה את [הקטלוג המלא ב-GitHub](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md).
+- **ChatGPT/Codex**: התקן את [תוסף AAS Core ל-ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d602f74819183e75f3190913fd3) כדי למצוא ולהשוות כישורים ללא עזיבת הצ'אט.
+- **הגדרה מקומית**: הכן checkout של שחרור מ-[GitHub Releases](https://github.github.com/sickn33/agentic-awesome-skills/releases/latest) להפעלת AAS Core באופן מקומי עם MCP. [מדריך התצוגה המקדימה של AAS Core](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/aas-core.md) מכסה הגדרה מקומית וגבולות אמון.
+- **כישורים בודדים**: התקן כישורים ספציפיים באמצעות GitHub CLI וקבע אותם לשחרור.
+- **מדריכים ספציפיים לפלטפורמה**: ראה תיעוד עבור [Claude Code](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/claude-code-skills.md), [Cursor](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/cursor-skills.md), [Gemini CLI](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/gemini-cli-skills.md), ו-[Kiro](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/kiro-integration.md).
+
+## למי זה מיועד (וגבולות)
+
+**מתאים ביותר ל:**
+
+- צוותים המשתמשים בסוכני AI לביקורת קוד, תכנון או משימות תיעוד
+- מפתחים שרוצים זרימות עבודה של סוכנים חוזרות ועקביות
+- ארגונים הבונים כלי סוכנים פנימיים וזקוקים לבסיס כישורים
+- חוקרים החוקרים מערכות סוכנים (הפרויקט מברך על שימוש אקדמי וציטוט)
+
+**שיקולים:**
+
+- הספריה שימושית ביותר כאשר המשימות שלך מתיישרות עם כישורים קיימים. זרימות עבודה מותאמות אישית עשויות עדיין לדרוש יצירת כישור מותאם אישית.
+- AAS Core מעוצב לגילוי ובחירה מקומיים, אך ה-README מדגיש בדיקת גבולות אמון בעת הפעלה מקומית—במיוחד עם תכונות ניסיוניות כמו החלה והחזרה.
+- הפרויקט מתוחזק על ידי הקהילה, כך שאיכות הכישורים וההיקף תלויים בתרומות. תחומים פופולריים כנראה שיש להם יותר כישורים מאשר אזורים נישתיים.
+- פרסום npm של `aas_core` מנוטרל לצמיתות, כך שההתקנה עוקבת אחר שחרור GitHub או נתיבים ספציפיים לפלטפורמה במקום npm.
+
+## קישורים
+
+- **מאגר**: https://github.com/sickn33/agentic-awesome-skills
+- **אתר רשמי**: https://aaskills.tech/
+- **סדנה**: https://aaskills.tech/workbench/
+- **דפדפן קטלוג**: https://aaskills.tech/core/
+- **התחלה**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/getting-started.md
+- **מדריך AAS Core**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/users/aas-core.md
+- **מחקר וציטוטים**: https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/research/README.md
+
