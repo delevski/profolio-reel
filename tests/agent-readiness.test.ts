@@ -11,7 +11,7 @@ test("Accept negotiation respects quality, specificity and HTML defaults", () =>
   for (const value of ["application/json", "text/html;q=0, text/markdown;q=0"]) assert.equal(preferredFormat(value), "none");
 });
 test("Markdown homepage, reel and missing paths rewrite without locale redirect", () => {
-  for (const path of ["/", "/en/reel", "/he/reel", "/missing", "/en/missing"]) {
+  for (const path of ["/", "/en/reel", "/he/reel", "/en/services", "/he/services", "/missing", "/en/missing"]) {
     const r = middleware(new NextRequest(`https://example.com${path}`, { headers: { Accept: "text/markdown" } }));
     const target = new URL(r.headers.get("x-middleware-rewrite")!);
     assert.equal(target.pathname, "/api/markdown"); assert.equal(target.searchParams.get("path"), path);
@@ -46,6 +46,12 @@ test("llms.txt keeps required H1/summary and H2 sections as linked file lists", 
   const text = fs.readFileSync("public/llms.txt", "utf8");
   assert.match(text, /^# Or Delevski\n\n> /);
   assert.match(text, /When to use this site:/); assert.match(text, /Accept: text\/markdown/);
+  for (const locale of ["en", "he"]) {
+    assert.ok(text.includes(`](https://ordel.dev/${locale}/services):`));
+    const file = locale === "he" ? "public/v2/he/index.html" : "public/v2/index.html";
+    assert.ok(fs.readFileSync(file, "utf8").includes(`href="/${locale}/services"`));
+  }
+  assert.equal(text.split("](https://ordel.dev/en/case-studies):").length - 1, 1);
   for (const section of text.split(/^## /m).slice(1)) {
     const lines = section.trim().split("\n").slice(1).filter((l) => l.trim());
     assert.ok(lines.length > 0); for (const l of lines) assert.match(l, /^- \[[^\]]+\]\(https:\/\/[^)]+\): /);
