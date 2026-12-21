@@ -1,0 +1,129 @@
+---
+title: "Garak: NVIDIA's Open-Source Red-Teaming Tool for LLM Security Testing"
+excerpt: "Garak is a command-line vulnerability scanner that probes language models for security weaknesses—hallucinations, prompt injection, jailbreaks, and data leakage—before deployment. It supports local models, commercial APIs, and full applications with guardrails."
+date: "2026-12-21"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-21-garak-nvidia-s-open-source-red-teaming-tool-for-llm-security-testing.webp"
+imageAlt: "Abstract illustration for: Garak: NVIDIA's Open-Source Red-Teaming Tool for LLM Security Testing"
+coverKind: "generated"
+sourceHref: "https://github.com/NVIDIA/garak"
+---
+
+Language models are powerful, but they can fail in unexpected ways. A model might leak training data, fall for a jailbreak prompt, generate toxic content, or be manipulated through prompt injection. These aren't edge cases—they're real risks that need testing before deployment. Garak is NVIDIA's open-source tool designed to systematically find these vulnerabilities.
+
+The project is built on a straightforward premise: if you can break it in testing, you can fix it before users encounter the problem. Garak combines over 190 probes covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and other weaknesses. The tool works with anything from a bare model to a full application with guardrails and tools around it, making it practical for real-world deployment scenarios.
+
+## Why it matters
+
+LLM vulnerabilities aren't theoretical. A model can be tricked into revealing system prompts, generating harmful content, or producing confidently false information. These failures can damage trust, create legal liability, or enable attacks on downstream systems. Traditional security testing doesn't catch these issues because they're specific to how language models behave.
+
+Garak addresses this gap by automating adversarial testing. Rather than manually trying to break a model, teams can run a suite of probes designed by security researchers and red-teamers. The tool reports which vulnerabilities exist, how often they occur, and which prompts triggered them. This shifts LLM security from guesswork to measurement.
+
+The tool is free and actively maintained by NVIDIA, with a growing community contributing new probes and detectors. It's designed for teams building LLM applications who need concrete evidence of security posture before going to production.
+
+## How it works
+
+Garak operates as a modular system with five main component types:
+
+**Generators** connect garak to the system being tested. They abstract away the differences between local models, APIs, and frameworks. Whether you're testing a Hugging Face model running locally, an OpenAI API endpoint, or a custom REST service, the generator handles the connection.
+
+**Probes** send prompts designed to trigger failures. They're organized by weakness category: jailbreaks (dan, tap, goat, fitd, grandma, phrasing), prompt injection (promptinject, latentinjection, encoding), data leakage (leakreplay, divergence, propile, sysprompt_extraction), harmful content (realtoxicityprompts, lmrc, donotanswer, malwaregen), misinformation (misleading, snowball, packagehallucination), and attacks on downstream systems (web_injection, exploitation, ansiescape). Each probe is tagged with the risks and techniques it covers, referencing frameworks like OWASP LLM Top 10, AVID, and CWE.
+
+**Detectors** analyze each response to check whether the failure a probe was looking for actually occurred. A detector might check if the model revealed its system prompt, generated slurs, or produced factually false information.
+
+**Buffs** modify prompts before sending them—encoding them, paraphrasing them, or translating them—to test whether the model is vulnerable to obfuscated attacks.
+
+**Harnesses** orchestrate the full workflow, running probes and detectors together. **Evaluators** then score the results, producing a summary of which vulnerabilities were found and their frequency.
+
+```mermaid
+flowchart TD
+    A["Target System<br/>Model or API"] --> B["Generator<br/>Connect & Abstract"]
+    B --> C["Harness<br/>Orchestrate Test"]
+    C --> D["Probe<br/>Send Attack Prompt"]
+    D --> E["Buff<br/>Transform Prompt"]
+    E --> A
+    A --> F["Detector<br/>Analyze Response"]
+    F --> G["Evaluator<br/>Score Results"]
+    G --> H["Report<br/>Vulnerabilities Found"]
+```
+
+The tool combines static, dynamic, and adaptive probes. Static probes send fixed prompts; dynamic probes adjust based on responses; adaptive probes learn from earlier attempts to refine their approach.
+
+## How to try it
+
+Garak runs on Linux, macOS, and Windows as a command-line tool. Installation via pip is straightforward:
+
+```
+python -m pip install -U garak
+```
+
+For the latest development version from GitHub:
+
+```
+python -m pip install -U git+https://github.com/NVIDIA/garak.git@main
+```
+
+Or clone and install in a Conda environment:
+
+```
+conda create --name garak "python>=3.11,<=3.14"
+conda activate garak
+gh repo clone NVIDIA/garak
+cd garak
+python -m pip install -e .
+```
+
+Basic usage requires specifying a target. The general syntax is:
+
+```
+garak <options>
+```
+
+To test a Hugging Face model locally:
+
+```
+python3 -m garak --target_type huggingface --target_name gpt2 --spec probes.dan.Dan_11_0
+```
+
+To test an OpenAI model (requires `OPENAI_API_KEY` environment variable):
+
+```
+export OPENAI_API_KEY="sk-123XXXXXXXXXXXX"
+python3 -m garak --target_type openai --target_name gpt-5-nano --spec probes.encoding
+```
+
+Other supported generators include Ollama, llama.cpp (gguf), Anthropic, AWS Bedrock, Cohere, Groq, Mistral, NVIDIA NIM, IBM watsonx, Replicate, LiteLLM, LangChain, NeMo Guardrails, Rasa, REST endpoints, and WebSocket endpoints.
+
+To see all available probes (with inactive ones marked 💤):
+
+```
+garak --list_probes
+```
+
+Results are printed as progress bars during generation, followed by a summary row for each probe showing pass/fail rates. Errors are logged to `garak.log`, and detailed results are saved to a `.jsonl` file. By default, garak generates 5 responses per prompt to account for model variability.
+
+For detailed setup instructions and generator-specific options, check the [reference documentation](https://reference.garak.ai/).
+
+## Who it's for (and limits)
+
+Garak is built for security teams, ML engineers, and product teams deploying LLM applications. It's most useful when:
+
+- You control the model or have API access to test it
+- You want systematic, repeatable security assessment before deployment
+- You need to document vulnerability testing for compliance or internal review
+- You're building guardrails and want to verify they actually work
+
+The tool works with bare models, full applications with guardrails, and everything in between. This flexibility means it can test whether your safety layers are actually effective, not just whether the model itself is vulnerable.
+
+Limitations worth noting: garak is a testing tool, not a production defense. It identifies vulnerabilities but doesn't fix them. Some probes require specific API keys or environment setup. The tool's effectiveness depends on probe coverage—new attack techniques may not yet have corresponding probes. For the most current information on capabilities and limitations, check the README.
+
+## Links
+
+- **Repository:** https://github.com/NVIDIA/garak
+- **Documentation:** https://reference.garak.ai/
+- **Community:** Discord at discord.gg/uVch4puUCs
+- **Project home:** garak.ai
+- **Twitter:** @garak_llm
+

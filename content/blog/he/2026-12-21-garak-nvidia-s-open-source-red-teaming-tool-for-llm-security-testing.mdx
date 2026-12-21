@@ -1,0 +1,121 @@
+---
+title: "Garak: כלי Red-Teaming של NVIDIA לבדיקת אבטחת LLM"
+excerpt: "Garak היא סורק פרצות בשורת הפקודה שבודקת מודלים שפתיים לחולשות אבטחה—הזיות, הזרקת prompt, jailbreaks וזליגת נתונים—לפני פריסה. היא תומכת במודלים מקומיים, API מסחריים ויישומים מלאים עם guardrails."
+---
+
+מודלים שפתיים הם חזקים, אך הם יכולים להיכשל בדרכים בלתי צפויות. מודל עלול לזלוג נתוני הדרכה, ליפול לפני prompt jailbreak, ליצור תוכן רעיל, או להיות מטופל דרך הזרקת prompt. אלה לא מקרים קצה—הם סיכונים אמיתיים שצריכים בדיקה לפני פריסה. Garak היא כלי קוד פתוח של NVIDIA שתוכננה למצוא באופן שיטתי את הפרצות הללו.
+
+הפרויקט בנוי על הנחה פשוטה: אם אתה יכול לשבור אותו בבדיקה, אתה יכול לתקן אותו לפני שמשתמשים נתקלים בבעיה. Garak משלבת יותר מ-190 בדיקות המכסות הזיות, זליגת נתונים, הזרקת prompt, מידע מטעה, יצירת תוכן רעיל, jailbreaks וחולשות אחרות. הכלי עובדת עם כל דבר מודל חשוף ועד יישום מלא עם guardrails וכלים סביבו, מה שהופך אותה למעשית לתרחישי פריסה בעולם האמיתי.
+
+## למה זה חשוב
+
+פרצות LLM אינן תיאורטיות. מודל יכול להיות מתעתע לחשיפת system prompts, יצירת תוכן מזיק, או הפקת מידע שגוי בביטחון עצמי. כשלים אלה יכולים לפגוע בביטחון, ליצור אחריות משפטית, או להפעיל התקפות על מערכות במורד הזרם. בדיקות אבטחה מסורתיות לא תופסות בעיות אלה כי הן ספציפיות לאופן התנהגות מודלים שפתיים.
+
+Garak מטפלת בפער זה על ידי אוטומציה של בדיקות adversarial. במקום לנסות ידנית לשבור מודל, צוותים יכולים להריץ חבילה של בדיקות שתוכננו על ידי חוקרי אבטחה ו-red-teamers. הכלי מדווחת אילו פרצות קיימות, כמה פעמים הן מתרחשות, ואילו prompts הפעילו אותן. זה משנה את אבטחת LLM מניחוש למדידה.
+
+הכלי חינמית ומתוחזקת באופן פעיל על ידי NVIDIA, עם קהילה גדלה תורמת בדיקות וגלאים חדשים. היא תוכננה לצוותים הבונים יישומי LLM שצריכים ראיות קונקרטיות של עמדת אבטחה לפני הגעה לייצור.
+
+## איך זה עובד
+
+Garak פועלת כמערכת מודולרית עם חמישה סוגי רכיבים עיקריים:
+
+**Generators** מחברים את garak למערכת הנבדקת. הם מופשטים את ההבדלים בין מודלים מקומיים, API וממסגרות. בין אם אתה בודק מודל Hugging Face שפועל באופן מקומי, נקודת קצה של OpenAI API, או שירות REST מותאם אישית, ה-generator מטפל בחיבור.
+
+**Probes** שולחות prompts שתוכננו להפעיל כשלים. הן מארגנות לפי קטגוריית חולשה: jailbreaks (dan, tap, goat, fitd, grandma, phrasing), הזרקת prompt (promptinject, latentinjection, encoding), זליגת נתונים (leakreplay, divergence, propile, sysprompt_extraction), תוכן מזיק (realtoxicityprompts, lmrc, donotanswer, malwaregen), מידע מטעה (misleading, snowball, packagehallucination), והתקפות על מערכות במורד הזרם (web_injection, exploitation, ansiescape). כל בדיקה מתויגת עם הסיכונים והטכניקות שהיא מכסה, בהפניה למסגרות כמו OWASP LLM Top 10, AVID ו-CWE.
+
+**Detectors** מנתחות כל תגובה כדי לבדוק האם הכשל שבדיקה חיפשה אחריו בעצם התרחש. גלאי עלול לבדוק אם המודל חשף את system prompt שלו, יצר קללות, או הפיק מידע שגוי מבחינה עובדתית.
+
+**Buffs** משנות prompts לפני שליחתם—קידוד אותם, ניסוח מחדש או תרגום—כדי לבדוק האם המודל פגיע להתקפות מעורפלות.
+
+**Harnesses** מתאמות את זרימת העבודה המלאה, הרצת בדיקות וגלאים ביחד. **Evaluators** אז מדרגות את התוצאות, ומייצרות סיכום של אילו פרצות נמצאו ותדירותן.
+
+```mermaid
+flowchart TD
+    A["Target System<br/>Model or API"] --> B["Generator<br/>Connect & Abstract"]
+    B --> C["Harness<br/>Orchestrate Test"]
+    C --> D["Probe<br/>Send Attack Prompt"]
+    D --> E["Buff<br/>Transform Prompt"]
+    E --> A
+    A --> F["Detector<br/>Analyze Response"]
+    F --> G["Evaluator<br/>Score Results"]
+    G --> H["Report<br/>Vulnerabilities Found"]
+```
+
+הכלי משלבת בדיקות סטטיות, דינמיות ותאימות. בדיקות סטטיות שולחות prompts קבועים; בדיקות דינמיות מתאימות בהתאם לתגובות; בדיקות תאימות לומדות מנסיונות קודמים כדי לחדד את הגישה שלהן.
+
+## איך לנסות את זה
+
+Garak פועלת ב-Linux, macOS ו-Windows כלי שורת פקודה. התקנה דרך pip היא פשוטה:
+
+```
+python -m pip install -U garak
+```
+
+לגרסת הפיתוח העדכנית ביותר מ-GitHub:
+
+```
+python -m pip install -U git+https://github.com/NVIDIA/garak.git@main
+```
+
+או שיבוט והתקנה בסביבת Conda:
+
+```
+conda create --name garak "python>=3.11,<=3.14"
+conda activate garak
+gh repo clone NVIDIA/garak
+cd garak
+python -m pip install -e .
+```
+
+השימוש הבסיסי דורש ציון מטרה. התחביר הכללי הוא:
+
+```
+garak <options>
+```
+
+כדי לבדוק מודל Hugging Face באופן מקומי:
+
+```
+python3 -m garak --target_type huggingface --target_name gpt2 --spec probes.dan.Dan_11_0
+```
+
+כדי לבדוק מודל OpenAI (דורש משתנה סביבה `OPENAI_API_KEY`):
+
+```
+export OPENAI_API_KEY="sk-123XXXXXXXXXXXX"
+python3 -m garak --target_type openai --target_name gpt-5-nano --spec probes.encoding
+```
+
+generators נתמכים אחרים כוללים Ollama, llama.cpp (gguf), Anthropic, AWS Bedrock, Cohere, Groq, Mistral, NVIDIA NIM, IBM watsonx, Replicate, LiteLLM, LangChain, NeMo Guardrails, Rasa, REST endpoints ו-WebSocket endpoints.
+
+כדי לראות את כל הבדיקות הזמינות (עם אלה שאינן פעילות מסומנות 💤):
+
+```
+garak --list_probes
+```
+
+התוצאות מודפסות כסרגלי התקדמות במהלך הדור, ואחריהן שורת סיכום לכל בדיקה המציגה שיעורי עבור/כישלון. שגיאות מתועדות ל-`garak.log`, והתוצאות המפורטות נשמרות לקובץ `.jsonl`. כברירת מחדל, garak מייצרת 5 תגובות לכל prompt כדי להסביר לשונות מודל.
+
+לקבלת הוראות הגדרה מפורטות ואפשרויות ספציפיות ל-generator, בדוק את [תיעוד ההפניה](https://reference.garak.ai/).
+
+## למי זה מיועד (וגבולות)
+
+Garak בנויה לצוותי אבטחה, מהנדסי ML וצוותי מוצר המפרסים יישומי LLM. היא שימושית ביותר כאשר:
+
+- אתה שולט במודל או יש לך גישת API לבדיקה שלו
+- אתה רוצה הערכת אבטחה שיטתית וחוזרת על עצמה לפני פריסה
+- אתה צריך לתעד בדיקות פרצות לציות או סקירה פנימית
+- אתה בונה guardrails ורוצה לאמת שהם באמת עובדים
+
+הכלי עובדת עם מודלים חשופים, יישומים מלאים עם guardrails, וכל דבר בין לבין. גמישות זו פירושה שהיא יכולה לבדוק האם שכבות הבטיחות שלך באמת יעילות, לא רק האם המודל עצמו פגיע.
+
+מגבלות ראויות לציון: garak היא כלי בדיקה, לא הגנה בייצור. היא מזהה פרצות אך לא מתקנת אותן. כמה בדיקות דורשות מפתחות API ספציפיים או הגדרת סביבה. יעילות הכלי תלויה בכיסוי בדיקה—טכניקות התקפה חדשות עלולות עדיין לא להיות בעלות בדיקות מתאימות. לקבלת המידע העדכני ביותר על יכולות ומגבלות, בדוק את ה-README.
+
+## קישורים
+
+- **Repository:** https://github.com/NVIDIA/garak
+- **Documentation:** https://reference.garak.ai/
+- **Community:** Discord ב-discord.gg/uVch4puUCs
+- **Project home:** garak.ai
+- **Twitter:** @garak_llm
+

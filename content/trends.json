@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-20-github-1",
-    "title": "Leonxlnx/cinetic",
-    "source": "GitHub",
-    "description": {
-      "en": "Cinetic generates cinematic launch films and motion design directly from code using an AI coding agent. It automates the creation of professional video content without manual design work.",
-      "he": "Cinetic יוצר סרטי הנעה וקינמטוגרפיה מקוד באמצעות סוכן AI. זה אוטומציה של יצירת תוכן וידאו מקצועי ללא עבודה ידנית."
-    },
-    "href": "https://github.com/Leonxlnx/cinetic",
-    "stars": 5850,
-    "imageUrl": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic"
-  },
-  {
-    "id": "2026-12-20-github-2",
+    "id": "2026-12-21-github-1",
     "title": "sickn33/agentic-awesome-skills",
     "source": "GitHub",
     "description": {
-      "en": "Agentic Awesome Skills is a library of 3,800+ reusable skills for AI agents across multiple platforms like Claude and Gemini. It includes local discovery, agent selection, and CLI/MCP plugin support.",
-      "he": "ספריה של למעלה מ-3,800 כישורים שניתן לשימוש חוזר לסוכני AI. היא כוללת גילוי מקומי, בחירה של סוכנים, ותמיכה בתוספים CLI ו-MCP."
+      "en": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "he": "טרנד חדש: sickn33/agentic-awesome-skills. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/sickn33/agentic-awesome-skills",
-    "stars": 52378,
+    "stars": 53161,
     "imageUrl": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills"
   },
   {
-    "id": "2026-12-20-github-3",
-    "title": "HiveForensics-AI/knolo-core",
+    "id": "2026-12-21-github-2",
+    "title": "Leonxlnx/cinetic",
     "source": "GitHub",
     "description": {
-      "en": "Knolo Core is an open framework that lets AI agents share knowledge through portable, verifiable Knowledge Images without needing vector databases. It's local-first and deterministic for transparent AI collaboration.",
-      "he": "Knolo Core מאפשר לסוכני AI לשתף ידע דרך תמונות ידע ניידות וניתנות לאימות. זה מקומי-ראשון וקובע לשיתוף פעולה שקוף של AI."
+      "en": "Cinetic generates cinematic launch films and motion design directly from code, with your AI coding agent directing the creative output. Automates video production for demos and marketing materials.",
+      "he": "Cinetic יוצר סרטי השקה וגרפיקה תנועה ישירות מהקוד, כשהסוכן AI שלך מנהל את היצירה. זה אוטומציה לייצור וידאו למצגות ושיווק."
     },
-    "href": "https://github.com/HiveForensics-AI/knolo-core",
-    "stars": 579,
-    "imageUrl": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core"
+    "href": "https://github.com/Leonxlnx/cinetic",
+    "stars": 7883,
+    "imageUrl": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic"
   },
   {
-    "id": "2026-12-20-github-4",
+    "id": "2026-12-21-github-3",
     "title": "fastrepl/anarlog",
     "source": "GitHub",
     "description": {
-      "en": "Anarlog is a local-first AI notepad for private meetings that runs entirely on your device with SQLite, no cloud or bots. It's a privacy-focused alternative built in Rust.",
-      "he": "Anarlog הוא פנקס AI מקומי-ראשון למפגשים פרטיים שרץ כולו על המכשיר שלך. זה חלופה ממוקדת פרטיות שנבנתה ב-Rust."
+      "en": "Anarlog is a privacy-focused AI notepad for meetings that runs locally without cloud dependencies, using SQLite and native Rust for speed. Bring-your-own-key encryption keeps your data completely private.",
+      "he": "Anarlog הוא פנקס AI פרטי למפגשים שרץ בלוקלי ללא תלות בענן. הוא משתמש בהצפנה BYOK כדי לשמור על הנתונים שלך בטוח לחלוטין."
     },
     "href": "https://github.com/fastrepl/anarlog",
-    "stars": 11294,
+    "stars": 12126,
     "imageUrl": "https://opengraph.githubassets.com/1/fastrepl/anarlog"
   },
   {
-    "id": "2026-12-20-github-5",
-    "title": "NVIDIA/physicsnemo",
+    "id": "2026-12-21-github-4",
+    "title": "HKUDS/Vibe-Trading",
     "source": "GitHub",
     "description": {
-      "en": "PhysicsNeMo is NVIDIA's open-source framework for building and deploying Physics-AI models that combine machine learning with physics simulations. It enables research and production deployment of physics-informed AI.",
-      "he": "PhysicsNeMo היא מסגרת קוד פתוח של NVIDIA לבניית מודלים של Physics-AI. היא משלבת למידת מכונה עם סימולציות פיזיקה."
+      "en": "Vibe-Trading is a personal trading agent that automates investment decisions and portfolio management. It combines AI reasoning with financial market analysis for autonomous trading.",
+      "he": "Vibe-Trading הוא סוכן מסחר אישי שמאוטומציה החלטות השקעה וניהול תיקיות. הוא משלב חשיבה AI עם ניתוח שוקים פיננסיים."
     },
-    "href": "https://github.com/NVIDIA/physicsnemo",
-    "stars": 4236,
-    "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/physicsnemo"
+    "href": "https://github.com/HKUDS/Vibe-Trading",
+    "stars": 41255,
+    "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading"
   },
   {
-    "id": "2026-12-20-huggingface-6",
+    "id": "2026-12-21-github-5",
+    "title": "NVIDIA/garak",
+    "source": "GitHub",
+    "description": {
+      "en": "Garak is NVIDIA's open-source LLM vulnerability scanner that identifies security risks and jailbreak attempts in language models. Essential tool for testing AI safety before deployment.",
+      "he": "Garak הוא סורק פגיעויות של NVIDIA לדגמי שפה שמזהה סיכוני אבטחה. כלי חיוני לבדיקת בטיחות AI לפני הפעלה."
+    },
+    "href": "https://github.com/NVIDIA/garak",
+    "stars": 11227,
+    "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/garak"
+  },
+  {
+    "id": "2026-12-21-huggingface-6",
     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "source": "Hugging Face",
     "description": {
-      "en": "DeepSeek-V4.1-Flash is a trending multimodal model handling image, text, and text output with over 110,000 downloads. It offers fast inference for practical applications.",
-      "he": "DeepSeek-V4.1-Flash הוא מודל מולטימודלי עם למעלה מ-110,000 הורדות. הוא מספק הסקה מהירה ליישומים מעשיים."
+      "en": "DeepSeek-V4.1-Flash-1.2B is a trending multimodal model handling images and text with 134K+ downloads. Offers fast inference for production image-to-text applications.",
+      "he": "DeepSeek-V4.1-Flash הוא דגם מולטימודלי עם יותר מ-134K הורדות. הוא מהיר ומתאים ליישומי תמונה-לטקסט בייצור."
     },
     "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "stars": 4161,
+    "stars": 4415,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
   },
   {
-    "id": "2026-12-20-huggingface-7",
+    "id": "2026-12-21-huggingface-7",
     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "NemoChonk-Nano-95B is Mistral's compact multimodal model balancing performance and efficiency for image-text tasks. It's gaining traction with nearly 16,000 downloads.",
-      "he": "NemoChonk-Nano-95B הוא מודל קומפקטי של Mistral המאזן ביצועים ויעילות. הוא מקבל תאוצה עם כמעט 16,000 הורדות."
+      "en": "NemoChonk-Nano-95B from Mistral is a compact 95B multimodal model balancing performance and efficiency. Trending with 2K+ likes for image-text understanding tasks.",
+      "he": "NemoChonk-Nano-95B של Mistral הוא דגם קומפקטי המאזן ביצועים ויעילות. פופולרי למשימות הבנת תמונה-טקסט."
     },
     "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "stars": 1830,
+    "stars": 2079,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png"
   },
   {
-    "id": "2026-12-20-huggingface-8",
-    "title": "Qwen/Qwen4-35B-A3B",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10807, downloads: 423983.",
-      "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 10807,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
-  },
-  {
-    "id": "2026-12-20-huggingface-9",
+    "id": "2026-12-21-huggingface-8",
     "title": "meta-models/Muse-Glimmer-1.5-30B",
     "source": "Hugging Face",
     "description": {
-      "en": "Muse-Glimmer-1.5-30B is Meta's lightweight multimodal model for image-text understanding. It offers an efficient option for developers seeking smaller model footprints.",
-      "he": "Muse-Glimmer-1.5-30B הוא מודל קל משקל של Meta להבנת תמונה-טקסט. הוא מציע אפשרות יעילה למפתחים."
+      "en": "Muse-Glimmer-1.5-30B from Meta is a 30B parameter multimodal model for image-text tasks. Lightweight option gaining traction with 1.2K+ community likes.",
+      "he": "Muse-Glimmer-1.5-30B של Meta הוא דגם קל משקל עם 30B פרמטרים. אפשרות טובה למשימות מולטימודליות עם קהילה גדלה."
     },
     "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "stars": 898,
+    "stars": 1196,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
   },
   {
-    "id": "2026-12-20-huggingface-10",
+    "id": "2026-12-21-huggingface-9",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 10997, downloads: 455790.",
+      "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "stars": 10997,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+  },
+  {
+    "id": "2026-12-21-huggingface-10",
     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "NemoChonk-Flash-422B is Mistral's large-scale multimodal model for advanced image-text tasks. It targets high-performance applications requiring substantial model capacity.",
-      "he": "NemoChonk-Flash-422B הוא מודל גדול של Mistral למשימות מתקדמות של תמונה-טקסט. הוא מיועד ליישומים בעלי ביצועים גבוהים."
+      "en": "NemoChonk-Flash-422B from Mistral is a large-scale 422B multimodal model for advanced image-text understanding. Designed for high-performance production deployments.",
+      "he": "NemoChonk-Flash-422B של Mistral הוא דגם ענק עם 422B פרמטרים. מעוצב ליישומי ייצור בעלי ביצועים גבוהים."
     },
     "href": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "stars": 678,
+    "stars": 769,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png"
   }
 ]
