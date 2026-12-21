@@ -4,6 +4,7 @@ import { getSiteConfig, getProjects, getApps, getBlogPosts, getBlogPost, getLear
 import { reelCaptions } from "@/lib/reel/captions";
 import { siteUrl } from "@/lib/agent/readiness";
 import type { Locale } from "@/lib/i18n/config";
+import { getDictionary } from "@/lib/i18n/get-dictionary";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +21,21 @@ export async function GET(request: NextRequest) {
   // "index" is the .md twin URL of a locale homepage (/index.md, /he/index.md).
   if (!route || route === "index" || route === "about") {
     body = `# ${site.name}\n\n> ${site.subtitle}\n\n${site.about.bio.join("\n\n")}\n\n## Experience\n\n${site.experience.map((e) => `### ${e.title} - ${e.company}\n\n${e.period}\n\n${e.bullets.map((b) => `- ${b}`).join("\n")}`).join("\n\n")}\n\n## Pages\n\n${["reel", "projects", "case-studies", "apps", "blog", "learn", "ai-trends", "contact"].map((p) => `- ${link(p, `/${p}`)}`).join("\n")}\n\n${contact}`;
+    if (route !== "about") {
+      const services = getDictionary(locale).pages.services;
+      body += `\n\n## ${services.label}\n\n${services.subtitle}\n\n${link(services.title, "/services")}`;
+    }
+  } else if (route === "services") {
+    const p = getDictionary(locale).pages.services;
+    body = [
+      `# ${p.title}\n\n> ${p.subtitle}`,
+      ...p.intro,
+      `${p.exampleText} ${link(p.exampleLabel, "/case-studies/agent-office")}`,
+      ...p.services.map(({ title, text }) => `## ${title}\n\n${text}`),
+      `## ${p.processTitle}\n\n${p.steps.map(({ title, text }, i) => `${i + 1}. **${title}**: ${text}`).join("\n")}`,
+      `## ${p.faqTitle}\n\n${p.faq.map(({ q, a }) => `### ${q}\n\n${a}`).join("\n\n")}`,
+      `## ${p.ctaTitle}\n\n${p.ctaText}\n\n${link(p.ctaContact, "/contact")}`,
+    ].join("\n\n");
   } else if (route === "reel") {
     body = `# ${site.brand} - ${locale === "he" ? "ריל" : "Reel"}\n\n> ${locale === "he" ? "הופכים רעיונות למוצרים דיגיטליים" : "Turning ideas into digital products"}\n\n${reelCaptions(locale).map((c) => `- ${c}`).join("\n")}\n\n${contact}`;
   } else if (route === "contact") body = `# ${site.name}\n\n${contact}`;
