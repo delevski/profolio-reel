@@ -26,7 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticEntries = locales.flatMap((locale) =>
     staticRoutes.map((route) => ({
       url: `${baseUrl}/${locale}${route}`,
-      lastModified: new Date(),
+      // Skip lastmod when there is no reliable page-specific update date.
       changeFrequency: "weekly" as const,
       priority: route === "" ? 1 : 0.8,
     }))
