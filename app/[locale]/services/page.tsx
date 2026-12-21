@@ -46,6 +46,13 @@ export default async function ServicesPage({ params }: Props) {
           </p>
         ))}
 
+        <p className={cn("mb-6 text-lg leading-relaxed text-text-muted", rtl && "text-right")}>
+          {p.exampleText}{" "}
+          <a href={localizedPath(locale, "/case-studies/agent-office")} className="text-text underline underline-offset-4">
+            {p.exampleLabel}
+          </a>
+        </p>
+
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {p.services.map((item) => (
             <div key={item.title} className={cn("v2-panel p-6", rtl && "text-right")}>
