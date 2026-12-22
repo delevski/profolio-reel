@@ -1,0 +1,101 @@
+---
+title: "NOCA: NVIDIA's Toolkit for Studying AI Agents That Control Computers"
+excerpt: "NVIDIA has released NOCA, an experimental framework for researchers to run AI agents across desktop, browser, and terminal environments while maintaining security controls and observability."
+date: "2026-12-22"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-22-noca-nvidia-s-toolkit-for-studying-ai-agents-that-control-computers.webp"
+imageAlt: "Abstract illustration for: NOCA: NVIDIA's Toolkit for Studying AI Agents That Control Computers"
+coverKind: "generated"
+sourceHref: "https://github.com/NVIDIA/NOCA"
+---
+
+NVIDIA has released NOCA (Open Computer Agent), an experimental toolkit designed for researchers studying how AI agents can safely and effectively control computers. The project addresses a growing research area: understanding how language models can be given agency to interact with graphical interfaces, web browsers, and command-line terminals—while maintaining security boundaries and auditability.
+
+The toolkit is published as open-source Python code on GitHub and has accumulated over 7,000 stars. It's built around a central premise: researchers need a way to run controlled experiments where AI agents attempt real-world computer tasks, with full visibility into what the agent does, what decisions it makes, and how well it succeeds.
+
+## Why it matters
+
+As AI models become more capable, the ability to automate complex workflows across multiple applications is increasingly valuable. But deploying agents that can control computers introduces real security and safety concerns. NOCA addresses this by providing researchers with:
+
+- **Isolation and control:** Tasks run on separate target machines, isolated from the agent's sandbox. The agent cannot directly access the host system; it must route requests through controlled services.
+- **Auditability:** Every action, model decision, and tool approval is recorded and can be inspected after a run completes.
+- **Configurable constraints:** Researchers can study how different security policies—filesystem restrictions, network controls, credential separation—affect what an agent can and cannot do.
+- **Comparative analysis:** The framework supports swapping different models for planning, execution, and assessment roles, enabling systematic evaluation of model capabilities.
+
+The toolkit includes benchmark results on established computer-use evaluation sets (OSWorld, WebArena, MyPCBench, WeaveBench), showing how different models perform on tasks ranging from desktop applications to web-based workflows.
+
+## How it works
+
+NOCA is composed of several interconnected components that work together to sandbox, execute, and observe agent behavior:
+
+```mermaid
+flowchart TD
+    A["User / CLI Commands"] -->|"provisions"| B["Target VM<br/>Multipass or SSH"]
+    B -->|"runs services"| C["Computer, Browser,<br/>Terminal Services"]
+    A -->|"creates"| D["OpenShell Sandbox<br/>with Agent Image"]
+    D -->|"links to"| B
+    D -->|"calls HTTPS"| C
+    D -->|"queries"| E["Model Endpoint<br/>OpenAI-compatible"]
+    A -->|"routes credentials"| E
+    D -->|"records"| F["Task State &<br/>Execution Events"]
+    F -->|"inspected via"| A
+```
+
+### The agent layer
+
+At the core is a Python agent built on Pydantic AI. The agent operates in three distinct roles:
+
+- **Planner:** Takes a natural-language task goal and proposes a sequence of steps.
+- **Executors:** Carry out actions through computer tools (screen interaction), browser tools (web navigation), or terminal tools (command execution).
+- **Assessor:** Evaluates whether the task has been completed successfully against the stated requirements.
+
+Each role can be configured to use a different model endpoint, allowing researchers to compare how different models perform at planning versus execution. The toolkit supports any OpenAI-compatible API endpoint, so model weights are never bundled into the codebase.
+
+### Isolation and routing
+
+The target machine runs three HTTPS services that the agent communicates with. These services act as the only bridge between the sandboxed agent and the actual desktop environment. The agent cannot make direct system calls or access files on the host; all interactions flow through these controlled channels.
+
+The CLI handles credential routing, keeping API keys and authentication tokens out of the sandbox itself. This separation means a compromised agent process cannot exfiltrate credentials used to call the model API.
+
+### Inspection and feedback
+
+Task execution is fully recorded. After a run, researchers can:
+
+- Review the event log showing every action the agent took and the model's reasoning at each step.
+- Inspect tool approvals—if configured, certain actions can be held for human review before execution.
+- Read logs and examine intermediate state to understand where the agent succeeded or failed.
+- Access saved artifacts and final task outcomes.
+
+The toolkit also supports input requests, allowing researchers to provide feedback or corrections during a run if needed.
+
+## How to try it
+
+The quickstart guide is the entry point. For detailed setup instructions, check the [NOCA documentation site](https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview) and the [quickstart](https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart).
+
+The repository includes repeatable example tasks in the `examples/demos/` directory. These cover real-world scenarios like finding a location from a street photo using Google Street View, or booking a multi-leg train journey on a booking site while respecting traveler constraints.
+
+The agent itself can also be run standalone using the Python package in the `agent/` directory. The toolkit supports connecting tools from MCP (Model Context Protocol) servers, or running in Lite mode for direct controller requests without a model.
+
+## Who it's for (and limits)
+
+NOCA is explicitly positioned as an **experimental research toolkit**, not a production deployment system. It's designed for:
+
+- Researchers studying AI agent safety, security, and capability.
+- Teams evaluating how different models perform on computer-use tasks.
+- Developers building benchmarks or evaluation frameworks for agent behavior.
+
+The toolkit is not intended for running untrusted agents on production systems. The security controls are designed to constrain and observe agent behavior in a research context, not to provide guarantees against determined adversaries.
+
+The agent's capabilities depend heavily on the underlying model. The benchmark results show that even state-of-the-art models (Claude Opus 5.5, GPT-5.6-sol) achieve partial success on many tasks—for example, 88.1% full success on OSWorld 1.0 but only 44.4% on OSWorld 2.1. This reflects the genuine difficulty of multi-step reasoning across unfamiliar interfaces.
+
+## Links
+
+- **Repository:** https://github.com/NVIDIA/NOCA
+- **Documentation:** https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview
+- **CLI Reference:** See `docs/cli/README.md` in the repository
+- **Agent Documentation:** See `agent/docs/README.md` in the repository
+- **Research Paper:** Available via arxiv.org/abs/2612.29645
+- **Security Guidance:** See `SECURITY.md` in the repository
+
