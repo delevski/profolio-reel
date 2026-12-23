@@ -1,7 +1,9 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { coreMetadata, corePage } from "@/lib/core-seo";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Button } from "@/components/ui/Button";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { localeAlternates, localizedPath } from "@/lib/i18n/navigation";
+import { localizedPath } from "@/lib/i18n/navigation";
 import { isRtl, type Locale } from "@/lib/i18n/config";
 import { cn } from "@/lib/utils";
 
@@ -9,12 +11,7 @@ type Props = { params: Promise<{ locale: Locale }> };
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
-  const dict = getDictionary(locale);
-  return {
-    title: dict.pages.services.title,
-    description: dict.pages.services.metaDescription,
-    alternates: localeAlternates(locale, "/services"),
-  };
+  return coreMetadata(locale, "services");
 }
 
 export default async function ServicesPage({ params }: Props) {
@@ -35,6 +32,7 @@ export default async function ServicesPage({ params }: Props) {
 
   return (
     <>
+      <StructuredData locale={locale} trail={[corePage(locale, "services")]} />
       <PageHeader label={p.label} title={p.title} subtitle={p.subtitle} isRtl={rtl} />
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         {p.intro.map((paragraph, i) => (
