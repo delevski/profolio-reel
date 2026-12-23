@@ -21,12 +21,12 @@
   },
   "ctaSecondary": {
     "label": "Download CV",
-    "href": "/Or-Delevski-CV.pdf"
+    "href": "/Or-Delevski-CV-QR.pdf"
   },
   "cv": {
     "label": "Download CV",
-    "href": "/Or-Delevski-CV.pdf",
-    "filename": "Or-Delevski-CV.pdf"
+    "href": "/Or-Delevski-CV-QR.pdf",
+    "filename": "Or-Delevski-CV-QR.pdf"
   },
   "contact": {
     "email": "ordi1985@gmail.com",
