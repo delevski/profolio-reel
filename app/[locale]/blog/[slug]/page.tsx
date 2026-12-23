@@ -1,3 +1,6 @@
+import { SITE_URL } from "@/lib/constants";
+import { StructuredData } from "@/components/layout/StructuredData";
+import { corePage } from "@/lib/core-seo";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "@/components/ui/SiteLink";
@@ -26,21 +29,31 @@ export async function generateStaticParams() {
   );
 }
 
+// This article has no Hebrew body override. Describe the verified original in
+// Hebrew for this route without implying that the article itself is translated.
+function articleDescription(locale: Locale, slug: string, excerpt: string) {
+  if (locale === "he" && slug === "2026-11-10-meta-astryx-why-it-matters") {
+    return "סקירה באנגלית על Astryx, מערכת עיצוב בקוד פתוח שאפשר להתאים לשימוש עם סוכני AI.";
+  }
+  return excerpt;
+}
+
 export async function generateMetadata({ params }: Props) {
   const { locale, slug } = await params;
   const post = await getBlogPost(slug, locale);
   if (!post) return { title: "Post Not Found" };
+  const description = articleDescription(locale, post.slug, post.excerpt);
   const images = post.imageUrl
     ? [{ url: post.imageUrl, width: 1200, height: 630, alt: post.imageAlt ?? post.title }]
     : undefined;
   return {
     title: post.title,
-    description: post.excerpt,
+    description,
     alternates: localeAlternates(locale, `/blog/${post.slug}`),
     openGraph: {
       type: "article",
       title: post.title,
-      description: post.excerpt,
+      description,
       publishedTime: post.date,
       locale: locale === "he" ? "he_IL" : "en_US",
       ...(images ? { images } : {}),
@@ -48,7 +61,7 @@ export async function generateMetadata({ params }: Props) {
     twitter: {
       card: images ? "summary_large_image" : "summary",
       title: post.title,
-      description: post.excerpt,
+      description,
       ...(images ? { images: [post.imageUrl as string] } : {}),
     },
   };
@@ -92,15 +105,16 @@ export default async function BlogPostPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
-    description: post.excerpt,
+    description: articleDescription(locale, post.slug, post.excerpt),
     datePublished: post.date,
-    inLanguage: locale,
+    inLanguage: post.lang === "HE" ? "he" : "en",
     ...(post.imageUrl ? { image: post.imageUrl } : {}),
-    author: { "@type": "Person", name: "Or Delevski" },
+    author: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "אור דלבסקי", alternateName: "Or Delevski", url: `${SITE_URL}/${locale}/about` },
   };
 
   return (
     <article className={cn("mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8", rtl && "text-right")}>
+      <StructuredData locale={locale} trail={[corePage(locale, "blog"), { path: `/blog/${post.slug}`, name: post.title }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}

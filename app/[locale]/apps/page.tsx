@@ -1,20 +1,16 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { coreMetadata, corePage } from "@/lib/core-seo";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { AppCard } from "@/components/ui/Card";
 import { getApps } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { localeAlternates } from "@/lib/i18n/navigation";
 import { isRtl, type Locale } from "@/lib/i18n/config";
 
 type Props = { params: Promise<{ locale: Locale }> };
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
-  const dict = getDictionary(locale);
-  return {
-    title: dict.nav.apps,
-    description: dict.pages.apps.subtitle,
-    alternates: localeAlternates(locale, "/apps"),
-  };
+  return coreMetadata(locale, "apps");
 }
 
 export default async function AppsPage({ params }: Props) {
@@ -26,6 +22,7 @@ export default async function AppsPage({ params }: Props) {
 
   return (
     <>
+      <StructuredData locale={locale} trail={[corePage(locale, "apps")]} />
       <PageHeader label={p.label} title={p.title} subtitle={p.subtitle} isRtl={rtl} />
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">

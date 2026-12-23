@@ -1,3 +1,5 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { corePage } from "@/lib/core-seo";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "@/components/ui/SiteLink";
@@ -52,6 +54,7 @@ export default async function CaseStudyPage({ params }: Props) {
         rtl && "text-right"
       )}
     >
+      <StructuredData locale={locale} trail={[corePage(locale, "caseStudies"), { path: `/case-studies/${study.slug}`, name: study.title }]} />
       <Link
         href={localizedPath(locale, "/case-studies")}
         className={cn(

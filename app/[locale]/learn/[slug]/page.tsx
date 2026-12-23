@@ -1,3 +1,5 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { corePage } from "@/lib/core-seo";
 import { notFound } from "next/navigation";
 import Link from "@/components/ui/SiteLink";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -46,6 +48,7 @@ export default async function LearnGuidePage({ params }: Props) {
         rtl && "text-right"
       )}
     >
+      <StructuredData locale={locale} trail={[corePage(locale, "learn"), { path: `/learn/${guide.slug}`, name: guide.title }]} />
       <Link
         href={localizedPath(locale, "/learn")}
         className={cn(

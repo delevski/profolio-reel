@@ -181,6 +181,7 @@ export interface MdxDoc {
   title: string;
   excerpt: string;
   date: string;
+  updatedAt?: string;
   readTime: string;
   tags: string[];
   lang: string;

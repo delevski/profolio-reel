@@ -1,63 +1,25 @@
 import type { MetadataRoute } from "next";
 import { getBlogPosts, getCaseStudies, getLearnGuides } from "@/lib/content";
-import { locales } from "@/lib/i18n/config";
+import { locales, type Locale } from "@/lib/i18n/config";
+import { localeAlternates } from "@/lib/i18n/navigation";
+import { CORE_PATHS } from "@/lib/core-seo";
 
-import { SITE_URL } from "@/lib/constants";
-
-const baseUrl = SITE_URL;
-
-const staticRoutes = [
-  "",
-  "/about",
-  "/blog",
-  "/learn",
-  "/ai-trends",
-  "/projects",
-  "/case-studies",
-  "/services",
-  "/apps",
-  "/contact",
-  "/privacy",
-];
+function entry(locale: Locale, path: string, updatedAt?: string): MetadataRoute.Sitemap[number] {
+  const { canonical, languages } = localeAlternates(locale, path);
+  return {
+    url: canonical,
+    alternates: { languages },
+    // The sitemap must not claim that a deploy, or an unverified publish date, was an edit.
+    ...(updatedAt && Number.isFinite(Date.parse(updatedAt)) ? { lastModified: updatedAt } : {}),
+  };
+}
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const posts = await getBlogPosts();
-
-  const staticEntries = locales.flatMap((locale) =>
-    staticRoutes.map((route) => ({
-      url: `${baseUrl}/${locale}${route}`,
-      lastModified: new Date(),
-      changeFrequency: "weekly" as const,
-      priority: route === "" ? 1 : 0.8,
-    }))
-  );
-
-  const blogRoutes = locales.flatMap((locale) =>
-    posts.map((post) => ({
-      url: `${baseUrl}/${locale}/blog/${post.slug}`,
-      lastModified: new Date(post.date),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    }))
-  );
-
-  const learnRoutes = locales.flatMap((locale) =>
-    getLearnGuides().map((guide) => ({
-      url: `${baseUrl}/${locale}/learn/${guide.slug}`,
-      lastModified: new Date(guide.date),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    }))
-  );
-
-  const caseStudyRoutes = locales.flatMap((locale) =>
-    getCaseStudies().map((study) => ({
-      url: `${baseUrl}/${locale}/case-studies/${study.slug}`,
-      lastModified: new Date(study.date),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    }))
-  );
-
-  return [...staticEntries, ...blogRoutes, ...learnRoutes, ...caseStudyRoutes];
+  const groups = await Promise.all(locales.map(async (locale) => [
+    ...["/", ...CORE_PATHS].map((path) => entry(locale, path)),
+    ...(await getBlogPosts(locale)).map((post) => entry(locale, `/blog/${post.slug}`, post.updatedAt)),
+    ...getLearnGuides(locale).map((guide) => entry(locale, `/learn/${guide.slug}`, guide.updatedAt)),
+    ...getCaseStudies(locale).map((study) => entry(locale, `/case-studies/${study.slug}`, study.updatedAt)),
+  ]));
+  return groups.flat();
 }
