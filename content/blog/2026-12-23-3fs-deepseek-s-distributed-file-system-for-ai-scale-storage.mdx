@@ -1,0 +1,112 @@
+---
+title: "3FS: DeepSeek's Distributed File System for AI-Scale Storage"
+excerpt: "DeepSeek released 3FS, a high-performance distributed file system built to eliminate storage bottlenecks in large-scale AI training and inference. The system aggregates thousands of SSDs and RDMA networks to deliver multi-terabyte-per-second throughput."
+date: "2026-12-23"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-23-3fs-deepseek-s-distributed-file-system-for-ai-scale-storage.webp"
+imageAlt: "Abstract illustration for: 3FS: DeepSeek's Distributed File System for AI-Scale Storage"
+coverKind: "generated"
+sourceHref: "https://github.com/deepseek-ai/3FS"
+---
+
+DeepSeek has open-sourced 3FS (Fire-Flyer File System), a distributed storage layer designed from the ground up for AI workloads. Rather than adapting general-purpose file systems to machine learning, 3FS rethinks storage architecture around the specific access patterns of training, inference, and data preparation at scale.
+
+The core problem 3FS addresses is real: as models grow and training clusters expand, storage becomes a bottleneck. Traditional approaches either force applications to manage complex distributed logic or rely on shared storage that cannot keep pace with compute. 3FS takes a different path—it disaggregates storage across hundreds of nodes, each equipped with multiple high-speed SSDs and RDMA networking, then presents a unified, strongly consistent file interface to applications.
+
+## Why it matters
+
+Modern AI infrastructure requires storage that can sustain gigabytes per second of throughput while remaining simple to program against. In a 240-node production deployment, 3FS achieves an average read bandwidth of 0.96 TiB/s, peaking at 4.67 TiB/s. Write bandwidth averages 0.25 TiB/s with peaks at 3.23 TiB/s. Every 20 minutes, checkpoint writes burst to around 3 TiB/s for about 6 seconds—a workload pattern that would stall conventional storage.
+
+For inference workloads, 3FS introduces a dedicated KVCache mode. In a 300-node deployment serving LLM inference, the system sustains 6.3 TiB/s average read bandwidth (peaking at 10.8 TiB/s) with 14.7 ms median read latency per request. This allows KVCache—the technique of caching key and value vectors to avoid recomputation—to scale beyond DRAM limits while maintaining hit rates above 95% and multi-day time-to-live windows.
+
+The practical impact: teams can build distributed training and serving systems without custom storage logic. Applications see a standard file interface backed by strong consistency guarantees, eliminating entire classes of subtle bugs that plague weakly consistent systems.
+
+## How it works
+
+3FS combines three architectural layers: a disaggregated storage tier, a stateless metadata service, and multiple client interfaces.
+
+```mermaid
+flowchart TD
+    A["Applications<br/>(Training, Inference, Data Prep)"]
+    B["Client Interfaces<br/>(FUSE, USRBIO, Native FS, KVCache)"]
+    C["Stateless Metadata Service<br/>(FoundationDB-backed)"]
+    D["Storage Nodes<br/>(SSDs + RDMA)"]
+    E["Chunk Engine<br/>(Direct I/O)"]
+    
+    A --> B
+    B --> C
+    B --> E
+    C --> D
+    E --> D
+```
+
+### Disaggregated Architecture
+
+Instead of colocating compute and storage, 3FS separates them. Each storage node runs a chunk engine that manages direct I/O to multiple PCIe 5.0 SSDs. In the production cluster, each node has 20 SSDs (30.72 TB each) and dual 400 Gbps RDMA NICs. Applications access storage through RDMA, eliminating the latency and CPU overhead of traditional network protocols. Locality becomes irrelevant—any compute node can read from any storage node at full network speed.
+
+### Strong Consistency via CRAQ
+
+3FS implements Chain Replication with Apportioned Queries (CRAQ) for consistency. This means writes are ordered and durable before acknowledgment, and reads always see committed state. Applications never encounter stale data or ordering anomalies. The tradeoff is straightforward: strong consistency costs throughput compared to eventual consistency, but the simplicity it provides is worth the cost for most AI workloads.
+
+### Metadata and File Interface
+
+Metadata operations (create, delete, rename, permissions) are handled by a stateless service backed by FoundationDB, a transactional key-value store. This design decouples metadata from data, allowing metadata to scale independently. The file interface is standard POSIX—directories, files, permissions—so existing tools and libraries work without modification. No new storage API to learn.
+
+### Multiple I/O Paths
+
+3FS provides four ways to access storage, each optimized for different use cases:
+
+- **FUSE**: A kernel-space mount that works with any POSIX application. Simplest to use, but adds kernel context-switch overhead.
+- **USRBIO**: User-space ring-based I/O with Python bindings. Bypasses the kernel for lower latency and higher throughput when applications need it.
+- **Native Filesystem Client**: Direct C++ client library for applications that want to avoid FUSE entirely.
+- **KVCache Client**: Specialized SDK that accesses the storage service's chunk API directly, optimized for the access patterns of LLM inference caching.
+
+### Erasure Coding and Recent Additions
+
+The `vnext` branch adds erasure coding (EC) support, reducing storage overhead for replication. It also introduces a dedicated KVCache client that bypasses the file interface entirely, accessing chunks directly for better performance on inference workloads.
+
+## How to try it
+
+The repository includes a Docker build environment for reproducible compilation. After cloning and updating submodules, the build process is:
+
+```bash
+git submodule update --init --recursive
+
+docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker
+docker run --rm -it -v "$PWD":/workspace -w /workspace 3fs-build-env:dev bash
+
+jobs=8
+cmake -S . -B build \
+      -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 \
+      -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \
+      -DHF3FS_DEPENDENCY_BUILD_JOBS="$jobs" \
+      -DHF3FS_SHUFFLE_METHOD=g++10
+cmake --build build -j "$jobs"
+```
+
+The build requires roughly 32 GB of RAM and 60 GB of free disk space. Binaries are placed in `build/bin/` (C++ components like `storage_main`, `meta_main`, `hf3fs_fuse_main`) and `build/cargo-target/` (Rust tools like `hf3fs-webui` and `trash_cli`).
+
+For native builds outside Docker on Ubuntu 24.04, see the prerequisites in the README. Key requirements: Clang/LLVM 18, CMake 3.25+, Rust 1.95+, and system libraries including Boost and FoundationDB client.
+
+To benchmark a 3FS mount with fio, refer to the USRBIO fio engine documentation in the repository.
+
+## Who it's for (and limits)
+
+3FS is built for organizations running large-scale AI infrastructure: training clusters with hundreds of nodes, LLM serving systems, and data preparation pipelines. It assumes:
+
+- Hardware: x86_64 with SSE4.2 and AVX2 (or ARM64 with ARMv8-A and LSE). Multiple high-speed SSDs per storage node. RDMA networking (400 Gbps in production deployments).
+- Workload: Throughput-oriented access patterns. Strong consistency requirements. Tolerance for the overhead of a distributed system.
+
+3FS is not a drop-in replacement for NFS or object storage. It is purpose-built for the specific demands of AI infrastructure and assumes you have the hardware and scale to justify it. Smaller deployments or workloads that benefit from eventual consistency may find simpler solutions more practical.
+
+The system is production-tested at DeepSeek scale, but adopting it requires operational expertise in distributed systems, storage configuration, and cluster management.
+
+## Links
+
+- **Repository**: https://github.com/deepseek-ai/3FS
+- **3FS Paper**: Available in `docs/3fs_paper.pdf` in the repository
+- **Documentation**: Native Filesystem Client, Python USRBIO and FUSE bindings, KVCache Client SDK, Blob KV Client, Chunk Engine, WebUI, and CLI utilities are documented in `src/` subdirectories
+- **Build and Deployment**: See `docker/README.md` for container setup and `deploy/data_placement/README.md` for placement strategy
+

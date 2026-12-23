@@ -1,122 +1,122 @@
 [
   {
-    "id": "2026-12-22-github-1",
+    "id": "2026-12-23-github-1",
     "title": "NVIDIA/NOCA",
     "source": "GitHub",
     "description": {
-      "en": "NVIDIA's Open Computer Agent (NOCA) enables AI agents to control desktop, browser, and terminal workflows on isolated machines. It provides a CLI tool for automating complex computer-use tasks across different environments.",
-      "he": "NVIDIA NOCA היא כלי AI שמאפשרת לסוכנים לשלוט במחשב, דפדפן וטרמינל. היא עוזרת לאוטומציה של משימות מורכבות על מכונות מבודדות."
+      "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "he": "טרנד חדש: NVIDIA/NOCA. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/NVIDIA/NOCA",
-    "stars": 7083,
+    "stars": 10012,
     "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/NOCA"
   },
   {
-    "id": "2026-12-22-github-2",
+    "id": "2026-12-23-github-2",
     "title": "deepseek-ai/3FS",
     "source": "GitHub",
     "description": {
-      "en": "DeepSeek's 3FS is a high-performance distributed file system optimized for AI training and inference workloads. It addresses scalability challenges in modern machine learning infrastructure.",
-      "he": "3FS היא מערכת קבצים מתוכננת במיוחד לאימון ולהסקה של AI. היא פותרת בעיות של קנה מידה בתשתיות למידה עמוקה."
+      "en": "DeepSeek's 3FS is a high-performance distributed file system built specifically for AI training and inference workloads. It addresses storage bottlenecks that slow down large-scale machine learning operations.",
+      "he": "3FS היא מערכת קבצים מתוכננת במיוחד לאימון וריצה של מודלי AI. היא פותרת בעיות אחסון שמעכבות פעולות למידה בקנה מידה גדול."
     },
     "href": "https://github.com/deepseek-ai/3FS",
-    "stars": 11885,
+    "stars": 12377,
     "imageUrl": "https://opengraph.githubassets.com/1/deepseek-ai/3FS"
   },
   {
-    "id": "2026-12-22-github-3",
-    "title": "kalil0321/reverse-api-engineer",
-    "source": "GitHub",
-    "description": {
-      "en": "This tool automatically reverse-engineers websites into typed API clients compatible with Claude, Codex, Cursor, and OpenCode. It streamlines API integration by extracting structure directly from web interfaces.",
-      "he": "הכלי הזה הופך אתרים לקוד API מסודר ומוקלד. היא עובדת עם כלים פופולריים כמו Claude ו-Cursor."
-    },
-    "href": "https://github.com/kalil0321/reverse-api-engineer",
-    "stars": 6904,
-    "imageUrl": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer"
-  },
-  {
-    "id": "2026-12-22-github-4",
+    "id": "2026-12-23-github-3",
     "title": "google/skills",
     "source": "GitHub",
     "description": {
-      "en": "Google Skills provides pre-built agent capabilities for Google products and technologies. It enables developers to quickly integrate Google services into AI agent workflows.",
-      "he": "Google Skills מספקת יכולות מוכנות לשימוש עבור סוכנים AI. היא מאפשרת שילוב מהיר של שירותי Google בזרימות עבודה."
+      "en": "Google's Skills library provides reusable agent capabilities for Google products and technologies. Developers can integrate these pre-built skills to accelerate AI agent development.",
+      "he": "ספריית Skills של גוגל מאפשרת למפתחים להשתמש בכישורים מוכנים לשימוש עם מוצרי גוגל. זה מאיץ את בניית סוכנים בינה מלאכותית."
     },
     "href": "https://github.com/google/skills",
-    "stars": 26524,
+    "stars": 26949,
     "imageUrl": "https://opengraph.githubassets.com/1/google/skills"
   },
   {
-    "id": "2026-12-22-github-5",
+    "id": "2026-12-23-github-4",
     "title": "sickn33/agentic-awesome-skills",
     "source": "GitHub",
     "description": {
-      "en": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "he": "טרנד חדש: sickn33/agentic-awesome-skills. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/sickn33/agentic-awesome-skills",
-    "stars": 53957,
+    "stars": 54487,
     "imageUrl": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills"
   },
   {
-    "id": "2026-12-22-huggingface-6",
+    "id": "2026-12-23-github-5",
+    "title": "HKUDS/Vibe-Trading",
+    "source": "GitHub",
+    "description": {
+      "en": "Vibe-Trading is a personal trading agent that automates investment decisions and portfolio management. It demonstrates practical AI agent applications in financial decision-making.",
+      "he": "Vibe-Trading הוא סוכן AI שמנהל ההשקעות ומקבל החלטות מסחר. זה מראה כיצד AI יכול לעזור בניהול תיקי השקעות."
+    },
+    "href": "https://github.com/HKUDS/Vibe-Trading",
+    "stars": 42799,
+    "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading"
+  },
+  {
+    "id": "2026-12-23-huggingface-6",
     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "source": "Hugging Face",
     "description": {
-      "en": "Mistral's NemoChonk-Nano-95B is a trending multimodal model handling image, text, and text-to-text tasks. With 24K+ downloads, it offers efficient performance for vision-language applications.",
-      "he": "NemoChonk-Nano-95B היא מודל חדיש שמעבד תמונות וטקסט. היא פופולרית עם יותר מ-24,000 הורדות."
+      "en": "Mistral's NemoChonk-Nano-95B is a compact multimodal model handling image and text inputs. It balances performance with efficiency for resource-constrained deployments.",
+      "he": "NemoChonk-Nano-95B של Mistral הוא מודל קומפקטי שמעבד תמונות וטקסט. הוא מאזן בין ביצועים לבין שימוש יעיל במשאבים."
     },
     "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "stars": 2293,
+    "stars": 2452,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png"
   },
   {
-    "id": "2026-12-22-huggingface-7",
-    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "source": "Hugging Face",
-    "description": {
-      "en": "DeepSeek's V4.1-Flash is a high-performing multimodal model with 134K+ downloads and 4.6K likes. It excels at processing images and text for real-world applications.",
-      "he": "DeepSeek V4.1-Flash היא מודל חזק מאוד עם יותר מ-134,000 הורדות. היא טובה בעיבוד תמונות וטקסט."
-    },
-    "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "stars": 4608,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
-  },
-  {
-    "id": "2026-12-22-huggingface-8",
+    "id": "2026-12-23-huggingface-7",
     "title": "meta-models/Muse-Glimmer-1.5-30B",
     "source": "Hugging Face",
     "description": {
-      "en": "Meta's Muse-Glimmer-1.5-30B is a compact multimodal model for image-text tasks with 24K+ downloads. It balances performance and efficiency for resource-constrained deployments.",
-      "he": "Muse-Glimmer-1.5-30B היא מודל קומפקטי של Meta לעיבוד תמונות וטקסט. היא טובה למערכות עם משאבים מוגבלים."
+      "en": "Meta's Muse-Glimmer-1.5-30B is a trending multimodal model combining image and text understanding. With 36K+ downloads, it's gaining traction for vision-language applications.",
+      "he": "Muse-Glimmer-1.5-30B של Meta הוא מודל שמבין תמונות וטקסט ביחד. הוא זוכה לפופולריות בקרב מפתחים."
     },
     "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "stars": 1387,
+    "stars": 1567,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
   },
   {
-    "id": "2026-12-22-huggingface-9",
+    "id": "2026-12-23-huggingface-8",
+    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "source": "Hugging Face",
+    "description": {
+      "en": "DeepSeek's V4.1-Flash is a high-performing multimodal model with 152K+ downloads and strong community adoption. It excels at processing both images and text efficiently.",
+      "he": "DeepSeek V4.1-Flash הוא מודל חזק שמעבד תמונות וטקסט בהצלחה. הוא הורד יותר מ-150,000 פעמים."
+    },
+    "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "stars": 4784,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
+  },
+  {
+    "id": "2026-12-23-huggingface-9",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 11174, downloads: 455790.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 11369, downloads: 475674.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 11174,
+    "stars": 11369,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-22-huggingface-10",
-    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "id": "2026-12-23-huggingface-10",
+    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Mistral's NemoChonk-Flash-422B is a large-scale multimodal model for advanced image-text processing. It targets high-capacity deployments requiring maximum performance.",
-      "he": "NemoChonk-Flash-422B היא מודל גדול מאוד לעיבוד תמונות וטקסט מתקדם. היא מתאימה למערכות בעלות כושר חישוב גבוה."
+      "en": "NVIDIA's Nemotron-Labs-Cascade-3-30B is a text generation model optimized for efficient inference. It's designed for production deployments requiring fast, reliable language generation.",
+      "he": "Nemotron-Labs-Cascade-3-30B של NVIDIA הוא מודל ליצירת טקסט מהיר ויעיל. הוא מתאים לשימוש בייצור."
     },
-    "href": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "stars": 836,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png"
+    "href": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "stars": 877,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png"
   }
 ]
