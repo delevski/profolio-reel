@@ -1,3 +1,5 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { coreMetadata, corePage } from "@/lib/core-seo";
 import Image from "next/image";
 import Link from "@/components/ui/SiteLink";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -7,7 +9,6 @@ import { getTrendDigests } from "@/lib/ai-trends";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { isRtl, type Locale } from "@/lib/i18n/config";
 import { localizedPath } from "@/lib/i18n/navigation";
-import { localeAlternates } from "@/lib/i18n/navigation";
 import { cn } from "@/lib/utils";
 import type { TrendDigest } from "@/lib/types";
 
@@ -18,12 +19,7 @@ const OPEN_DAYS = 7;
 
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
-  const dict = getDictionary(locale);
-  return {
-    title: dict.pages.aiTrends.title,
-    description: dict.pages.aiTrends.subtitle,
-    alternates: localeAlternates(locale, "/ai-trends"),
-  };
+  return coreMetadata(locale, "aiTrends");
 }
 
 function formatDay(date: string, locale: Locale) {
@@ -135,6 +131,7 @@ export default async function AiTrendsPage({ params }: Props) {
 
   return (
     <>
+      <StructuredData locale={locale} trail={[corePage(locale, "aiTrends")]} />
       <PageHeader label={p.label} title={p.title} subtitle={p.subtitle} isRtl={rtl} />
       <div className="mx-auto max-w-7xl px-4 pb-20 pt-8 sm:px-6 lg:px-8" dir={rtl ? "rtl" : "ltr"}>
         {digests.length === 0 ? (
