@@ -2,6 +2,8 @@ import Link from "@/components/ui/SiteLink";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { localizedPath, switchLocalePath } from "@/lib/i18n/navigation";
 import { BrandMark } from "@/components/layout/BrandMark";
+import { corePage, CORE_FOOTER_KEYS } from "@/lib/core-seo";
+import { HOME_LABEL } from "@/lib/structured-data";
 import type { Locale } from "@/lib/i18n/config";
 
 /** Site footer — v2 look (brand · tagline · meta) plus the inner-page links. */
@@ -11,14 +13,15 @@ export function Footer({ locale }: { locale: Locale }) {
   const he = locale === "he";
 
   const links = [
-    { href: "/projects", label: dict.nav.projects },
+    { href: "/", label: HOME_LABEL[locale] },
+    ...CORE_FOOTER_KEYS.map((key) => {
+      const { path, name } = corePage(locale, key);
+      return { href: path, label: name };
+    }),
     { href: "/case-studies", label: dict.nav.caseStudies },
-    { href: "/blog", label: dict.nav.blog },
     { href: "/learn", label: dict.footer.tutorials },
     { href: "/ai-trends", label: dict.nav.aiTrends },
     { href: "/apps", label: dict.nav.apps },
-    { href: "/about", label: dict.nav.about },
-    { href: "/contact", label: dict.nav.contact },
     { href: "/reel", label: he ? "רִיל" : "Reel" },
     { href: "/privacy", label: dict.footer.privacy },
   ];
