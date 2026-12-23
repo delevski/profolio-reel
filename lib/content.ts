@@ -33,6 +33,11 @@ function readJson<T>(filename: string): T {
   return JSON.parse(raw) as T;
 }
 
+function readModificationDate(value: unknown): string | undefined {
+  if (typeof value === "string") return value;
+  return value instanceof Date && Number.isFinite(value.getTime()) ? value.toISOString() : undefined;
+}
+
 function getMdxDocs(subdir: string): MdxDoc[] {
   const dir = path.join(contentDir, subdir);
   if (!fs.existsSync(dir)) return [];
@@ -49,6 +54,7 @@ function getMdxDocs(subdir: string): MdxDoc[] {
         title: data.title as string,
         excerpt: data.excerpt as string,
         date: data.date as string,
+        updatedAt: readModificationDate(data.updatedAt),
         readTime: data.readTime as string,
         tags: (data.tags as string[]) ?? [],
         lang: (data.lang as string) ?? "EN",
@@ -162,6 +168,7 @@ function applyHebrewMdxOverride(subdir: string, doc: MdxDoc): MdxDoc {
   const { data, content } = matter(fs.readFileSync(hePath, "utf-8"));
   return {
     ...doc,
+    updatedAt: readModificationDate(data.updatedAt),
     title: (data.title as string) || doc.title,
     excerpt: (data.excerpt as string) || doc.excerpt,
     difficulty: (data.difficulty as string | undefined) ?? doc.difficulty,
