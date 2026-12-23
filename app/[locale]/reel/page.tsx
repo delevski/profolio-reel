@@ -1,10 +1,13 @@
+import { StructuredData } from "@/components/layout/StructuredData";
+import { localeAlternates } from "@/lib/i18n/navigation";
+import type { Locale } from "@/lib/i18n/config";
 import { readFileSync } from "fs";
 import path from "path";
 import type { Metadata } from "next";
 import { ReelExperience } from "@/components/reel/ReelExperience";
 import type { ReelManifest } from "@/lib/reel/types";
 
-export const metadata: Metadata = {
+const metadata: Metadata = {
   title: "Reel",
   description:
     "Scroll-driven promotional reel — ideas into digital products, powered by AI.",
@@ -41,7 +44,21 @@ function loadManifest(): ReelManifest {
   return JSON.parse(readFileSync(file, "utf8")) as ReelManifest;
 }
 
-export default function ReelPage() {
+type Props = { params: Promise<{ locale: Locale }> };
+const titleFor = (locale: Locale) => locale === "he" ? "ריל" : "Reel";
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  return { ...metadata, title: titleFor(locale), alternates: localeAlternates(locale, "/reel") };
+}
+
+export default async function ReelPage({ params }: Props) {
+  const { locale } = await params;
   const manifest = loadManifest();
-  return <ReelExperience manifest={manifest} />;
+  return (
+    <>
+      <StructuredData locale={locale} trail={[{ path: "/reel", name: titleFor(locale) }]} />
+      <ReelExperience manifest={manifest} />
+    </>
+  );
 }
