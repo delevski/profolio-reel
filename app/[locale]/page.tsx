@@ -1,3 +1,4 @@
+import { StructuredData } from "@/components/layout/StructuredData";
 import { Hero } from "@/components/sections/Hero";
 import { Marquee } from "@/components/ui/Marquee";
 import { BlogPreview } from "@/components/sections/BlogPreview";
@@ -25,6 +26,7 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
+      <StructuredData locale={locale} />
       <Hero site={site} locale={locale} />
       <Marquee />
       <BlogPreview locale={locale} />

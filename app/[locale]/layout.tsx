@@ -1,4 +1,4 @@
-import { identity, serializeJsonLd } from "@/lib/agent/readiness";
+import { BRAND_ICON } from "@/lib/structured-data";
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "./" },
   icons: {
-    icon: [{ url: "/favicon.ico" }],
+    icon: [{ url: BRAND_ICON, type: "image/svg+xml", sizes: "any" }],
     apple: [{ url: "/apple-touch-icon.png", sizes: "512x512" }],
   },
   openGraph: {
@@ -96,7 +96,6 @@ export default async function LocaleLayout({ children, params }: Props) {
       suppressHydrationWarning
     >
       <head>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(identity) }} />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <link rel="preload" href="/v2/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <meta name="theme-color" content="#06080d" />
