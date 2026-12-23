@@ -336,11 +336,14 @@ html[data-theme="dark"] .i-moon,html[data-theme="light"] .i-sun{display:none}
 .ct-links svg{width:18px;height:18px}
 
 /* footer */
-.site-foot{border-top:1px solid var(--line);padding:34px 0 40px}
+.site-foot{border-top:1px solid var(--line);padding:34px 0 76px}
 .foot-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-tag{font-family:var(--f-display);font-weight:600;font-size:18px}
 .foot-meta{color:var(--dim);font-size:14px}
 .foot-meta a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.foot-links a{color:var(--muted);font-size:14px;transition:color .2s}
+.foot-links a:hover{color:var(--text)}
 
 /* motion */
 .load{opacity:0;transform:translateY(24px);animation:rise 1s var(--d,0ms) var(--ease) forwards}
