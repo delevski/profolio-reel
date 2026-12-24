@@ -1,6 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "name": "ordel_website",
+  "redirects": [
+    {
+      "source": "/cv.pdf",
+      "destination": "https://ordel.dev/Or-Delevski-CV-QR.pdf",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
