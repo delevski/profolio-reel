@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-25",
+  "trendOfTheDay": {
+    "slug": "2026-12-25-mlflow-an-open-source-platform-for-managing-ai-applications-at-scale",
+    "title": "MLflow: An Open-Source Platform for Managing AI Applications at Scale",
+    "titleHe": "MLflow: פלטפורמה קוד פתוח לניהול יישומי AI בקנה מידה גדול",
+    "excerpt": "With over 60 million monthly downloads, MLflow provides observability, evaluation, and cost management tools for LLM applications and traditional ML models—fully self-hostable on your own infrastructure.",
+    "excerptHe": "עם למעלה מ-60 מיליון הורדות חודשיות, MLflow מספקת כלים לתצפיתיות, הערכה וניהול עלויות ליישומי LLM ומודלי ML מסורתיים—ניתן להנחות בעצמכם על התשתית שלכם.",
+    "sourceHref": "https://github.com/mlflow/mlflow",
+    "image": "/blog/ai-trends/2026-12-25-mlflow-an-open-source-platform-for-managing-ai-applications-at-scale.webp",
+    "imageAlt": "Abstract illustration for: MLflow: An Open-Source Platform for Managing AI Applications at Scale"
+  },
+  "items": [
+    {
+      "id": "2026-12-25-github-1",
+      "source": "github",
+      "title": "Thysrael/Horizon",
+      "href": "https://github.com/Thysrael/Horizon",
+      "stars": 17465,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
+      "summary": {
+        "en": "Horizon is an AI-powered news aggregator that automatically generates daily briefings in English and Chinese, helping users stay informed with personalized AI-curated content.",
+        "he": "Horizon הוא כלי חדשות בעזרת AI שיוצר סיכומים יומיים אוטומטיים בעברית ובאנגלית כדי להישאר עדכנים."
+      }
+    },
+    {
+      "id": "2026-12-25-github-2",
+      "source": "github",
+      "title": "ccch1mneyyy/dsh-Go",
+      "href": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars": 76405,
+      "language": "Dart",
+      "imageUrl": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
+      "summary": {
+        "en": "dsh-Go brings multiple AI agents (DeepSeek, Claude, and others) to your mobile device with the ability to remotely control your computer from your phone.",
+        "he": "dsh-Go מאפשר הרצת סוכנים AI שונים על הטלפון שלך ושליטה מרחוק במחשב שלך."
+      }
+    },
+    {
+      "id": "2026-12-25-github-3",
+      "source": "github",
+      "title": "google-gemini/demolab",
+      "href": "https://github.com/google-gemini/demolab",
+      "stars": 9776,
+      "language": "JavaScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+      "summary": {
+        "en": "Google's Demolab provides ready-to-use skills, prompts, and scripts for building and reproducing Gemini model demonstrations.",
+        "he": "Demolab של Google מכיל קוד וטמפלטים לבניית דוגמאות עם מודל Gemini."
+      }
+    },
+    {
+      "id": "2026-12-25-github-4",
+      "source": "github",
+      "title": "alibaba/open-code-review",
+      "href": "https://github.com/alibaba/open-code-review",
+      "stars": 61064,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
+      "summary": {
+        "en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "he": "טרנד חדש: alibaba/open-code-review. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-25-github-5",
+      "source": "github",
+      "title": "mlflow/mlflow",
+      "href": "https://github.com/mlflow/mlflow",
+      "stars": 30102,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/mlflow/mlflow",
+      "summary": {
+        "en": "MLflow is an open-source platform for managing the full lifecycle of AI applications, including debugging, evaluation, monitoring, and cost optimization for agents and LLMs.",
+        "he": "MLflow הוא פלטפורמה פתוחה לניהול אפליקציות AI מתחילת פיתוח עד ייצור."
+      }
+    },
+    {
+      "id": "2026-12-25-huggingface-6",
+      "source": "huggingface",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "stars": 1857,
+      "tag": "image-text-to-text",
+      "downloads": 54301,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+      "summary": {
+        "en": "Muse-Glimmer-1.5-30B is a trending multimodal model that processes both images and text to generate text outputs, with over 54k downloads.",
+        "he": "Muse-Glimmer הוא מודל שמעבד תמונות וטקסט ויוצר תשובות טקסט."
+      }
+    },
+    {
+      "id": "2026-12-25-huggingface-7",
+      "source": "huggingface",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "stars": 2722,
+      "tag": "image-text-to-text",
+      "downloads": 38728,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+      "summary": {
+        "en": "NemoChonk-Nano-95B is Mistral's efficient multimodal model combining image and text understanding, gaining traction with 2,700+ likes on Hugging Face.",
+        "he": "NemoChonk-Nano של Mistral הוא מודל חזק שמבין תמונות וטקסט."
+      }
+    },
+    {
+      "id": "2026-12-25-huggingface-8",
+      "source": "huggingface",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "stars": 5056,
+      "tag": "image-text-to-text",
+      "downloads": 195267,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5056, downloads: 195267.",
+        "he": "טרנד חדש: deepseek-ai/DeepSeek-V4.1-Flash-1214. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-25-huggingface-9",
+      "source": "huggingface",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "href": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "stars": 1060,
+      "tag": "text-generation",
+      "downloads": 16410,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
+      "summary": {
+        "en": "NVIDIA's Nemotron-Labs-Cascade-3-30B is a text generation model optimized for efficiency and quality, designed for production AI applications.",
+        "he": "Nemotron של NVIDIA הוא מודל יעיל ליצירת טקסט באיכות גבוהה."
+      }
+    },
+    {
+      "id": "2026-12-25-huggingface-10",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 11667,
+      "tag": "image-text-to-text",
+      "downloads": 516189,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 11667, downloads: 516189.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}
