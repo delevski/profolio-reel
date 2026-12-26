@@ -1,0 +1,110 @@
+---
+title: "Reverse API Engineer: הפוך תעבורת אתרים לקליינטים API מוקלדים"
+excerpt: "כלי Python שתופס תעבורת רשת מכל אתר ויוצר באופן אוטומטי קליינטים API נקיים ומוקלדים בשפות מרובות — ללא עבודה ידנית ב-DevTools."
+---
+
+Reverse API Engineer (RAE) פותר נקודת חיכוך בפיתוח מודרני: הפוך קריאות API פנימיות של אתר לקליינט שמישהו יכול להשתמש בו. במקום לפתוח ידנית את DevTools, להעתיק פקודות cURL ולכתוב boilerplate, אתה גולש באתר (או משאיר לסוכן AI לעשות זאת), ו-RAE יוצר קליינט עובד ומוקלד בשפה שלך.
+
+הפרויקט קיבל תאוצה משמעותית, והגיע ליותר מ-12,000 כוכבים ב-GitHub. הוא תוכנן לעבוד לצד עוזרי קידוד AI כמו Claude, Cursor, Codex ואחרים, או כ-CLI עצמאי או כ-skill משולב.
+
+## למה זה חשוב
+
+web scraping ואינטגרציית API בדרך כלל דורשות reverse-engineering ידנית. מפתח צריך:
+1. לפתוח את DevTools בדפדפן
+2. לנווט באתר ולהפעיל את הבקשות שחשובות לו
+3. לבדוק את כרטיסיית הרשת, להעתיק פרטי בקשה
+4. לכתוב ספריית קליינט עם טיפוסים וטיפול בשגיאות
+
+זה משעמם, עדיר לטעויות, ולא מתרחב. אתרים רבים לא מפרסמים APIs, אבל הם כן עושים בקשות HTTP — לעתים קרובות מובנות היטב. RAE מאוטומט את שלב הגילוי וה-codegen, ומאפשר לך להתמקד בהשתלבות בפועל.
+
+הכלי גם משתלב עם סוכני AI, כלומר אתה יכול לתאר מה אתה רוצה ("הביא את כל המשרות של Apple מעמוד הקריירה שלהם") ולתת לסוכן לנווט באתר באופן עצמאי ולהוציא את הקליינט.
+
+## איך זה עובד
+
+RAE פועל בשלוש מצבים, כל אחד מתאים לזרימות עבודה שונות:
+
+```mermaid
+flowchart TD
+    A["User provides website & goal"] --> B{"Choose mode"}
+    B -->|"Manual"| C["User drives browser<br/>RAE captures traffic"]
+    B -->|"Agent"| D["AI agent drives browser<br/>RAE captures traffic"]
+    B -->|"Engineer"| E["Re-run generation<br/>on saved HAR file"]
+    C --> F["Network traffic → HAR file"]
+    D --> F
+    E --> F
+    F --> G["LLM reads HAR<br/>generates typed client"]
+    G --> H["Output: API client<br/>+ README + examples"]
+```
+
+### Manual mode
+אתה פותח חלון דפדפן ונווט באתר בעצמך. RAE רושם את כל תעבורת הרשת מהחלון הזה לקובץ HAR (HTTP Archive). כשאתה סוגר את הדפדפן, התעבורה שנתפסה נשלחת ל-LLM, שקורא את הבקשות והתגובות ויוצר קליינט API עובד.
+
+הכלי יכול להשתמש או בפרופיל Chrome נפרד (שמשמר אותך מחובר בין הפעלות) או להצמיד לחלון Chrome הקיים שלך אם אתה מפעיל remote debugging.
+
+### Agent mode
+סוכן AI מנווט באופן עצמאי את הדפדפן כדי להשיג את המטרה שלך. RAE תומך בבקצועי דפדפן מרובים:
+- **chrome-mcp** (ברירת מחדל): משתמש ב-Chrome האמיתי שלך דרך DevTools Protocol, שומר על הפעלות וקוקיז. דורש Node.js 20.19+ ו-Chrome 146+ עם remote debugging מופעל להרצות headed.
+- **auto**: משתמש ב-Playwright MCP, רושם קובץ HAR, ולא דורש הגדרת Chrome.
+- **agent-browser**: משתמש ב-Vercel's agent-browser CLI, שה-rae יכול להתקין באופן אוטומטי.
+
+הרצות headless דילגות על הודעת החיבור ועובדות בסביבות CI/CD. עבור instances Chrome מרוחקים (containers, מכונות אחרות), אתה יכול להצביע ל-RAE לכתובת DevTools.
+
+### Engineer mode
+אם כבר תפסת קובץ HAR, אתה יכול להריץ מחדש יצירת קוד ללא re-browsing. זה שימושי לעדכון ה-prompt או ניסיון שפות פלט שונות.
+
+### שפות פלט
+RAE יוצר קליינטים ב-Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, או PowerShell. ברירת המחדל היא Python. כל קליינט שנוצר כולל README וקוד דוגמה לשימוש.
+
+## איך לנסות זאת
+
+התקן דרך pip או uv:
+
+```bash
+uv tool install reverse-api-engineer   # or: pip install reverse-api-engineer
+```
+
+עבור manual mode (אם אין לך Chrome), הוסף את התלות האופציונלית:
+
+```bash
+uv tool install "reverse-api-engineer[manual]"
+playwright install chromium
+```
+
+ואז הרץ את ה-CLI:
+
+```bash
+reverse-api-engineer
+> fetch all apple jobs from their careers page
+```
+
+הדפדפן נפתח. נווט והתקשר לפי הצורך, ואז סגור אותו. RAE יוצר תיקייה עם `api_client.py`, README, וקוד דוגמה לשימוש.
+
+אתה יכול לשלב את RAE לסוכן קידוד AI שלך על ידי התקנת ה-skill:
+
+```bash
+npx skills add kalil0321/reverse-api-engineer
+```
+
+ואז בקש מהסוכן שלך (Claude Code, Cursor, וכו') מה שאתה צריך, והוא יידע איך להתקשר ל-RAE.
+
+לאפשרויות תצורה מפורטות, ראה את ה-README. הגדרות חיות ב-`~/.reverse-api/config.json` וניתן לערוך דרך `/settings` ב-CLI. אתה יכול לבחור את ה-LLM שלך (Sonnet 5.6 הוא ברירת המחדל; Opus 5.6 זמין למשימות מורכבות יותר), שפת פלט, וספק סוכן.
+
+## למי זה (וגבולות)
+
+RAE שימושי עבור:
+- **מפתחים המשתלבים עם אתרים שלא מפרסמים APIs** אבל כן עושים קריאות HTTP מובנות.
+- **צוותים הבונים נגד אפליקציות web פנימיות או של צד שלישי** כאשר חוזה ה-API לא מתועד רשמית.
+- **זרימות עבודה של סוכן AI** כאשר אתה רוצה לתאר משימה ולתת לסוכן להבין את קריאות ה-API.
+
+תמיכת פלטפורמה: Linux, Apple Silicon macOS, ו-64-bit Windows נתמכים במלואם. Intel macOS ו-32-bit Windows כבר לא נתמכים על ידי תלות ה-cryptography; ה-README מציין שזה לא נתיב התקנה נתמך.
+
+הערה ארכיטקטורית אחת: הרצות chrome-mcp לא שומרות קובץ HAR, כך שאתה לא יכול להנדס מחדש אותן עם הפקודה `engineer` — היית צריך להריץ `agent` שוב. הרצות manual, auto, ו-agent-browser כן שומרות קבצי HAR ותומכות בהנדסה מחדש.
+
+הכלי דורש או מפתח API של LLM (Claude, OpenAI, וכו') או הגדרת סוכן מקומית (Hermes, OpenCode, Ollama). בדוק את ה-README לרשימה המלאה של מודלים ו-SDKs נתמכים.
+
+## קישורים
+
+- **Repository**: https://github.com/kalil0321/reverse-api-engineer
+- **PyPI package**: https://pypi.org/project/reverse-api-engineer/
+- **Full README and configuration guide**: בדוק את ה-GitHub repository לקבלת הגדרה מפורטת, כל המודלים הנתמכים, וצעדי פתרון בעיות.
+

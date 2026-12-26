@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-26",
+  "trendOfTheDay": {
+    "slug": "2026-12-26-reverse-api-engineer-turn-website-traffic-into-typed-api-clients",
+    "title": "Reverse API Engineer: Turn Website Traffic Into Typed API Clients",
+    "titleHe": "Reverse API Engineer: הפוך תעבורת אתרים לקליינטים API מוקלדים",
+    "excerpt": "A Python tool that captures network traffic from any website and automatically generates clean, typed API clients in multiple languages—no manual DevTools work required.",
+    "excerptHe": "כלי Python שתופס תעבורת רשת מכל אתר ויוצר באופן אוטומטי קליינטים API נקיים ומוקלדים בשפות מרובות — ללא עבודה ידנית ב-DevTools.",
+    "sourceHref": "https://github.com/kalil0321/reverse-api-engineer",
+    "image": "/blog/ai-trends/2026-12-26-reverse-api-engineer-turn-website-traffic-into-typed-api-clients.webp",
+    "imageAlt": "Abstract illustration for: Reverse API Engineer: Turn Website Traffic Into Typed API Clients"
+  },
+  "items": [
+    {
+      "id": "2026-12-26-github-1",
+      "source": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "href": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 7652,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+      "summary": {
+        "en": "AI agents can now generate complete 2D game assets and playable browser games from text requests, including characters, animations, maps, and full game logic.",
+        "he": "סוכנים AI יכולים ליצור משחקי דו-מימד שלמים ישירות מתיאור טקסט, כולל דמויות, אנימציות ומפות שאפשר לשחק בדפדפן."
+      }
+    },
+    {
+      "id": "2026-12-26-github-2",
+      "source": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "href": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 172257,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": {
+        "en": "An AI skill that automates professional UI/UX design decisions across web, mobile, and desktop platforms using design intelligence.",
+        "he": "כלי AI שמסייע בעיצוב ממשקי משתמש מקצועיים על כל הפלטפורמות בעזרת ידע עיצוב מובנה."
+      }
+    },
+    {
+      "id": "2026-12-26-github-3",
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "href": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 12080,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
+      "summary": {
+        "en": "Automatically reverse-engineer any website into a typed API client, compatible with Claude, Codex, Cursor, and other AI coding tools.",
+        "he": "כלי שהופך כל אתר לקוד API מוקלד ומובנה, עובד עם כל כלי AI לכתיבת קוד."
+      }
+    },
+    {
+      "id": "2026-12-26-github-4",
+      "source": "github",
+      "title": "anthropics/claude-code-action",
+      "href": "https://github.com/anthropics/claude-code-action",
+      "stars": 10839,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/anthropics/claude-code-action",
+      "summary": {
+        "en": "Claude Code Action is a trending GitHub tool that integrates Claude's code capabilities into automated workflows and CI/CD pipelines.",
+        "he": "כלי GitHub שמשלב את יכולות Claude לכתיבת קוד בתוך תהליכי אוטומציה וצינורות CI/CD."
+      }
+    },
+    {
+      "id": "2026-12-26-github-5",
+      "source": "github",
+      "title": "alibaba/open-code-review",
+      "href": "https://github.com/alibaba/open-code-review",
+      "stars": 61469,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
+      "summary": {
+        "en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "he": "טרנד חדש: alibaba/open-code-review. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-26-huggingface-6",
+      "source": "huggingface",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "stars": 1962,
+      "tag": "image-text-to-text",
+      "downloads": 64525,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+      "summary": {
+        "en": "Muse-Glimmer-1.5-30B is a trending multimodal model that processes both images and text to generate text outputs, with strong community adoption.",
+        "he": "מודל AI שמעבד תמונות וטקסט ביחד כדי ליצור תוצאות טקסט, עם הרבה משתמשים בקהילה."
+      }
+    },
+    {
+      "id": "2026-12-26-huggingface-7",
+      "source": "huggingface",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "stars": 2797,
+      "tag": "image-text-to-text",
+      "downloads": 47052,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+      "summary": {
+        "en": "NemoChonk-Nano-95B-A7B is a high-performance multimodal model combining image and text understanding for advanced reasoning tasks.",
+        "he": "מודל חזק שמבין תמונות וטקסט ביחד, מעוצב לביצוע משימות חשיבה מורכבות."
+      }
+    },
+    {
+      "id": "2026-12-26-huggingface-8",
+      "source": "huggingface",
+      "title": "zai-org/GLM-5.4",
+      "href": "https://huggingface.co/zai-org/GLM-5.4",
+      "stars": 885,
+      "tag": "text-generation",
+      "downloads": 9103,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "summary": {
+        "en": "GLM-5.4 is a trending text generation model offering efficient language understanding and generation capabilities.",
+        "he": "מודל יצירת טקסט יעיל שמספק הבנה וייצור שפה טובים."
+      }
+    },
+    {
+      "id": "2026-12-26-huggingface-9",
+      "source": "huggingface",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "stars": 5133,
+      "tag": "image-text-to-text",
+      "downloads": 210061,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5133, downloads: 210061.",
+        "he": "טרנד חדש: deepseek-ai/DeepSeek-V4.1-Flash-1214. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-26-huggingface-10",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 11760,
+      "tag": "image-text-to-text",
+      "downloads": 536454,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 11760, downloads: 536454.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+---
+title: "Reverse API Engineer: Turn Website Traffic Into Typed API Clients"
+excerpt: "A Python tool that captures network traffic from any website and automatically generates clean, typed API clients in multiple languages—no manual DevTools work required."
+date: "2026-12-26"
+readTime: "4 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-26-reverse-api-engineer-turn-website-traffic-into-typed-api-clients.webp"
+imageAlt: "Abstract illustration for: Reverse API Engineer: Turn Website Traffic Into Typed API Clients"
+coverKind: "generated"
+sourceHref: "https://github.com/kalil0321/reverse-api-engineer"
+---
+
+Reverse API Engineer (RAE) solves a friction point in modern development: turning a website's internal API calls into a usable client. Instead of manually opening DevTools, copying cURL commands, and writing boilerplate, you browse a site (or let an AI agent do it), and RAE generates a working, typed client in your language of choice.
+
+The project has gained significant traction, reaching over 12,000 stars on GitHub. It's designed to work alongside AI coding assistants like Claude, Cursor, Codex, and others, either as a standalone CLI tool or as an integrated skill.
+
+## Why it matters
+
+Web scraping and API integration typically require manual reverse-engineering. A developer needs to:
+1. Open browser DevTools
+2. Navigate the site and trigger the requests they care about
+3. Inspect the network tab, copy request details
+4. Write a client library with proper types and error handling
+
+This is tedious, error-prone, and doesn't scale. Many websites don't publish APIs, but they do make HTTP requests—often well-structured ones. RAE automates the discovery and codegen step, letting you focus on the actual integration.
+
+The tool also integrates with AI agents, meaning you can describe what you want ("fetch all Apple jobs from their careers page") and let an agent autonomously navigate the site and generate the client.
+
+## How it works
+
+RAE operates in three modes, each suited to different workflows:
+
+```mermaid
+flowchart TD
+    A["User provides website & goal"] --> B{"Choose mode"}
+    B -->|"Manual"| C["User drives browser<br/>RAE captures traffic"]
+    B -->|"Agent"| D["AI agent drives browser<br/>RAE captures traffic"]
+    B -->|"Engineer"| E["Re-run generation<br/>on saved HAR file"]
+    C --> F["Network traffic → HAR file"]
+    D --> F
+    E --> F
+    F --> G["LLM reads HAR<br/>generates typed client"]
+    G --> H["Output: API client<br/>+ README + examples"]
+```
+
+### Manual mode
+You open a browser window and navigate the site yourself. RAE records all network traffic from that window into a HAR (HTTP Archive) file. When you close the browser, the captured traffic is sent to an LLM, which reads the requests and responses and generates a working API client.
+
+The tool can use either a separate Chrome profile (keeping you signed in across sessions) or attach to your existing Chrome window if you enable remote debugging.
+
+### Agent mode
+An AI agent autonomously drives the browser to accomplish your goal. RAE supports multiple browser backends:
+- **chrome-mcp** (default): Uses your real Chrome via DevTools Protocol, preserving sessions and cookies. Requires Node.js 20.19+ and Chrome 146+ with remote debugging enabled for headed runs.
+- **auto**: Uses Playwright MCP, records a HAR file, and requires no Chrome setup.
+- **agent-browser**: Uses Vercel's agent-browser CLI, which rae can install automatically.
+
+Headless runs skip the connection prompt and work in CI/CD environments. For remote Chrome instances (containers, other machines), you can point RAE to a DevTools address.
+
+### Engineer mode
+If you've already captured a HAR file, you can re-run code generation without re-browsing. This is useful for tweaking the prompt or trying different output languages.
+
+### Output languages
+RAE generates clients in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. The default is Python. Each generated client includes a README and example usage code.
+
+## How to try it
+
+Install via pip or uv:
+
+```bash
+uv tool install reverse-api-engineer   # or: pip install reverse-api-engineer
+```
+
+For manual mode (if you don't have Chrome), add the optional dependency:
+
+```bash
+uv tool install "reverse-api-engineer[manual]"
+playwright install chromium
+```
+
+Then run the CLI:
+
+```bash
+reverse-api-engineer
+> fetch all apple jobs from their careers page
+```
+
+The browser opens. Navigate and interact as needed, then close it. RAE generates a folder with `api_client.py`, a README, and example usage.
+
+You can integrate RAE into your AI coding agent by installing the skill:
+
+```bash
+npx skills add kalil0321/reverse-api-engineer
+```
+
+Then ask your agent (Claude Code, Cursor, etc.) for what you need, and it will know how to call RAE.
+
+For detailed configuration options, see the README. Settings live in `~/.reverse-api/config.json` and can be edited via `/settings` in the CLI. You can choose your LLM (Sonnet 5.6 is the default; Opus 5.6 is available for more complex tasks), output language, and agent provider.
+
+## Who it's for (and limits)
+
+RAE is useful for:
+- **Developers integrating with sites that don't publish APIs** but do make structured HTTP calls.
+- **Teams building against internal or third-party web apps** where the API contract isn't formally documented.
+- **AI agent workflows** where you want to describe a task and let the agent figure out the API calls.
+
+Platform support: Linux, Apple Silicon macOS, and 64-bit Windows are fully supported. Intel macOS and 32-bit Windows are no longer supported by the cryptography dependency; the README notes this is not a supported installation path.
+
+One architectural note: chrome-mcp runs don't save a HAR file, so you can't re-engineer them with the `engineer` command—you'd need to run `agent` again. Manual, auto, and agent-browser runs do save HAR files and support re-engineering.
+
+The tool requires either an LLM API key (Claude, OpenAI, etc.) or a local agent setup (Hermes, OpenCode, Ollama). Check the README for the full list of supported models and SDKs.
+
+## Links
+
+- **Repository**: https://github.com/kalil0321/reverse-api-engineer
+- **PyPI package**: https://pypi.org/project/reverse-api-engineer/
+- **Full README and configuration guide**: Check the GitHub repository for detailed setup, all supported models, and troubleshooting steps.
+
