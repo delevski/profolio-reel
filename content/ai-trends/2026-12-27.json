@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-27",
+  "trendOfTheDay": {
+    "slug": "2026-12-27-agent-reach-giving-ai-agents-real-internet-access-without-api-costs",
+    "title": "Agent-Reach: Giving AI Agents Real Internet Access Without API Costs",
+    "titleHe": "Agent-Reach: מתן גישה אינטרנט אמיתית לסוכני AI ללא עלויות API",
+    "excerpt": "A free, open-source tool that lets AI agents browse and extract content from 14+ platforms—from Reddit and GitHub to Bilibili and Xiaohongshu—without paying per query.",
+    "excerptHe": "כלי חינמי וקוד פתוח שמאפשר לסוכני AI לגלוש ולחלץ תוכן מ-14+ פלטפורמות—מ-Reddit ו-GitHub ועד Bilibili ו-Xiaohongshu—ללא תשלום לכל שאילתה.",
+    "sourceHref": "https://github.com/Panniantong/Agent-Reach",
+    "image": "/blog/ai-trends/2026-12-27-agent-reach-giving-ai-agents-real-internet-access-without-api-costs.webp",
+    "imageAlt": "Abstract illustration for: Agent-Reach: Giving AI Agents Real Internet Access Without API Costs"
+  },
+  "items": [
+    {
+      "id": "2026-12-27-github-1",
+      "source": "github",
+      "title": "Thysrael/Horizon",
+      "href": "https://github.com/Thysrael/Horizon",
+      "stars": 20227,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
+      "summary": {
+        "en": "Horizon is an AI news aggregator that generates personalized daily briefings in English and Chinese, acting as your personal AI-powered news radar.",
+        "he": "Horizon הוא כלי AI שיוצר סיכומי חדשות יומיים בעברית ובאנגלית, כמו רדאר חדשות אישי שלך."
+      }
+    },
+    {
+      "id": "2026-12-27-github-2",
+      "source": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "href": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 8426,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+      "summary": {
+        "en": "Agent Sprite Forge uses AI agents to automatically generate 2D game assets—characters, animations, maps, and playable browser games—from text requests.",
+        "he": "כלי זה משתמש ב-AI כדי ליצור אוטומטית אמנות למשחקי 2D, דמויות, מפות וקוד משחק מתיאור טקסט."
+      }
+    },
+    {
+      "id": "2026-12-27-github-3",
+      "source": "github",
+      "title": "Panniantong/Agent-Reach",
+      "href": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 125682,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+      "summary": {
+        "en": "Agent-Reach gives AI agents the ability to browse and search the entire internet—Twitter, Reddit, YouTube, GitHub, and more—through a single CLI with no API costs.",
+        "he": "Agent-Reach מאפשר לסוכני AI לחפש ולקרוא מכל האינטרנט דרך שורת פקודה אחת, ללא עלויות API."
+      }
+    },
+    {
+      "id": "2026-12-27-github-4",
+      "source": "github",
+      "title": "sergebulaev/linkedin-skills",
+      "href": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 7557,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/sergebulaev/linkedin-skills",
+      "summary": {
+        "en": "LinkedIn Skills provides 12 Claude-powered tools for writing engaging posts, crafting noticed comments, analyzing feeds, and planning content strategy directly from your terminal.",
+        "he": "סט כלים של Claude לכתיבת פוסטים בלינקדאין, הערות שמושכות תשומת לב, וניתוח של הפיד שלך."
+      }
+    },
+    {
+      "id": "2026-12-27-github-5",
+      "source": "github",
+      "title": "opendatalab/MinerU",
+      "href": "https://github.com/opendatalab/MinerU",
+      "stars": 86697,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/opendatalab/MinerU",
+      "summary": {
+        "en": "MinerU converts complex documents like PDFs and Office files into LLM-ready markdown and JSON, streamlining document processing for AI agent workflows.",
+        "he": "MinerU הופך קבצי PDF ומסמכי Office לפורמט שמוכן ל-AI, כדי שסוכנים יוכלו לעבד אותם בקלות."
+      }
+    },
+    {
+      "id": "2026-12-27-huggingface-6",
+      "source": "huggingface",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "stars": 2087,
+      "tag": "image-text-to-text",
+      "downloads": 74938,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+      "summary": {
+        "en": "Muse-Glimmer-1.5-30B is a trending multimodal model that processes both images and text, with strong community adoption (2,087 likes, 74,938 downloads).",
+        "he": "Muse-Glimmer-1.5-30B הוא מודל AI פופולרי שמבין תמונות וטקסט, עם הרבה הורדות."
+      }
+    },
+    {
+      "id": "2026-12-27-huggingface-7",
+      "source": "huggingface",
+      "title": "zai-org/GLM-5.4",
+      "href": "https://huggingface.co/zai-org/GLM-5.4",
+      "stars": 998,
+      "tag": "text-generation",
+      "downloads": 11852,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "summary": {
+        "en": "GLM-5.4 is a trending text generation model from Zai Org with solid adoption metrics (998 likes, 11,852 downloads).",
+        "he": "GLM-5.4 הוא מודל טקסט פופולרי שיוצר טקסט חדש ומקורי."
+      }
+    },
+    {
+      "id": "2026-12-27-huggingface-8",
+      "source": "huggingface",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "stars": 2882,
+      "tag": "image-text-to-text",
+      "downloads": 49818,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+      "summary": {
+        "en": "NemoChonk-Nano-95B-A7B from Mistral is a high-performing multimodal model combining image and text understanding with strong adoption (2,882 likes, 49,818 downloads).",
+        "he": "NemoChonk-Nano-95B-A7B הוא מודל חזק שמבין תמונות וטקסט, עם הרבה משתמשים."
+      }
+    },
+    {
+      "id": "2026-12-27-huggingface-9",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 11886,
+      "tag": "image-text-to-text",
+      "downloads": 552260,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 11886, downloads: 552260.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-27-huggingface-10",
+      "source": "huggingface",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "stars": 5252,
+      "tag": "image-text-to-text",
+      "downloads": 222338,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 5252, downloads: 222338.",
+        "he": "טרנד חדש: deepseek-ai/DeepSeek-V4.1-Flash-1214. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}

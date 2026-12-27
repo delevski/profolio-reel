@@ -1,0 +1,119 @@
+---
+title: "Agent-Reach: Giving AI Agents Real Internet Access Without API Costs"
+excerpt: "A free, open-source tool that lets AI agents browse and extract content from 14+ platforms—from Reddit and GitHub to Bilibili and Xiaohongshu—without paying per query."
+date: "2026-12-27"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-27-agent-reach-giving-ai-agents-real-internet-access-without-api-costs.webp"
+imageAlt: "Abstract illustration for: Agent-Reach: Giving AI Agents Real Internet Access Without API Costs"
+coverKind: "generated"
+sourceHref: "https://github.com/Panniantong/Agent-Reach"
+---
+
+Most AI assistants today claim web search capability, but they hit a wall quickly. They can't see behind login walls. They can't extract video transcripts. They miss niche communities entirely. Agent-Reach solves this by giving your local AI agent direct, read-only access to the internet—no API fees, no rate limits per query, just a one-time setup.
+
+The project is written in Python, sits at 125,682 GitHub stars, and works by installing a suite of platform-specific tools that your AI agent can call directly. You ask your agent in plain language—"find honest reviews of this product on Xiaohongshu" or "pull the transcript from this YouTube video"—and it handles the rest.
+
+## Why it matters
+
+Standard web search APIs have real constraints. They return snippets, not full context. They can't log in to see member-only posts. They don't transcribe video or audio. And each query costs money.
+
+Agent-Reach targets a specific gap: the content that matters most to real research often lives behind login walls or in formats APIs don't handle well. The README lists concrete examples:
+
+- **Login-required content**: Xiaohongshu notes and comments, job postings on job boards, social platform feeds
+- **Video and audio**: Bilibili and YouTube transcripts, podcast speech-to-text
+- **Niche communities**: Xiaohongshu, Bilibili, V2EX, Xueqiu—platforms where generic search returns fragments
+- **Structured data**: Stock tickers, forum threads with full reply chains, GitHub issues with discussion context
+
+The tool is free and open-source (MIT license), so there's no per-query cost. It runs locally on your machine, which means your login sessions stay on your computer—they're not uploaded or stored remotely.
+
+## How it works
+
+Agent-Reach operates as a command-line tool that your AI agent can invoke. It's designed around two deployment modes: a local open-source version and an optional cloud version. The local version is what ships in the repository.
+
+### Architecture
+
+```mermaid
+flowchart TD
+    A["User / AI Agent"] -->|"natural language request"| B["Agent-Reach CLI"]
+    B -->|"route to channel"| C["Platform Handler<br/>bilibili / v2ex / github / etc"]
+    C -->|"authenticate if needed"| D["Browser Session<br/>~/.agent-reach/"]
+    D -->|"fetch & parse"| E["Platform API / Web"]
+    E -->|"return structured data"| F["Agent-Reach Output"]
+    F -->|"pass to agent"| A
+```
+
+### Supported platforms
+
+The open-source version covers 14 channels across three tiers:
+
+**Default** (work out of the box): Bilibili, V2EX, GitHub, YouTube, general web search
+
+**Optional** (enabled on request): Xiaohongshu, Xueqiu, Boss (job board), Xiaoyuzhou (podcasts), LinkedIn, Reddit, Twitter
+
+**Experimental** (functional but fragile): Facebook, Instagram
+
+Each platform has specific capabilities. For example:
+- **Bilibili**: search, video metadata, trending, subtitles (login required for full subtitles)
+- **GitHub**: repository search, README reading, issue and PR threads with comments
+- **YouTube**: video info, search, subtitles, speech-to-text (requires Groq or OpenAI key for transcription)
+- **V2EX**: trending posts, node browsing, full threads and replies, user profiles
+
+### Session and authentication
+
+For platforms that require login, Agent-Reach uses an independent browser session stored locally in `~/.agent-reach/`. On first use of a login-required platform, it can copy the login session from your Chrome browser for that specific site. If you need to log in with a different account (e.g., a secondary account), the agent opens a login window for you to complete manually—Agent-Reach never handles passwords or logs in on your behalf.
+
+The README emphasizes this is read-only: no posting, commenting, liking, or direct messaging.
+
+## How to try it
+
+Installation is designed to be agent-driven. You send your AI agent this instruction:
+
+```
+帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
+```
+
+(Or in English: "Help me install Agent Reach: [URL]")
+
+The agent will:
+1. Install `uv` (a package manager) if needed
+2. Clone and set up Agent-Reach in `~/.agent-reach/`
+3. Ask which optional platforms you want to enable
+4. Handle any login flows for those platforms
+
+After setup, you interact entirely through natural language. Tell your agent:
+- "Check Agent Reach status" → see which platforms are working
+- "Add Xiaohongshu" → enable and install it
+- "Upgrade Agent Reach" → update the tool and all platform handlers
+- "Uninstall Agent Reach" → remove everything (with confirmation)
+
+For developers, manual commands are available (e.g., `agent-reach bilibili search "query"`), but the README positions the agent interface as primary.
+
+The README also mentions a cloud version at `agent-reach.ai` that requires no local installation and supports 60+ data sources, though that's hosted separately and involves per-query billing.
+
+## Who it's for (and limits)
+
+**Best suited for:**
+- Engineers and researchers using local AI agents (Claude Code, Codex, Cursor, OpenClaw, WorkBuddy)
+- Anyone who needs to extract content from platforms behind login walls
+- Teams that want to avoid per-query API costs
+- Users comfortable managing local browser sessions and login credentials
+
+**Constraints:**
+- Requires a local machine to run the tool (or use the cloud version)
+- Some platforms (Twitter, Facebook, Instagram) are marked experimental and may break if the platform changes its structure
+- Video transcription requires a Groq or OpenAI API key
+- Relies on you maintaining login sessions; if a platform changes its authentication, the tool may need updates
+- The tool is read-only by design—it won't post, comment, or interact
+
+The README notes that platform anti-scraping measures are a constant challenge, especially for experimental platforms. The maintainer commits to keeping the tool updated, but breakage is possible.
+
+## Links
+
+- **Repository**: https://github.com/Panniantong/Agent-Reach
+- **Installation guide**: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
+- **Cloud version**: https://agent-reach.ai
+- **Discord community**: https://discord.gg/FN6hpGrYKg
+- **Troubleshooting**: See `docs/troubleshooting.md` in the repository
+
