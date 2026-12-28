@@ -59,6 +59,8 @@ html[lang="he"]{--f-display:"Heebo",system-ui,sans-serif;--f-body:"Heebo",system
 html[dir="rtl"] .page-glow{transform:scaleX(-1)}
 .page-glow::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(70% 70% at 50% 0%,#000 10%,transparent 75%);mask-image:radial-gradient(70% 70% at 50% 0%,#000 10%,transparent 75%);opacity:.45}
 .v2-main{position:relative;z-index:1;flex:1;padding-top:76px}
+/* Inner-page content containers: align with the v2 shell width (1240px) instead of Tailwind's 1280px. */
+.v2-main > .max-w-7xl{max-width:1240px;width:min(1240px,100% - 48px);padding-inline:0;margin-inline:auto}
 
 /* ---- header (mirrors v2 .site-head) ---- */
 .site-head{position:fixed;inset-inline:0;top:0;z-index:100;padding:14px 0;transition:padding .4s var(--ease),background .4s,border-color .4s;border-bottom:1px solid transparent}
@@ -69,8 +71,10 @@ html[dir="rtl"] .page-glow{transform:scaleX(-1)}
 .brand:hover .sym{transform:rotate(-200deg)}
 .brand .wm{width:92px;height:36px;color:var(--text)}
 .nav-links{display:flex;gap:4px;margin-inline:auto;padding:5px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
-.nav-links a{padding:7px 14px;border-radius:999px;font-size:14px;color:var(--muted);transition:color .2s,background .2s;white-space:nowrap}
+.nav-links a{padding:7px 14px;border-radius:999px;font-size:14px;color:var(--muted);transition:color .2s,background .2s;white-space:nowrap;flex:0 0 auto}
 .nav-links a:hover,.nav-links a.active,.nav-links a[aria-current="page"]{color:var(--text);background:var(--surface2)}
+.nav-li{gap:7px}
+.nav-li svg{width:15px;height:15px}
 .nav-tools{display:flex;align-items:center;gap:8px}
 .lang{font-size:14px;padding:8px 12px;border-radius:999px;color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .lang:hover{color:var(--text);border-color:var(--line2)}
@@ -127,8 +131,8 @@ html[data-theme="light"] .v2-tag.is-blue{color:var(--blue)}
 .foot-links a:hover{color:var(--text)}
 
 /* ---- responsive (same breakpoints as v2) ---- */
-@media (max-width:1100px){.nav-links a{padding:7px 10px}}
-@media (max-width:1040px){
+@media (max-width:1320px){.nav-links a{padding:7px 10px}}
+@media (max-width:1200px){
   .menu-toggle{display:grid}
   .nav-links{position:fixed;inset:64px 16px auto;flex-direction:column;gap:2px;padding:10px;border-radius:20px;background:color-mix(in srgb,var(--bg) 96%,transparent);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s var(--ease);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
   .nav-links a{padding:14px 16px;font-size:17px;color:var(--text)}
@@ -145,6 +149,9 @@ html[data-theme="light"] .v2-tag.is-blue{color:var(--blue)}
   .brand .wm{width:78px}
   .foot-row{flex-direction:column;align-items:flex-start}
   .v2-main{padding-top:68px}
+  .nav-li{padding:0;width:38px;height:38px;justify-content:center}
+  .nav-li span{display:none}
+  .v2-main > .max-w-7xl{width:min(1240px,100% - 36px)}
 }
 @media (prefers-reduced-motion:reduce){
   .btn,.v2-card,.brand .sym{transition:none}
