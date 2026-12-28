@@ -162,6 +162,8 @@ html[data-theme="dark"] .i-moon,html[data-theme="light"] .i-sun{display:none}
 
 /* sections */
 .section{padding:clamp(80px,11vw,150px) 0}
+/* alternating segment bands (zebra): gentle --bg2 band on every other section */
+#mks,#work,#tsts,#learn{background:var(--bg2);box-shadow:inset 0 1px 0 var(--line),inset 0 -1px 0 var(--line)}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust2);font-weight:600;margin-bottom:22px}
 .lang-he .kicker{letter-spacing:.04em;font-size:14px}
 .kicker::before{content:"";width:22px;height:1.5px;background:currentColor}
@@ -507,6 +509,10 @@ html[data-theme="light"] .wcar-on .proj.is-center{box-shadow:0 46px 100px -48px 
   .open-to{font-size:13px;padding:8px 12px;flex-wrap:wrap;gap:6px;row-gap:7px}
   .open-to .ot-sep,.open-to .ot-tail{display:none}
   .open-to b{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--surface2);border:1px solid var(--line)}
+}
+@media (max-width:430px){
+  .open-to{font-size:12px;padding:7px 10px;gap:5px;row-gap:6px;max-width:100%}
+  .open-to b{font-size:11.5px;padding:2px 7px}
 }
 
 /* recruiter-first hero: LinkedIn next to CV, WhatsApp as a quiet text link */
