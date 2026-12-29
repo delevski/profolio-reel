@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "trendOfTheDay": {
+    "slug": "2026-12-29-raea-rendering-videos-games-and-3d-scenes-from-natural-language",
+    "title": "RAEA: Rendering Videos, Games, and 3D Scenes from Natural Language",
+    "titleHe": "RAEA: עיבוד וידאו, משחקים ו-3D מטקסט טבעי",
+    "excerpt": "A new GPU-accelerated engine lets you describe what you want in chat, and AI writes TypeScript code that renders as video, motion graphics, 3D scenes, or playable games—all running locally on your machine.",
+    "excerptHe": "מנוע חדש מואץ GPU מאפשר לך לתאר מה אתה רוצה בצ'אט, ו-AI כותב קוד TypeScript שמעובד לווידאו, גרפיקה תנועה, סצנות 3D או משחקים שניתן לשחק בהם—הכל פועל באופן מקומי במכשיר שלך.",
+    "sourceHref": "https://github.com/shinyobjectz/raea",
+    "image": "/blog/ai-trends/2026-12-29-raea-rendering-videos-games-and-3d-scenes-from-natural-language.webp",
+    "imageAlt": "Abstract illustration for: RAEA: Rendering Videos, Games, and 3D Scenes from Natural Language"
+  },
+  "items": [
+    {
+      "id": "2026-12-29-github-1",
+      "source": "github",
+      "title": "0x0funky/agent-sprite-forge",
+      "href": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 12044,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+      "summary": {
+        "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "he": "טרנד חדש: 0x0funky/agent-sprite-forge. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-29-github-2",
+      "source": "github",
+      "title": "BitterSecurity/Decepticon",
+      "href": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 29293,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+      "summary": {
+        "en": "Autonomous Hacking Agent for Red Team",
+        "he": "טרנד חדש: BitterSecurity/Decepticon. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2026-12-29-github-3",
+      "source": "github",
+      "title": "Thysrael/Horizon",
+      "href": "https://github.com/Thysrael/Horizon",
+      "stars": 23273,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/Thysrael/Horizon",
+      "summary": {
+        "en": "Horizon is a personal AI news aggregator that filters information noise and delivers only relevant signals. It uses AI to build a customized news radar tailored to your interests.",
+        "he": "Horizon היא מערכת חדשות בעזרת AI שמסננת רעש ומביאה לך רק מידע חשוב. היא בונה לך רדאר חדשות אישי מותאם לעניינים שלך."
+      }
+    },
+    {
+      "id": "2026-12-29-github-4",
+      "source": "github",
+      "title": "thisnick/agent-wechat",
+      "href": "https://github.com/thisnick/agent-wechat",
+      "stars": 4731,
+      "language": "Rust",
+      "imageUrl": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+      "summary": {
+        "en": "Agent-WeChat is an open-source WeChat alternative for desktop and CLI that integrates AI agents for automation. It supports multiple platforms and enables programmatic access to messaging.",
+        "he": "Agent-WeChat היא חלופה קוד-פתוח ל-WeChat שמאפשרת AI agents להפעיל אוטומציה. היא עובדת על שולחן עבודה, CLI ותומכת בגישה תכנותית."
+      }
+    },
+    {
+      "id": "2026-12-29-github-5",
+      "source": "github",
+      "title": "shinyobjectz/raea",
+      "href": "https://github.com/shinyobjectz/raea",
+      "stars": 7073,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+      "summary": {
+        "en": "RAEA lets you describe what you want and AI renders it as videos, motion graphics, 3D, or games using your GPU. Built with Rust and Bevy, it runs natively on macOS, Linux, and Windows.",
+        "he": "RAEA מאפשרת לך לתאר מה אתה רוצה והיא מייצרת וידאו, גרפיקה תנועה, 3D או משחקים. היא עובדת על ה-GPU שלך ותומכת בכל מערכות הפעלה."
+      }
+    },
+    {
+      "id": "2026-12-29-huggingface-6",
+      "source": "huggingface",
+      "title": "TelegramMessenger/TinyASR",
+      "href": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "stars": 1389,
+      "tag": "automatic-speech-recognition",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+      "summary": {
+        "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. It's optimized for resource-constrained environments.",
+        "he": "TinyASR היא מודל קל לזיהוי דיבור מ-Telegram שהופך אודיו לטקסט. היא מותאמת לסביבות עם משאבים מוגבלים."
+      }
+    },
+    {
+      "id": "2026-12-29-huggingface-7",
+      "source": "huggingface",
+      "title": "zai-org/GLM-5.4",
+      "href": "https://huggingface.co/zai-org/GLM-5.4",
+      "stars": 1268,
+      "tag": "text-generation",
+      "downloads": 16497,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "summary": {
+        "en": "GLM-5.4 is a trending text generation model with strong performance and over 16K downloads. It offers efficient language understanding and generation capabilities.",
+        "he": "GLM-5.4 היא מודל יצירת טקסט עם ביצועים חזקים ויותר מ-16K הורדות. היא מספקת יכולות הבנה וייצור שפה יעילות."
+      }
+    },
+    {
+      "id": "2026-12-29-huggingface-8",
+      "source": "huggingface",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "stars": 2337,
+      "tag": "image-text-to-text",
+      "downloads": 90848,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+      "summary": {
+        "en": "Muse-Glimmer-1.5-30B is a high-performing image-to-text model with nearly 91K downloads and strong community engagement. It excels at understanding visual content and generating descriptions.",
+        "he": "Muse-Glimmer-1.5-30B היא מודל תמונה-לטקסט עם כמעט 91K הורדות. היא מצטיינת בהבנת תוכן ויזואלי וייצור תיאורים."
+      }
+    },
+    {
+      "id": "2026-12-29-huggingface-9",
+      "source": "huggingface",
+      "title": "FermionResearch/Neutrino-2",
+      "href": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "stars": 765,
+      "tag": "text-generation",
+      "downloads": 14797,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png",
+      "summary": {
+        "en": "Neutrino-2 is a text generation model with solid adoption at 14K+ downloads. It provides reliable language generation for various applications.",
+        "he": "Neutrino-2 היא מודל יצירת טקסט עם יותר מ-14K הורדות. היא מספקת יצירת שפה אמינה ליישומים שונים."
+      }
+    },
+    {
+      "id": "2026-12-29-huggingface-10",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 12228,
+      "tag": "image-text-to-text",
+      "downloads": 582664,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 12228, downloads: 582664.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    }
+  ]
+}

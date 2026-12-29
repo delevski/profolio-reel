@@ -1,0 +1,119 @@
+---
+title: "RAEA: Rendering Videos, Games, and 3D Scenes from Natural Language"
+excerpt: "A new GPU-accelerated engine lets you describe what you want in chat, and AI writes TypeScript code that renders as video, motion graphics, 3D scenes, or playable games—all running locally on your machine."
+date: "2026-12-29"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-29-raea-rendering-videos-games-and-3d-scenes-from-natural-language.webp"
+imageAlt: "Abstract illustration for: RAEA: Rendering Videos, Games, and 3D Scenes from Natural Language"
+coverKind: "generated"
+sourceHref: "https://github.com/shinyobjectz/raea"
+---
+
+RAEA—short for Render Anything Engine—is a system that bridges natural language and GPU-accelerated rendering. You describe what you want in a chat interface, an AI model (Claude, ChatGPT, Kimi, or a local model) writes TypeScript code, and that code renders directly to video, 3D scenes, games, or motion graphics on your own hardware. The engine is built in Rust and Bevy, runs natively on macOS, Linux, and Windows, and is free to use.
+
+The core idea is straightforward but significant: instead of AI generating images or videos as opaque outputs, it generates *code* that you can inspect, edit, and iterate on. That code stays queryable as data, so an AI can render a frame, examine what went wrong, and fix it without human intervention.
+
+## Why it matters
+
+Most AI-powered creative tools today work in one direction: you describe something, the model generates it, and you get back pixels or video. If something is wrong, you start over. RAEA inverts this. Because the AI writes code rather than pixels, the output is editable, debuggable, and reproducible. An agent can render a frame, look at it, and adjust the code to fix problems—clipped text, low contrast, timing issues—in a loop.
+
+This matters for several reasons. First, it keeps creative control local. You render on your GPU, not a cloud service. Second, it makes iteration practical. The chat-first interface lets you send notes back to the agent with `/goal` to keep it working toward a condition you define. Third, it treats AI as a code-writing tool, not a black-box generator. The agent writes React and TypeScript—languages it already knows how to write well—and the engine handles rendering.
+
+The project has also built in affordances for professional work: a timeline editor (trim, split, move clips, speed curves, freeze frames), a 3D scene viewer where you can walk around and pin comments, a review tab where every comment reaches the agent, and a quality checker (`raea check`) that catches clipped text, low contrast, unsafe areas, freezes, and loudness problems before export.
+
+## How it works
+
+### The composition model
+
+At its core, RAEA uses React components to describe a frame at a given moment in time. A composition is a TypeScript function that takes a frame number and returns what should be drawn. Here's the simplest example from the README:
+
+```tsx
+import { AbsoluteFill, Composition, interpolate, registerRoot, useCurrentFrame } from "raea";
+
+function Hello() {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ background: "#000", color: "#fff", fontSize: 120, opacity: interpolate(f, [0, 20], [0, 1]) }}>Hello</AbsoluteFill>;
+}
+
+registerRoot(() => <Composition id="hello" component={Hello} width={1920} height={1080} fps={30} durationInFrames={90} />);
+```
+
+This renders 90 frames of a text "Hello" fading in over the first 20 frames. On an Apple Silicon Mac, those frames render in about a second.
+
+### Rendering pipeline
+
+The engine supports multiple output modes:
+
+- **Video and motion graphics**: Layout, text, Tailwind CSS, SVG, and animation composited on the GPU and encoded in hardware where available.
+- **Games**: Input, physics, sound, and 3D, played live with `raea play` or exported as a standalone program.
+- **3D scenes**: Built with Bevy 0.20, supporting cameras, lights, materials, glTF models, Gaussian splats, and Bevy plugins. three.js code runs as written—either a React Three Fiber scene or a three.js script embedded in a `<Three>` component.
+- **Sound**: A single mixer for live play and offline render, with support for instruments, effects, and local models for foley and instrument synthesis.
+
+### Architecture flow
+
+```mermaid
+flowchart TD
+    A["User describes in chat"] --> B["AI writes TypeScript/React code"]
+    B --> C["RAEA engine parses composition"]
+    C --> D["GPU renders frames"]
+    D --> E["Output: video, 3D, game, or motion graphics"]
+    E --> F["User reviews and annotates"]
+    F --> G["Feedback sent back to AI"]
+    G --> B
+```
+
+### Agent integration
+
+RAEA is built for AI agents to use directly. Agent skills live in the `skills/` folder and teach an agent to write, render, and check compositions. The installer adds these skills to `~/.claude/skills`, and other agents can install them with `raea skills install --agent NAME`. A Claude plugin is also available via `/plugin install raea --marketplace shinyobjectz/raea`.
+
+When an agent finds a bug in RAEA itself, `raea bug TITLE --text TEXT` sends a report to the server with version and OS information (paths, emails, and keys are stripped before sending).
+
+## How to try it
+
+Install on macOS, Linux, or Windows:
+
+**macOS or Linux:**
+```sh
+curl -fsSL https://raea.io/install | sh
+```
+
+**Windows (PowerShell):**
+```powershell
+irm https://raea.io/install.ps1 | iex
+```
+
+The installer places the `raea` command under `~/.raea` and adds it to your PATH. On macOS, the app updates itself. On Linux and Windows, the README notes that the app is still experimental and rough edges should be reported as issues.
+
+Once installed, you can:
+- Render a composition to video: `raea render hello.tsx -o hello.mp4`
+- Play it live as a game: `raea play hello.tsx`
+- Render a single frame for inspection: `raea render hello.tsx -o frame.png --frame 45`
+- Check output quality: `raea check hello.mp4`
+- Initialize a new project: `raea init`
+
+For more details, see `raea --help` or check the [README](https://github.com/shinyobjectz/raea).
+
+## Who it's for (and limits)
+
+RAEA is designed for creators who want to work with AI as a coding partner rather than a black-box generator. It's useful for:
+
+- **Video and motion graphics creators** who want to iterate quickly with AI and maintain control over the output.
+- **Game developers** who want to prototype or generate game logic and assets.
+- **3D artists** working with scenes, models, and Gaussian splats.
+- **Developers building agent-driven creative workflows** where the AI needs to inspect and fix its own output.
+
+The project is released experimentally and updates often. The README notes that the app is unstable, especially on Linux and Windows, and encourages users to report issues. It requires a GPU with DirectX 12 or Vulkan support on Windows, and ALSA, fontconfig, udev, xkbcommon, and Vulkan libraries on Linux.
+
+RAEA sends no telemetry or crash reports by default. What reaches the network is only what you explicitly request—a remote URL in a composition, a model download, or a generation step with an API key you provide. Setting `RAEA_OFFLINE=1` refuses all network access.
+
+## Links
+
+- **Repository**: https://github.com/shinyobjectz/raea
+- **Website**: https://raea.io
+- **Installation**: https://raea.io/install
+- **Documentation**: https://raea.io/learn/
+- **Example projects**: https://github.com/shinyobjectz/raea-films (source code for films and projects made in RAEA)
+- **Releases**: https://github.com/shinyobjectz/raea/releases
+
