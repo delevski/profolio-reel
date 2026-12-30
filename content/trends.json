@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-12-29-github-1",
+    "id": "2026-12-30-github-1",
     "title": "0x0funky/agent-sprite-forge",
     "source": "GitHub",
     "description": {
@@ -8,11 +8,23 @@
       "he": "טרנד חדש: 0x0funky/agent-sprite-forge. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 12044,
+    "stars": 14236,
     "imageUrl": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge"
   },
   {
-    "id": "2026-12-29-github-2",
+    "id": "2026-12-30-github-2",
+    "title": "pbakaus/impeccable",
+    "source": "GitHub",
+    "description": {
+      "en": "Impeccable provides design standards and quality gates for AI coding agents, helping teams maintain code polish and catch AI-generated mistakes before deployment.",
+      "he": "כלי שמעזר לשמור על איכות הקוד שנוצר על ידי סוכני AI, עם בדיקות וביקורות לפני שהקוד משתחרר לייצור."
+    },
+    "href": "https://github.com/pbakaus/impeccable",
+    "stars": 133496,
+    "imageUrl": "https://opengraph.githubassets.com/1/pbakaus/impeccable"
+  },
+  {
+    "id": "2026-12-30-github-3",
     "title": "BitterSecurity/Decepticon",
     "source": "GitHub",
     "description": {
@@ -20,103 +32,91 @@
       "he": "טרנד חדש: BitterSecurity/Decepticon. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/BitterSecurity/Decepticon",
-    "stars": 29293,
+    "stars": 31244,
     "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon"
   },
   {
-    "id": "2026-12-29-github-3",
-    "title": "Thysrael/Horizon",
+    "id": "2026-12-30-github-4",
+    "title": "infiniflow/ragflow",
     "source": "GitHub",
     "description": {
-      "en": "Horizon is a personal AI news aggregator that filters information noise and delivers only relevant signals. It uses AI to build a customized news radar tailored to your interests.",
-      "he": "Horizon היא מערכת חדשות בעזרת AI שמסננת רעש ומביאה לך רק מידע חשוב. היא בונה לך רדאר חדשות אישי מותאם לעניינים שלך."
+      "en": "RAGFlow is a database built for AI agents that combines retrieval-augmented generation with context management, enabling smarter information access for LLM applications.",
+      "he": "מסד נתונים מיוחד לסוכני AI שמחבר חיפוש מידע חכם עם ניהול הקשר, כדי לתת לסוכנים גישה טובה יותר למידע."
     },
-    "href": "https://github.com/Thysrael/Horizon",
-    "stars": 23273,
-    "imageUrl": "https://opengraph.githubassets.com/1/Thysrael/Horizon"
+    "href": "https://github.com/infiniflow/ragflow",
+    "stars": 96987,
+    "imageUrl": "https://opengraph.githubassets.com/1/infiniflow/ragflow"
   },
   {
-    "id": "2026-12-29-github-4",
+    "id": "2026-12-30-github-5",
     "title": "thisnick/agent-wechat",
     "source": "GitHub",
     "description": {
-      "en": "Agent-WeChat is an open-source WeChat alternative for desktop and CLI that integrates AI agents for automation. It supports multiple platforms and enables programmatic access to messaging.",
-      "he": "Agent-WeChat היא חלופה קוד-פתוח ל-WeChat שמאפשרת AI agents להפעיל אוטומציה. היא עובדת על שולחן עבודה, CLI ותומכת בגישה תכנותית."
+      "en": "Paused. Updates: thisnick.me/updates",
+      "he": "טרנד חדש: thisnick/agent-wechat. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/thisnick/agent-wechat",
-    "stars": 4731,
+    "stars": 5688,
     "imageUrl": "https://opengraph.githubassets.com/1/thisnick/agent-wechat"
   },
   {
-    "id": "2026-12-29-github-5",
-    "title": "shinyobjectz/raea",
-    "source": "GitHub",
-    "description": {
-      "en": "RAEA lets you describe what you want and AI renders it as videos, motion graphics, 3D, or games using your GPU. Built with Rust and Bevy, it runs natively on macOS, Linux, and Windows.",
-      "he": "RAEA מאפשרת לך לתאר מה אתה רוצה והיא מייצרת וידאו, גרפיקה תנועה, 3D או משחקים. היא עובדת על ה-GPU שלך ותומכת בכל מערכות הפעלה."
-    },
-    "href": "https://github.com/shinyobjectz/raea",
-    "stars": 7073,
-    "imageUrl": "https://opengraph.githubassets.com/1/shinyobjectz/raea"
-  },
-  {
-    "id": "2026-12-29-huggingface-6",
+    "id": "2026-12-30-huggingface-6",
     "title": "TelegramMessenger/TinyASR",
     "source": "Hugging Face",
     "description": {
-      "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. It's optimized for resource-constrained environments.",
-      "he": "TinyASR היא מודל קל לזיהוי דיבור מ-Telegram שהופך אודיו לטקסט. היא מותאמת לסביבות עם משאבים מוגבלים."
+      "en": "TinyASR is a lightweight automatic speech recognition model from Telegram, optimized for converting audio to text in resource-constrained environments.",
+      "he": "מודל קטן וקל להמרת דיבור לטקסט, שפותח על ידי טלגרם ומתאים למכשירים עם משאבים מוגבלים."
     },
     "href": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "stars": 1389,
+    "stars": 2432,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png"
   },
   {
-    "id": "2026-12-29-huggingface-7",
+    "id": "2026-12-30-huggingface-7",
     "title": "zai-org/GLM-5.4",
     "source": "Hugging Face",
     "description": {
-      "en": "GLM-5.4 is a trending text generation model with strong performance and over 16K downloads. It offers efficient language understanding and generation capabilities.",
-      "he": "GLM-5.4 היא מודל יצירת טקסט עם ביצועים חזקים ויותר מ-16K הורדות. היא מספקת יכולות הבנה וייצור שפה יעילות."
+      "en": "GLM-5.4 is a trending text generation model with strong download adoption, offering efficient language understanding and generation capabilities.",
+      "he": "מודל טקסט חדש שמייצר טקסט איכותי ומשמש הרבה מפתחים בעולם."
     },
     "href": "https://huggingface.co/zai-org/GLM-5.4",
-    "stars": 1268,
+    "stars": 1377,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png"
   },
   {
-    "id": "2026-12-29-huggingface-8",
-    "title": "meta-models/Muse-Glimmer-1.5-30B",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Muse-Glimmer-1.5-30B is a high-performing image-to-text model with nearly 91K downloads and strong community engagement. It excels at understanding visual content and generating descriptions.",
-      "he": "Muse-Glimmer-1.5-30B היא מודל תמונה-לטקסט עם כמעט 91K הורדות. היא מצטיינת בהבנת תוכן ויזואלי וייצור תיאורים."
-    },
-    "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "stars": 2337,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
-  },
-  {
-    "id": "2026-12-29-huggingface-9",
+    "id": "2026-12-30-huggingface-8",
     "title": "FermionResearch/Neutrino-2",
     "source": "Hugging Face",
     "description": {
-      "en": "Neutrino-2 is a text generation model with solid adoption at 14K+ downloads. It provides reliable language generation for various applications.",
-      "he": "Neutrino-2 היא מודל יצירת טקסט עם יותר מ-14K הורדות. היא מספקת יצירת שפה אמינה ליישומים שונים."
+      "en": "Neutrino-2 is a high-performing text generation model gaining traction in the community with over 17K downloads, balancing quality and efficiency.",
+      "he": "מודל יצירת טקסט שמקבל פופולריות רבה בקרב מפתחים בגלל איכותו וביעילותו."
     },
     "href": "https://huggingface.co/FermionResearch/Neutrino-2",
-    "stars": 765,
+    "stars": 1061,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png"
   },
   {
-    "id": "2026-12-29-huggingface-10",
+    "id": "2026-12-30-huggingface-9",
+    "title": "meta-models/Muse-Glimmer-1.5-30B",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Muse-Glimmer-1.5-30B is a multimodal model that processes both images and text, enabling AI applications that understand visual and textual content together.",
+      "he": "מודל שמבין גם תמונות וגם טקסט בו-זמנית, מה שמאפשר יישומי AI חכמים יותר."
+    },
+    "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "stars": 2450,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
+  },
+  {
+    "id": "2026-12-30-huggingface-10",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12228, downloads: 582664.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12386, downloads: 600651.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 12228,
+    "stars": 12386,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   }
 ]
