@@ -1,0 +1,103 @@
+---
+title: "Hatchet: A Durable Orchestration Engine for Background Tasks and AI Workflows"
+excerpt: "Hatchet is an open-source orchestration platform that manages background tasks, AI agents, and long-running workflows at scale using Postgres for durability—designed for systems where reliability and observability matter."
+date: "2026-12-31"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2026-12-31-hatchet-a-durable-orchestration-engine-for-background-tasks-and-ai-workflows.webp"
+imageAlt: "Abstract illustration for: Hatchet: A Durable Orchestration Engine for Background Tasks and AI Workflows"
+coverKind: "generated"
+sourceHref: "https://github.com/hatchet-dev/hatchet"
+---
+
+Background task orchestration has historically forced teams into uncomfortable trade-offs. Traditional queues like Redis-backed systems prioritize throughput but lose visibility once tasks complete. Durable execution platforms provide reliability but add complexity. Data orchestration tools work well for batch pipelines but struggle with high-volume, low-latency application workloads. Hatchet attempts to bridge these gaps by offering a single platform that combines queuing, durable execution, DAG-based workflows, and comprehensive observability—all backed by Postgres.
+
+## Why it matters
+
+Production systems running AI agents, background jobs, or complex workflows need more than fire-and-forget task execution. They need visibility into what happened, the ability to retry intelligently, and guarantees that work won't be lost. Yet most teams end up stitching together multiple tools: a queue for throughput, a database for state, monitoring dashboards for visibility, and custom code to handle failures.
+
+Hatchet's core premise is that durability—persisting the full history of task execution—should be the default, not an afterthought. By using Postgres as the durability layer for both task runtime and observability, the platform makes it straightforward to self-host without introducing new infrastructure dependencies. This matters because operational complexity directly correlates with failure modes in production systems.
+
+The platform also addresses a specific gap in the market. Durable execution engines like Temporal excel at long-running workflows but require operational overhead. Task queues like Celery or BullMQ handle high throughput but sacrifice observability and recovery guarantees. DAG platforms like Airflow work well for data pipelines but weren't designed for sub-second latency or high-volume application workloads. Hatchet positions itself as a generalist tool that can handle all three patterns within a single system.
+
+## How it works
+
+Hatchet operates as a centralized orchestration layer that sits between your application code and the actual work execution. The platform supports applications written in Python, TypeScript, Go, and Ruby, with SDKs available for each language.
+
+### Core execution model
+
+Tasks in Hatchet are defined as simple functions. The platform handles queuing, assignment to workers, execution, and persistence of results. Workers connect to Hatchet and pull tasks based on their configuration—they can be routed using strict conditions like worker labels or more sophisticated weighted scheduling via worker affinity rules.
+
+The key architectural difference from traditional queues is that Hatchet persists not just the task definition but the complete execution history. This enables features like easy debugging, task replay, and durable workflows that can pause and resume across failures.
+
+### Workflow patterns
+
+Hatchet supports three primary workflow patterns:
+
+**Background tasks** are one-off jobs—fire-and-forget or fire-and-wait with subscriptions. The platform handles retries with configurable policies, including exponential backoff. Tasks can be triggered immediately, scheduled for a specific time, run on a cron schedule, or triggered by events and webhooks.
+
+**Durable tasks** build on the background task foundation to create fault-tolerant, long-running workflows. These can pause execution using durable sleep, wait for external events, and resume from exactly where they left off after failures. This pattern is positioned as a drop-in alternative to systems like Temporal.
+
+**DAGs (directed acyclic graphs)** enable data pipeline and workflow orchestration. Multiple tasks can be chained together with dependencies, allowing parallel execution where possible and sequential execution where required.
+
+```mermaid
+flowchart TD
+    A["Application Code"] -->|"Enqueue Task"| B["Hatchet API"]
+    B -->|"Persist State"| C["Postgres"]
+    B -->|"Assign to Worker"| D["Worker Pool"]
+    D -->|"Execute Task"| E["Task Function"]
+    E -->|"Store Result"| C
+    C -->|"Query History"| F["Web UI & Monitoring"]
+    F -->|"Alert & Observe"| G["Observability Layer"]
+```
+
+### Scale and reliability features
+
+At scale, Hatchet provides several mechanisms to prevent cascading failures:
+
+- **Priority queuing** ensures critical tasks run before non-latency-sensitive work like backfill jobs
+- **Rate limiting** protects against overwhelming third-party APIs or enforces per-user limits using dynamic rate limit keys
+- **Concurrency policies** implement fair scheduling across tasks using dynamic keys
+- **Worker slots** prevent workers from accepting more work than they can handle
+
+The platform also includes real-time monitoring with a web UI, alerting capabilities, and structured logging. It supports OpenTelemetry for integration with external observability systems and exposes Prometheus metrics for integration with standard monitoring stacks.
+
+### Multi-tenancy and operations
+
+Hatchet is multi-tenant by default, allowing a single instance to serve multiple teams with built-in user and role management. This simplifies operational overhead for organizations running internal platforms or offering orchestration as a service.
+
+## How to try it
+
+The fastest path to evaluation is signing up for Hatchet Cloud. For local experimentation, Hatchet provides a CLI-based setup:
+
+```sh
+curl -fsSL https://install.hatchet.run/install.sh | bash
+hatchet --version
+hatchet server start
+```
+
+This requires Docker to be installed locally. The CLI handles spinning up a local Hatchet instance with all dependencies.
+
+For self-hosting in production or exploring the full platform capabilities, refer to the [documentation](https://docs.hatchet.run). The README also links to cookbooks with end-to-end workflow examples.
+
+## Who it's for (and limits)
+
+Hatchet is designed for teams building systems where **correctness, reliability, horizontal scalability, and observability are essential**. This includes:
+
+- Applications running AI agents that need reliable execution and monitoring
+- Background job systems that require visibility and recovery guarantees
+- Workflow orchestration where durability matters more than absolute peak throughput
+- Teams wanting to consolidate multiple async processing tools into a single platform
+
+The platform has been load-tested up to 10,000 tasks per second, but the README explicitly notes that Hatchet consumes more resources than systems built on Redis or RabbitMQ, which can achieve significantly higher throughput. If your primary constraint is pushing maximum tasks per second and you can tolerate weaker observability and recovery guarantees, traditional task queues remain a better fit.
+
+Similarly, if you need extensive pre-built integrations with data warehouses and common data sources, specialized DAG platforms like Airflow or Prefect provide more out-of-the-box connectors. Hatchet assumes you'll write your own integrations.
+
+## Links
+
+- **Repository**: https://github.com/hatchet-dev/hatchet
+- **Documentation**: https://docs.hatchet.run
+- **Cloud platform**: https://cloud.hatchet.run
+- **Community**: Discord, GitHub Issues, and GitHub Discussions (linked in README)
+
