@@ -1,0 +1,150 @@
+{
+  "date": "2027-01-01",
+  "trendOfTheDay": {
+    "slug": "2027-01-01-building-voice-agents-locally-hugging-face-s-speech-to-speech-framework",
+    "title": "Building Voice Agents Locally: Hugging Face's Speech-to-Speech Framework",
+    "titleHe": "בניית סוכני קול מקומיים: מסגרת Speech-to-Speech של Hugging Face",
+    "excerpt": "Hugging Face released an open-source voice agent pipeline that runs entirely on your computer, speaking the OpenAI Realtime protocol and powering thousands of Reachy Mini robots in production.",
+    "excerptHe": "Hugging Face הוציאה לאור צינור סוכן קול בקוד פתוח שרץ לחלוטין על המחשב שלך, מדבר בפרוטוקול OpenAI Realtime ומנעה אלפי רובוטי Reachy Mini בייצור.",
+    "sourceHref": "https://github.com/huggingface/speech-to-speech",
+    "image": "/blog/ai-trends/2027-01-01-building-voice-agents-locally-hugging-face-s-speech-to-speech-framework.webp",
+    "imageAlt": "Abstract illustration for: Building Voice Agents Locally: Hugging Face's Speech-to-Speech Framework"
+  },
+  "items": [
+    {
+      "id": "2027-01-01-github-1",
+      "source": "github",
+      "title": "t8y2/motty",
+      "href": "https://github.com/t8y2/motty",
+      "stars": 6591,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/t8y2/motty",
+      "summary": {
+        "en": "Motty is a native desktop app that combines SSH, SFTP, port forwarding, VNC/RDP, and AI assistance in one window. Built in Go without webview overhead, it also runs in browsers via Docker.",
+        "he": "Motty היא אפליקציית שולחן עבודה שמשלבת SSH, SFTP, העברת פורטים, VNC/RDP וסייע AI בחלון אחד. היא בנויה ב-Go ויכולה לרוץ גם בדפדפן דרך Docker."
+      }
+    },
+    {
+      "id": "2027-01-01-github-2",
+      "source": "github",
+      "title": "KeygraphHQ/shannon",
+      "href": "https://github.com/KeygraphHQ/shannon",
+      "stars": 56203,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+      "summary": {
+        "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "he": "טרנד חדש: KeygraphHQ/shannon. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-01-github-3",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "href": "https://github.com/unslothai/unsloth",
+      "stars": 86355,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "summary": {
+        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-01-github-4",
+      "source": "github",
+      "title": "huggingface/speech-to-speech",
+      "href": "https://github.com/huggingface/speech-to-speech",
+      "stars": 14460,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/huggingface/speech-to-speech",
+      "summary": {
+        "en": "Hugging Face's speech-to-speech framework enables developers to build voice agents using open-source models. It simplifies creating conversational AI that understands and responds with natural speech.",
+        "he": "ספריית speech-to-speech של Hugging Face מאפשרת בניית סוכנים קוליים עם מודלים פתוחים. היא מפשטת יצירת AI שמבין ומגיב בדיבור טבעי."
+      }
+    },
+    {
+      "id": "2027-01-01-github-5",
+      "source": "github",
+      "title": "hatchet-dev/hatchet",
+      "href": "https://github.com/hatchet-dev/hatchet",
+      "stars": 8914,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/hatchet-dev/hatchet",
+      "summary": {
+        "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "he": "טרנד חדש: hatchet-dev/hatchet. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-01-huggingface-6",
+      "source": "huggingface",
+      "title": "TelegramMessenger/TinyASR",
+      "href": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "stars": 3931,
+      "tag": "automatic-speech-recognition",
+      "downloads": 0,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+      "summary": {
+        "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. It's optimized for resource-constrained environments and mobile applications.",
+        "he": "TinyASR הוא מודל קל משקל להכרת דיבור מ-Telegram שממיר אודיו לטקסט. הוא מותאם לסביבות עם משאבים מוגבלים ויישומי מובייל."
+      }
+    },
+    {
+      "id": "2027-01-01-huggingface-7",
+      "source": "huggingface",
+      "title": "openbmb/MiniCPM-o-5_5",
+      "href": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "stars": 997,
+      "tag": "any-to-any",
+      "downloads": 3182,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png",
+      "summary": {
+        "en": "MiniCPM-o-5.5 is a multimodal model that handles any-to-any conversions across text, images, audio, and video. It enables flexible AI applications that work with diverse input and output formats.",
+        "he": "MiniCPM-o-5.5 הוא מודל רב-מודלי שמטפל בהמרות בין טקסט, תמונות, אודיו וווידאו. הוא מאפשר יישומי AI גמישים שעובדים עם פורמטים שונים."
+      }
+    },
+    {
+      "id": "2027-01-01-huggingface-8",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 12746,
+      "tag": "image-text-to-text",
+      "downloads": 639930,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 12746, downloads: 639930.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-01-huggingface-9",
+      "source": "huggingface",
+      "title": "sand-ai/MAGI-2",
+      "href": "https://huggingface.co/sand-ai/MAGI-2",
+      "stars": 704,
+      "tag": "text-to-video",
+      "downloads": 1919,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png",
+      "summary": {
+        "en": "MAGI-2 is a text-to-video generation model that creates video content from text descriptions. It opens new possibilities for automated video production and creative content generation.",
+        "he": "MAGI-2 הוא מודל שיוצר וידאו מתיאורי טקסט. הוא פותח אפשרויות חדשות לייצור וידאו אוטומטי ויצירת תוכן יצירתי."
+      }
+    },
+    {
+      "id": "2027-01-01-huggingface-10",
+      "source": "huggingface",
+      "title": "FermionResearch/Neutrino-2",
+      "href": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "stars": 1261,
+      "tag": "text-generation",
+      "downloads": 21384,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png",
+      "summary": {
+        "en": "Neutrino-2 is a text generation model with strong performance on language tasks and high download adoption. It's a practical choice for developers building NLP applications and content generation systems.",
+        "he": "Neutrino-2 הוא מודל יצירת טקסט עם ביצועים חזקים במשימות שפה. זה בחירה טובה למפתחים שבונים יישומי NLP ומערכות יצירת תוכן."
+      }
+    }
+  ]
+}

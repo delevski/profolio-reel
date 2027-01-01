@@ -1,18 +1,18 @@
 [
   {
-    "id": "2026-12-31-github-1",
-    "title": "0x0funky/agent-sprite-forge",
+    "id": "2027-01-01-github-1",
+    "title": "t8y2/motty",
     "source": "GitHub",
     "description": {
-      "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "he": "טרנד חדש: 0x0funky/agent-sprite-forge. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Motty is a native desktop app that combines SSH, SFTP, port forwarding, VNC/RDP, and AI assistance in one window. Built in Go without webview overhead, it also runs in browsers via Docker.",
+      "he": "Motty היא אפליקציית שולחן עבודה שמשלבת SSH, SFTP, העברת פורטים, VNC/RDP וסייע AI בחלון אחד. היא בנויה ב-Go ויכולה לרוץ גם בדפדפן דרך Docker."
     },
-    "href": "https://github.com/0x0funky/agent-sprite-forge",
-    "stars": 15492,
-    "imageUrl": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge"
+    "href": "https://github.com/t8y2/motty",
+    "stars": 6591,
+    "imageUrl": "https://opengraph.githubassets.com/1/t8y2/motty"
   },
   {
-    "id": "2026-12-31-github-2",
+    "id": "2027-01-01-github-2",
     "title": "KeygraphHQ/shannon",
     "source": "GitHub",
     "description": {
@@ -20,103 +20,103 @@
       "he": "טרנד חדש: KeygraphHQ/shannon. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/KeygraphHQ/shannon",
-    "stars": 55760,
+    "stars": 56203,
     "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon"
   },
   {
-    "id": "2026-12-31-github-3",
-    "title": "opendatalab/MinerU",
+    "id": "2027-01-01-github-3",
+    "title": "unslothai/unsloth",
     "source": "GitHub",
     "description": {
-      "en": "MinerU converts complex PDFs and Office documents into clean markdown and JSON formats optimized for AI agents and LLM workflows. Perfect for automating document processing in agentic systems.",
-      "he": "MinerU הופך מסמכים מורכבים כמו PDF לפורמט שמודלי AI יכולים להבין בקלות. זה עוזר לאוטומציה של עיבוד מסמכים."
+      "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
     },
-    "href": "https://github.com/opendatalab/MinerU",
-    "stars": 90217,
-    "imageUrl": "https://opengraph.githubassets.com/1/opendatalab/MinerU"
+    "href": "https://github.com/unslothai/unsloth",
+    "stars": 86355,
+    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
   },
   {
-    "id": "2026-12-31-github-4",
-    "title": "shinyobjectz/raea",
+    "id": "2027-01-01-github-4",
+    "title": "huggingface/speech-to-speech",
     "source": "GitHub",
     "description": {
-      "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "he": "טרנד חדש: shinyobjectz/raea. כדאי לעקוב אחרי העדכון הזה."
+      "en": "Hugging Face's speech-to-speech framework enables developers to build voice agents using open-source models. It simplifies creating conversational AI that understands and responds with natural speech.",
+      "he": "ספריית speech-to-speech של Hugging Face מאפשרת בניית סוכנים קוליים עם מודלים פתוחים. היא מפשטת יצירת AI שמבין ומגיב בדיבור טבעי."
     },
-    "href": "https://github.com/shinyobjectz/raea",
-    "stars": 8976,
-    "imageUrl": "https://opengraph.githubassets.com/1/shinyobjectz/raea"
+    "href": "https://github.com/huggingface/speech-to-speech",
+    "stars": 14460,
+    "imageUrl": "https://opengraph.githubassets.com/1/huggingface/speech-to-speech"
   },
   {
-    "id": "2026-12-31-github-5",
+    "id": "2027-01-01-github-5",
     "title": "hatchet-dev/hatchet",
     "source": "GitHub",
     "description": {
-      "en": "Hatchet is an orchestration engine that manages background tasks, AI agents, and durable workflows at scale. It handles the complex coordination needed to run reliable AI systems in production.",
-      "he": "Hatchet הוא מנוע שמנהל משימות רקע וסוכנים AI בצורה אמינה. הוא עוזר לתיאום עבודות מורכבות בייצור."
+      "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "he": "טרנד חדש: hatchet-dev/hatchet. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/hatchet-dev/hatchet",
-    "stars": 8597,
+    "stars": 8914,
     "imageUrl": "https://opengraph.githubassets.com/1/hatchet-dev/hatchet"
   },
   {
-    "id": "2026-12-31-huggingface-6",
+    "id": "2027-01-01-huggingface-6",
     "title": "TelegramMessenger/TinyASR",
     "source": "Hugging Face",
     "description": {
-      "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. Ideal for building voice interfaces with minimal computational overhead.",
-      "he": "TinyASR הוא מודל קל להמרת קול לטקסט מטלגרם. הוא עובד בצורה מהירה וחוסך משאבים."
+      "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. It's optimized for resource-constrained environments and mobile applications.",
+      "he": "TinyASR הוא מודל קל משקל להכרת דיבור מ-Telegram שממיר אודיו לטקסט. הוא מותאם לסביבות עם משאבים מוגבלים ויישומי מובייל."
     },
     "href": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "stars": 3465,
+    "stars": 3931,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png"
   },
   {
-    "id": "2026-12-31-huggingface-7",
+    "id": "2027-01-01-huggingface-7",
     "title": "openbmb/MiniCPM-o-5_5",
     "source": "Hugging Face",
     "description": {
-      "en": "MiniCPM-o-5.5 is a multimodal model that handles any-to-any conversions across text, images, and other modalities. It enables flexible AI applications that work with diverse input and output formats.",
-      "he": "MiniCPM-o-5.5 הוא מודל שעובד עם תמונות וטקסט בו-זמנית. הוא מאפשר יישומים גמישים שמטפלים בסוגי נתונים שונים."
+      "en": "MiniCPM-o-5.5 is a multimodal model that handles any-to-any conversions across text, images, audio, and video. It enables flexible AI applications that work with diverse input and output formats.",
+      "he": "MiniCPM-o-5.5 הוא מודל רב-מודלי שמטפל בהמרות בין טקסט, תמונות, אודיו וווידאו. הוא מאפשר יישומי AI גמישים שעובדים עם פורמטים שונים."
     },
     "href": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-    "stars": 883,
+    "stars": 997,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png"
   },
   {
-    "id": "2026-12-31-huggingface-8",
-    "title": "FermionResearch/Neutrino-2",
-    "source": "Hugging Face",
-    "description": {
-      "en": "Neutrino-2 is a trending text generation model with strong download adoption (19k+), offering efficient language generation for various applications. It balances performance and accessibility for developers.",
-      "he": "Neutrino-2 הוא מודל יצירת טקסט שהורד הרבה פעמים. הוא מאזן בין איכות וביעילות."
-    },
-    "href": "https://huggingface.co/FermionResearch/Neutrino-2",
-    "stars": 1210,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png"
-  },
-  {
-    "id": "2026-12-31-huggingface-9",
+    "id": "2027-01-01-huggingface-8",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12587, downloads: 620206.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12746, downloads: 639930.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 12587,
+    "stars": 12746,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2026-12-31-huggingface-10",
-    "title": "meta-models/Muse-Glimmer-1.5-30B",
+    "id": "2027-01-01-huggingface-9",
+    "title": "sand-ai/MAGI-2",
     "source": "Hugging Face",
     "description": {
-      "en": "Muse-Glimmer-1.5-30B is an image-text-to-text model with strong community adoption (106k downloads). It excels at understanding images and generating contextual text responses.",
-      "he": "Muse-Glimmer-1.5-30B הוא מודל שמבין תמונות וכותב טקסט עליהן. הוא פופולרי בקרב משתמשים."
+      "en": "MAGI-2 is a text-to-video generation model that creates video content from text descriptions. It opens new possibilities for automated video production and creative content generation.",
+      "he": "MAGI-2 הוא מודל שיוצר וידאו מתיאורי טקסט. הוא פותח אפשרויות חדשות לייצור וידאו אוטומטי ויצירת תוכן יצירתי."
     },
-    "href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "stars": 2585,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png"
+    "href": "https://huggingface.co/sand-ai/MAGI-2",
+    "stars": 704,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png"
+  },
+  {
+    "id": "2027-01-01-huggingface-10",
+    "title": "FermionResearch/Neutrino-2",
+    "source": "Hugging Face",
+    "description": {
+      "en": "Neutrino-2 is a text generation model with strong performance on language tasks and high download adoption. It's a practical choice for developers building NLP applications and content generation systems.",
+      "he": "Neutrino-2 הוא מודל יצירת טקסט עם ביצועים חזקים במשימות שפה. זה בחירה טובה למפתחים שבונים יישומי NLP ומערכות יצירת תוכן."
+    },
+    "href": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "stars": 1261,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png"
   }
 ]

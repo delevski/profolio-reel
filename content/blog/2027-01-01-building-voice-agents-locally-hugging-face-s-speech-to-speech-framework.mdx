@@ -1,0 +1,111 @@
+---
+title: "Building Voice Agents Locally: Hugging Face's Speech-to-Speech Framework"
+excerpt: "Hugging Face released an open-source voice agent pipeline that runs entirely on your computer, speaking the OpenAI Realtime protocol and powering thousands of Reachy Mini robots in production."
+date: "2027-01-01"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2027-01-01-building-voice-agents-locally-hugging-face-s-speech-to-speech-framework.webp"
+imageAlt: "Abstract illustration for: Building Voice Agents Locally: Hugging Face's Speech-to-Speech Framework"
+coverKind: "generated"
+sourceHref: "https://github.com/huggingface/speech-to-speech"
+---
+
+Voice interfaces have become central to how people interact with AI, yet most implementations rely on cloud APIs, introducing latency, cost, and privacy concerns. Hugging Face's speech-to-speech project addresses this by providing a complete, modular pipeline for building conversational voice agents using open-source models—all running locally on standard hardware.
+
+The framework ships with a sensible default configuration: Silero VAD for voice activity detection, Parakeet TDT for speech recognition, Qwen3.5-4B for language understanding, and Qwen3-TTS for speech synthesis. What makes this approach practical is that every component is swappable. Need a different language model? Use a llama.cpp server or a hosted provider. Prefer another TTS engine? The architecture supports multiple backends including Kokoro, Irodori-TTS, Pocket TTS, and Phonon TTS.
+
+The project is already battle-tested: it runs in production as the conversation backend for thousands of Reachy Mini robots, which means the latency and reliability characteristics have been validated at scale.
+
+## Why it matters
+
+The ability to run a complete voice agent locally solves several real problems. First, there's no dependency on external APIs—no API keys, no cloud service, no per-request billing. The entire system runs on your computer, which means conversations stay private and the service remains available even without internet connectivity. After the first run downloads the models, everything works offline.
+
+Second, the framework speaks the OpenAI Realtime protocol over WebSocket and WebRTC. This is significant because it means applications already built for OpenAI's Realtime API can point to your own machine instead. The OpenAI Agents SDK is tested over both transports, so existing tooling and integrations work without modification.
+
+Third, the modular design acknowledges that one-size-fits-all pipelines don't work. Different use cases need different trade-offs: a robot might prioritize low latency, a transcription service might prioritize accuracy, and a privacy-conscious application might prioritize local execution. By making every stage swappable, the framework lets developers optimize for their specific constraints.
+
+## How it works
+
+The pipeline is a cascade of four components, each running in its own thread and connected by queues:
+
+```mermaid
+flowchart TD
+    A["Audio Input"] --> B["Voice Activity Detection<br/>Silero VAD"]
+    B --> C["Speech to Text<br/>Parakeet TDT"]
+    C --> D["Language Model<br/>Qwen3.5-4B"]
+    D --> E["Text to Speech<br/>Qwen3-TTS"]
+    E --> F["Audio Output"]
+```
+
+### Voice Activity Detection
+
+Silero VAD detects speech boundaries and manages turn-taking. This is the gatekeeper that decides when the user has finished speaking and the system should begin processing their input.
+
+### Speech Recognition
+
+Parakeet TDT transcribes the user's speech to text, with optional support for live partial transcripts. This component can be swapped for alternatives depending on language support or accuracy requirements.
+
+### Language Understanding and Generation
+
+The language model (Qwen3.5-4B by default) generates responses and can emit tool calls. The system streams text as it's generated, reducing perceived latency. The choice of model depends on your hardware: Apple Silicon Macs use a 4-bit quantized version via MLX LM, Linux and Windows with NVIDIA GPUs use the full model via Transformers, and other machines fall back to CPU execution (with slower response times).
+
+### Speech Synthesis
+
+The TTS component converts the model's text output back to audio and streams it to the client. On Apple Silicon, this uses `mlx-audio`; elsewhere, it uses GGML. Optional speech-to-viseme extraction can add timed mouth shapes for avatar and robot clients by enabling the `--enable_visemes` flag.
+
+All four stages run concurrently in separate threads, which means the system can begin streaming audio output before the language model finishes generating text, reducing end-to-end latency.
+
+## How to try it
+
+The quickstart requires CPython 3.11–3.14 (3.11 recommended):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install speech-to-speech
+speech-to-speech local
+```
+
+Then speak, pause, and the assistant answers through your speakers. Stop with `Ctrl+C`. The first run downloads the models, so allow a few minutes.
+
+On speakers, add `--echo-cancellation` so the assistant doesn't hear itself and you can still interrupt by voice. Headphones don't need this flag. On Ubuntu, first install audio libraries with `sudo apt-get install libportaudio2 libsndfile1`. On Windows, activate the environment with `.venv\Scripts\Activate.ps1`.
+
+For diagnostic output, add `--verbose` or `--verbose --log_level debug` for more detailed logs.
+
+### Running as a server
+
+To run only the server (without the packaged audio client):
+
+```bash
+speech-to-speech serve
+```
+
+It listens at `ws://127.0.0.1:8765/v1/realtime`. Connect with the packaged audio client, a browser demo, Open WebUI, any client using OpenAI Realtime events, or LiveKit Agents.
+
+### Configuration
+
+The framework uses YAML for configuration. See the configuration guide in the repository for reusable blocks, named pipelines, and environment references. An example Mac configuration is provided for fully local execution on Apple Silicon.
+
+## Who it's for (and limits)
+
+This framework is for developers building voice agents who want local execution, privacy, and control over the pipeline. It's particularly suited for robotics applications (as evidenced by production use in Reachy Mini), voice-enabled applications where latency matters, and scenarios where cloud API dependency is unacceptable.
+
+### Platform support
+
+The default installation is tested on Linux and Apple Silicon macOS with CPython 3.11–3.14. Windows is not covered by the official compatibility matrix. Optional backends like Kokoro have narrower Python requirements; on macOS, Kokoro requires Python <3.13 due to a Misaki dependency.
+
+### Hardware considerations
+
+Performance depends on your hardware. Apple Silicon Macs should plan for 16 GB of unified memory. Linux and Windows with NVIDIA GPUs need 24 GB of VRAM. Other machines can run on CPU but will have slow replies. After the first run, the system works offline, so you can deploy it in environments without internet access.
+
+### Language support
+
+The framework supports multiple languages through its configurable components. Check the README for details on multi-language configuration.
+
+## Links
+
+- **Repository**: https://github.com/huggingface/speech-to-speech
+- **Documentation**: See the README for configuration, LLM backends, echo cancellation, viseme extraction, and platform-specific setup
+- **PyPI**: speech-to-speech package
+
