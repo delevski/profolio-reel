@@ -1,0 +1,123 @@
+---
+title: "Motty: A unified SSH client that consolidates terminal, file transfer, remote desktop, and AI assistance"
+excerpt: "Motty is a Go-built desktop SSH client that merges terminal sessions, SFTP file management, VNC/RDP remote desktops, and AI assistance into a single window—with a browser-based Docker option for headless deployment."
+date: "2027-01-02"
+readTime: "5 min read"
+tags: ["AI Trend Digest"]
+lang: "EN"
+imageUrl: "/blog/ai-trends/2027-01-02-motty-a-unified-ssh-client-that-consolidates-terminal-file-transfer-remote-deskt.webp"
+imageAlt: "Abstract illustration for: Motty: A unified SSH client that consolidates terminal, file transfer, remote desktop, and AI assistance"
+coverKind: "generated"
+sourceHref: "https://github.com/t8y2/motty"
+---
+
+Remote infrastructure work typically demands context-switching: a terminal tab here, an SFTP client there, a VNC window elsewhere, and perhaps a browser for documentation or AI help. Motty eliminates that fragmentation by housing SSH terminal sessions, file transfer, port forwarding, remote desktop access, and an AI assistant in one native application. Built in Go and available as both a desktop app and a containerized web interface, it's designed for engineers who spend significant time managing remote systems.
+
+## Why it matters
+
+The friction of tool-switching compounds over a work session. Each context switch—reaching for a separate file manager, opening a new window to view a remote desktop, or tabbing to a browser for AI assistance—breaks focus and slows problem-solving. Motty's unified interface addresses this by keeping related operations in one place.
+
+The application also handles host management at scale. It can import configurations from OpenSSH, PuTTY, MobaXterm, and eleven other formats, then organize them with groups, tags, colors, and icons. Credentials are stored in an AES-256-GCM vault with keys held in the system's native secret store, avoiding plaintext files.
+
+For network instability, Motty supports Mosh, which maintains terminal sessions through Wi-Fi, hotspot, and VPN transitions—useful for mobile or unreliable connections. The application is transparent about its limitations: documentation explicitly lists what VNC and RDP implementations do not support, and release notes indicate which platforms were tested on real hardware.
+
+## How it works
+
+Motty's architecture centers on a unified session model where multiple connection types—SSH terminal, SFTP, VNC, RDP, and port tunnels—coexist within a single tab.
+
+```mermaid
+flowchart TD
+    A["User Interface<br/>Tabs & Splits"] --> B["SSH Session"]
+    A --> C["SFTP Panel"]
+    A --> D["Port Forwarding<br/>Local/Remote/SOCKS5"]
+    A --> E["Remote Desktop<br/>VNC/RDP"]
+    A --> F["AI Assistant<br/>MCP Protocol"]
+    B --> G["Terminal Output<br/>& Monitoring"]
+    C --> G
+    E --> G
+    F --> G
+```
+
+### Terminal and monitoring
+
+The terminal tab runs a login shell on the remote host. When split, the pane can display the host's CPU, memory, disk, and network metrics alongside the shell output—useful for correlating system behavior with commands being executed.
+
+### File transfer and tunnels
+
+The SFTP panel provides file browsing and transfer within the same window. Port forwarding supports multiple tunnel types: local forwards (bind to localhost), remote forwards, SOCKS5 proxies, HTTP CONNECT, and remote SOCKS5 rules. Tunnels are saved, start on demand, and terminate when their parent SSH tab closes.
+
+### Remote desktop
+
+VNC and RDP connections can tunnel through an SSH host when the remote desktop server only listens on loopback, eliminating the need for a separate bastion-host setup or additional tools.
+
+### AI assistance
+
+An integrated AI assistant reads the same terminal output as the user, supporting the Model Context Protocol (MCP). The application includes a pre-configured integration with Infistar, which aggregates Claude, GPT, Gemini, Grok, DeepSeek, and 200+ other models.
+
+### Keyboard-first design
+
+Tabs, splits, SFTP operations, port forwarding, and assistant commands are accessible via a command palette (**Command+Shift+P** on macOS, **Control+Shift+P** on Windows/Linux). The mouse is optional.
+
+### Deployment options
+
+The desktop build runs natively on macOS, Windows, and Linux. A separate browser-based build runs in Docker, serving itself on port 8090—suitable for a NAS, headless server, or any machine where installing a desktop app is undesirable.
+
+## How to try it
+
+### Desktop installation
+
+Download packages from the [releases page](https://github.com/t8y2/motty/releases):
+
+- **macOS** (arm64, amd64): `.dmg` or `.zip`
+- **Windows** (amd64, arm64): `.exe` installer or portable `.zip`
+- **Linux** (amd64, arm64): `.deb`, `.rpm`, `.tar.gz`, or `.AppImage`
+
+macOS builds are signed and notarized when credentials are available. Windows builds are signed when a certificate is configured. Standard Windows packages require Windows 8 or Windows Server 2012 or later; the local terminal requires Windows 10 version 1809 or later. A portable Windows 7 SP1 x64 build is available in some releases.
+
+Package manager options:
+
+```sh
+brew install --cask motty
+```
+
+```powershell
+scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket
+scoop install t8y2/motty
+```
+
+### Docker deployment
+
+```sh
+docker run -d --name motty \
+  -p 8090:8090 \
+  -e 'MOTTY_PASSWORD=change-me' \
+  -v motty-data:/data \
+  t8y2/motty-web:latest
+```
+
+Open `http://localhost:8090`, sign in, and use the workbench in the browser. All saved data lives in the `/data` volume. For internet-facing deployments, place TLS in front and set `MOTTY_SECURE_COOKIES=1`. Images are published for `linux/amd64` and `linux/arm64` on Docker Hub (`t8y2/motty-web`) and GitHub Container Registry (`ghcr.io/t8y2/motty`).
+
+### Quick start
+
+1. Open **Hosts** and select **New host**.
+2. Enter a name, address, and account name.
+3. Choose authentication: running SSH agent, private-key file, or password.
+4. Connect and verify the host-key fingerprint with the server.
+5. The tab opens on the login shell.
+
+Default keyboard shortcuts use Command on macOS and Control on Windows/Linux; all are configurable. See the README for a full shortcut table.
+
+## Who it's for (and limits)
+
+Motty suits infrastructure engineers, DevOps practitioners, and systems administrators who regularly SSH into multiple hosts and need file access, remote desktop viewing, or AI assistance without context-switching. The unified interface is particularly valuable for teams managing large numbers of hosts or for individuals working across unstable networks (via Mosh support).
+
+The application's limits are documented: the VNC and RDP implementations have known gaps (see `docs/remote-desktop.md` in the repository). Mosh sessions do not carry certain features (see `docs/mosh.md`). The desktop app checks `dl.motty.page` for updates by default, but this can be disabled in **Settings > About**. There is no analytics collection.
+
+Windows 7 SP1 x64 support is available only via a portable build and requires Platform Update KB2670838.
+
+## Links
+
+- **Repository:** https://github.com/t8y2/motty
+- **Documentation:** https://motty.page/en/docs
+- **Docker images:** `t8y2/motty-web` (Docker Hub), `ghcr.io/t8y2/motty` (GitHub Container Registry)
+

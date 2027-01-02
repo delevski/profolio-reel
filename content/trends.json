@@ -1,54 +1,18 @@
 [
   {
-    "id": "2027-01-01-github-1",
-    "title": "t8y2/motty",
+    "id": "2027-01-02-github-1",
+    "title": "NVIDIA/SkillEvaluator",
     "source": "GitHub",
     "description": {
-      "en": "Motty is a native desktop app that combines SSH, SFTP, port forwarding, VNC/RDP, and AI assistance in one window. Built in Go without webview overhead, it also runs in browsers via Docker.",
-      "he": "Motty היא אפליקציית שולחן עבודה שמשלבת SSH, SFTP, העברת פורטים, VNC/RDP וסייע AI בחלון אחד. היא בנויה ב-Go ויכולה לרוץ גם בדפדפן דרך Docker."
+      "en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "he": "טרנד חדש: NVIDIA/SkillEvaluator. כדאי לעקוב אחרי העדכון הזה."
     },
-    "href": "https://github.com/t8y2/motty",
-    "stars": 6591,
-    "imageUrl": "https://opengraph.githubassets.com/1/t8y2/motty"
+    "href": "https://github.com/NVIDIA/SkillEvaluator",
+    "stars": 6168,
+    "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/SkillEvaluator"
   },
   {
-    "id": "2027-01-01-github-2",
-    "title": "KeygraphHQ/shannon",
-    "source": "GitHub",
-    "description": {
-      "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "he": "טרנד חדש: KeygraphHQ/shannon. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/KeygraphHQ/shannon",
-    "stars": 56203,
-    "imageUrl": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon"
-  },
-  {
-    "id": "2027-01-01-github-3",
-    "title": "unslothai/unsloth",
-    "source": "GitHub",
-    "description": {
-      "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
-    },
-    "href": "https://github.com/unslothai/unsloth",
-    "stars": 86355,
-    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
-  },
-  {
-    "id": "2027-01-01-github-4",
-    "title": "huggingface/speech-to-speech",
-    "source": "GitHub",
-    "description": {
-      "en": "Hugging Face's speech-to-speech framework enables developers to build voice agents using open-source models. It simplifies creating conversational AI that understands and responds with natural speech.",
-      "he": "ספריית speech-to-speech של Hugging Face מאפשרת בניית סוכנים קוליים עם מודלים פתוחים. היא מפשטת יצירת AI שמבין ומגיב בדיבור טבעי."
-    },
-    "href": "https://github.com/huggingface/speech-to-speech",
-    "stars": 14460,
-    "imageUrl": "https://opengraph.githubassets.com/1/huggingface/speech-to-speech"
-  },
-  {
-    "id": "2027-01-01-github-5",
+    "id": "2027-01-02-github-2",
     "title": "hatchet-dev/hatchet",
     "source": "GitHub",
     "description": {
@@ -56,67 +20,103 @@
       "he": "טרנד חדש: hatchet-dev/hatchet. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://github.com/hatchet-dev/hatchet",
-    "stars": 8914,
+    "stars": 9282,
     "imageUrl": "https://opengraph.githubassets.com/1/hatchet-dev/hatchet"
   },
   {
-    "id": "2027-01-01-huggingface-6",
+    "id": "2027-01-02-github-3",
+    "title": "shinyobjectz/raea",
+    "source": "GitHub",
+    "description": {
+      "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "he": "טרנד חדש: shinyobjectz/raea. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://github.com/shinyobjectz/raea",
+    "stars": 10489,
+    "imageUrl": "https://opengraph.githubassets.com/1/shinyobjectz/raea"
+  },
+  {
+    "id": "2027-01-02-github-4",
+    "title": "t8y2/motty",
+    "source": "GitHub",
+    "description": {
+      "en": "Motty combines SSH, SFTP, VNC/RDP, and AI assistance in a single native desktop app built with Go, eliminating the need for multiple tools. It also supports MCP protocol and runs in browsers via Docker for flexible deployment.",
+      "he": "Motty היא אפליקציית שולחן עבודה אחת שמשלבת SSH, SFTP, VNC/RDP והעזרה של AI. היא כתובה ב-Go וזורמת גם בדפדפן דרך Docker."
+    },
+    "href": "https://github.com/t8y2/motty",
+    "stars": 7199,
+    "imageUrl": "https://opengraph.githubassets.com/1/t8y2/motty"
+  },
+  {
+    "id": "2027-01-02-github-5",
+    "title": "unslothai/unsloth",
+    "source": "GitHub",
+    "description": {
+      "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
+    },
+    "href": "https://github.com/unslothai/unsloth",
+    "stars": 86765,
+    "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth"
+  },
+  {
+    "id": "2027-01-02-huggingface-6",
     "title": "TelegramMessenger/TinyASR",
     "source": "Hugging Face",
     "description": {
-      "en": "TinyASR is a lightweight automatic speech recognition model from Telegram that converts audio to text efficiently. It's optimized for resource-constrained environments and mobile applications.",
-      "he": "TinyASR הוא מודל קל משקל להכרת דיבור מ-Telegram שממיר אודיו לטקסט. הוא מותאם לסביבות עם משאבים מוגבלים ויישומי מובייל."
+      "en": "TinyASR is a trending speech-to-text model from Telegram with strong adoption (284K+ downloads), enabling lightweight automatic speech recognition for applications. Its popularity signals growing demand for efficient ASR solutions.",
+      "he": "TinyASR הוא מודל זיהוי דיבור קל משקל מטלגרם עם יותר מ-284,000 הורדות. הוא מאפשר המרה של דיבור לטקסט בצורה יעילה."
     },
     "href": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "stars": 3931,
+    "stars": 4383,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png"
   },
   {
-    "id": "2027-01-01-huggingface-7",
+    "id": "2027-01-02-huggingface-7",
     "title": "openbmb/MiniCPM-o-5_5",
     "source": "Hugging Face",
     "description": {
-      "en": "MiniCPM-o-5.5 is a multimodal model that handles any-to-any conversions across text, images, audio, and video. It enables flexible AI applications that work with diverse input and output formats.",
-      "he": "MiniCPM-o-5.5 הוא מודל רב-מודלי שמטפל בהמרות בין טקסט, תמונות, אודיו וווידאו. הוא מאפשר יישומי AI גמישים שעובדים עם פורמטים שונים."
+      "en": "MiniCPM-o-5.5 is a multimodal any-to-any model that processes diverse input types and generates varied outputs, expanding possibilities for unified AI applications. Its trending status reflects interest in flexible, compact multimodal systems.",
+      "he": "MiniCPM-o-5.5 הוא מודל רב-מודלי שמעבד כל סוג קלט ויוצר כל סוג פלט. זה מאפשר יישומי AI גמישים וקומפקטיים."
     },
     "href": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-    "stars": 997,
+    "stars": 1132,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png"
   },
   {
-    "id": "2027-01-01-huggingface-8",
+    "id": "2027-01-02-huggingface-8",
     "title": "Qwen/Qwen4-35B-A3B",
     "source": "Hugging Face",
     "description": {
-      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12746, downloads: 639930.",
+      "en": "Trending Hugging Face model (image-text-to-text). Likes: 12928, downloads: 657885.",
       "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
     },
     "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "stars": 12746,
+    "stars": 12928,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
   },
   {
-    "id": "2027-01-01-huggingface-9",
+    "id": "2027-01-02-huggingface-9",
     "title": "sand-ai/MAGI-2",
     "source": "Hugging Face",
     "description": {
-      "en": "MAGI-2 is a text-to-video generation model that creates video content from text descriptions. It opens new possibilities for automated video production and creative content generation.",
-      "he": "MAGI-2 הוא מודל שיוצר וידאו מתיאורי טקסט. הוא פותח אפשרויות חדשות לייצור וידאו אוטומטי ויצירת תוכן יצירתי."
+      "en": "MAGI-2 is a text-to-video generation model gaining traction in the community, enabling creators to generate video content directly from text prompts. It represents the expanding frontier of generative video technology.",
+      "he": "MAGI-2 הוא מודל שיוצר וידאו מטקסט, מה שמאפשר ליוצרים ליצור תוכן וידאו ישירות מתיאור. זה חלק מהגל החדש של יצירת וידאו."
     },
     "href": "https://huggingface.co/sand-ai/MAGI-2",
-    "stars": 704,
+    "stars": 779,
     "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png"
   },
   {
-    "id": "2027-01-01-huggingface-10",
-    "title": "FermionResearch/Neutrino-2",
+    "id": "2027-01-02-huggingface-10",
+    "title": "neuphonic/neutts-mini-1",
     "source": "Hugging Face",
     "description": {
-      "en": "Neutrino-2 is a text generation model with strong performance on language tasks and high download adoption. It's a practical choice for developers building NLP applications and content generation systems.",
-      "he": "Neutrino-2 הוא מודל יצירת טקסט עם ביצועים חזקים במשימות שפה. זה בחירה טובה למפתחים שבונים יישומי NLP ומערכות יצירת תוכן."
+      "en": "Neutts-mini-1 is a compact text-to-speech model with solid adoption (24K+ downloads), providing efficient voice synthesis for applications with resource constraints. Its small footprint makes it ideal for edge deployment.",
+      "he": "Neutts-mini-1 הוא מודל קטן להמרת טקסט לדיבור עם יותר מ-24,000 הורדות. הוא יעיל ומתאים ליישומים עם משאבים מוגבלים."
     },
-    "href": "https://huggingface.co/FermionResearch/Neutrino-2",
-    "stars": 1261,
-    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png"
+    "href": "https://huggingface.co/neuphonic/neutts-mini-1",
+    "stars": 1125,
+    "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/neuphonic/neutts-mini-1.png"
   }
 ]

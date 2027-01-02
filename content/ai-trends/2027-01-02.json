@@ -1,0 +1,150 @@
+{
+  "date": "2027-01-02",
+  "trendOfTheDay": {
+    "slug": "2027-01-02-motty-a-unified-ssh-client-that-consolidates-terminal-file-transfer-remote-deskt",
+    "title": "Motty: A unified SSH client that consolidates terminal, file transfer, remote desktop, and AI assistance",
+    "titleHe": "Motty: לקוח SSH מאוחד המשלב טרמינל, העברת קבצים, שולחן עבודה מרחוק וסיוע AI",
+    "excerpt": "Motty is a Go-built desktop SSH client that merges terminal sessions, SFTP file management, VNC/RDP remote desktops, and AI assistance into a single window—with a browser-based Docker option for headless deployment.",
+    "excerptHe": "Motty הוא לקוח SSH שולחני שנבנה ב-Go המשלב הפעלות טרמינל, ניהול קבצים SFTP, שולחנות עבודה מרחוקים VNC/RDP וסיוע AI בחלון יחיד—עם אפשרות Docker מבוססת דפדפן לפריסה ללא ממשק גרפי.",
+    "sourceHref": "https://github.com/t8y2/motty",
+    "image": "/blog/ai-trends/2027-01-02-motty-a-unified-ssh-client-that-consolidates-terminal-file-transfer-remote-deskt.webp",
+    "imageAlt": "Abstract illustration for: Motty: A unified SSH client that consolidates terminal, file transfer, remote desktop, and AI assistance"
+  },
+  "items": [
+    {
+      "id": "2027-01-02-github-1",
+      "source": "github",
+      "title": "NVIDIA/SkillEvaluator",
+      "href": "https://github.com/NVIDIA/SkillEvaluator",
+      "stars": 6168,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/NVIDIA/SkillEvaluator",
+      "summary": {
+        "en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "he": "טרנד חדש: NVIDIA/SkillEvaluator. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-02-github-2",
+      "source": "github",
+      "title": "hatchet-dev/hatchet",
+      "href": "https://github.com/hatchet-dev/hatchet",
+      "stars": 9282,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/hatchet-dev/hatchet",
+      "summary": {
+        "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "he": "טרנד חדש: hatchet-dev/hatchet. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-02-github-3",
+      "source": "github",
+      "title": "shinyobjectz/raea",
+      "href": "https://github.com/shinyobjectz/raea",
+      "stars": 10489,
+      "language": "TypeScript",
+      "imageUrl": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+      "summary": {
+        "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "he": "טרנד חדש: shinyobjectz/raea. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-02-github-4",
+      "source": "github",
+      "title": "t8y2/motty",
+      "href": "https://github.com/t8y2/motty",
+      "stars": 7199,
+      "language": "Go",
+      "imageUrl": "https://opengraph.githubassets.com/1/t8y2/motty",
+      "summary": {
+        "en": "Motty combines SSH, SFTP, VNC/RDP, and AI assistance in a single native desktop app built with Go, eliminating the need for multiple tools. It also supports MCP protocol and runs in browsers via Docker for flexible deployment.",
+        "he": "Motty היא אפליקציית שולחן עבודה אחת שמשלבת SSH, SFTP, VNC/RDP והעזרה של AI. היא כתובה ב-Go וזורמת גם בדפדפן דרך Docker."
+      }
+    },
+    {
+      "id": "2027-01-02-github-5",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "href": "https://github.com/unslothai/unsloth",
+      "stars": 86765,
+      "language": "Python",
+      "imageUrl": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "summary": {
+        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "he": "טרנד חדש: unslothai/unsloth. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-02-huggingface-6",
+      "source": "huggingface",
+      "title": "TelegramMessenger/TinyASR",
+      "href": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "stars": 4383,
+      "tag": "automatic-speech-recognition",
+      "downloads": 284439,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+      "summary": {
+        "en": "TinyASR is a trending speech-to-text model from Telegram with strong adoption (284K+ downloads), enabling lightweight automatic speech recognition for applications. Its popularity signals growing demand for efficient ASR solutions.",
+        "he": "TinyASR הוא מודל זיהוי דיבור קל משקל מטלגרם עם יותר מ-284,000 הורדות. הוא מאפשר המרה של דיבור לטקסט בצורה יעילה."
+      }
+    },
+    {
+      "id": "2027-01-02-huggingface-7",
+      "source": "huggingface",
+      "title": "openbmb/MiniCPM-o-5_5",
+      "href": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "stars": 1132,
+      "tag": "any-to-any",
+      "downloads": 6204,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png",
+      "summary": {
+        "en": "MiniCPM-o-5.5 is a multimodal any-to-any model that processes diverse input types and generates varied outputs, expanding possibilities for unified AI applications. Its trending status reflects interest in flexible, compact multimodal systems.",
+        "he": "MiniCPM-o-5.5 הוא מודל רב-מודלי שמעבד כל סוג קלט ויוצר כל סוג פלט. זה מאפשר יישומי AI גמישים וקומפקטיים."
+      }
+    },
+    {
+      "id": "2027-01-02-huggingface-8",
+      "source": "huggingface",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "stars": 12928,
+      "tag": "image-text-to-text",
+      "downloads": 657885,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary": {
+        "en": "Trending Hugging Face model (image-text-to-text). Likes: 12928, downloads: 657885.",
+        "he": "טרנד חדש: Qwen/Qwen4-35B-A3B. כדאי לעקוב אחרי העדכון הזה."
+      }
+    },
+    {
+      "id": "2027-01-02-huggingface-9",
+      "source": "huggingface",
+      "title": "sand-ai/MAGI-2",
+      "href": "https://huggingface.co/sand-ai/MAGI-2",
+      "stars": 779,
+      "tag": "text-to-video",
+      "downloads": 3198,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png",
+      "summary": {
+        "en": "MAGI-2 is a text-to-video generation model gaining traction in the community, enabling creators to generate video content directly from text prompts. It represents the expanding frontier of generative video technology.",
+        "he": "MAGI-2 הוא מודל שיוצר וידאו מטקסט, מה שמאפשר ליוצרים ליצור תוכן וידאו ישירות מתיאור. זה חלק מהגל החדש של יצירת וידאו."
+      }
+    },
+    {
+      "id": "2027-01-02-huggingface-10",
+      "source": "huggingface",
+      "title": "neuphonic/neutts-mini-1",
+      "href": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "stars": 1125,
+      "tag": "text-to-speech",
+      "downloads": 24637,
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/neuphonic/neutts-mini-1.png",
+      "summary": {
+        "en": "Neutts-mini-1 is a compact text-to-speech model with solid adoption (24K+ downloads), providing efficient voice synthesis for applications with resource constraints. Its small footprint makes it ideal for edge deployment.",
+        "he": "Neutts-mini-1 הוא מודל קטן להמרת טקסט לדיבור עם יותר מ-24,000 הורדות. הוא יעיל ומתאים ליישומים עם משאבים מוגבלים."
+      }
+    }
+  ]
+}
